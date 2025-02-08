@@ -1,0 +1,48 @@
+-- Found ament_cmake: 1.3.10 (/opt/ros/humble/share/ament_cmake/cmake)
+-- Found rclcpp: 16.0.10 (/opt/ros/humble/share/rclcpp/cmake)
+-- Found rosidl_generator_c: 3.1.5 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+-- Found rosidl_adapter: 3.1.5 (/opt/ros/humble/share/rosidl_adapter/cmake)
+-- Found rosidl_generator_cpp: 3.1.5 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+-- Found rmw_fastrtps_cpp: 6.2.7 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+-- Using RMW implementation 'rmw_fastrtps_cpp' as default
+-- Found ament_lint_auto: 0.12.11 (/opt/ros/humble/share/ament_lint_auto/cmake)
+-- Added test 'cppcheck' to perform static code analysis on C / C++ code
+-- Configured cppcheck include dirs: /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/include;/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src
+-- Configured cppcheck exclude dirs and/or files: 
+-- Added test 'lint_cmake' to check CMake code style
+-- Added test 'uncrustify' to check C / C++ code style
+-- Configured uncrustify additional arguments: 
+-- Added test 'xmllint' to check XML markup files
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage
+[ 16%] Automatic MOC and UIC for target wallclimbpackage
+[ 16%] Built target wallclimbpackage_autogen
+Consolidate compiler generated dependencies of target wallclimbpackage
+[ 50%] Building CXX object CMakeFiles/wallclimbpackage.dir/src/main.cpp.o
+[ 50%] Building CXX object CMakeFiles/wallclimbpackage.dir/wallclimbpackage_autogen/mocs_compilation.cpp.o
+[ 66%] Building CXX object CMakeFiles/wallclimbpackage.dir/src/mainwindow.cpp.o
+[ 83%] Building CXX object CMakeFiles/wallclimbpackage.dir/src/setDriverSpeed.cpp.o
+[100%] Linking CXX executable wallclimbpackage
+[100%] Built target wallclimbpackage
+-- Install configuration: "Debug"
+-- Installing: /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/install/wallclimbpackage/lib/wallclimbpackage/wallclimbpackage
+-- Set runtime path of "/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/install/wallclimbpackage/lib/wallclimbpackage/wallclimbpackage" to ""
+-- Up-to-date: /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/install/wallclimbpackage/share/ament_index/resource_index/package_run_dependencies/wallclimbpackage
+-- Up-to-date: /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/install/wallclimbpackage/share/ament_index/resource_index/parent_prefix_path/wallclimbpackage
+-- Up-to-date: /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/install/wallclimbpackage/share/wallclimbpackage/environment/ament_prefix_path.sh
+-- Installing: /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/install/wallclimbpackage/share/wallclimbpackage/environment/ament_prefix_path.dsv
+-- Up-to-date: /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/install/wallclimbpackage/share/wallclimbpackage/environment/path.sh
+-- Installing: /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/install/wallclimbpackage/share/wallclimbpackage/environment/path.dsv
+-- Up-to-date: /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/install/wallclimbpackage/share/wallclimbpackage/local_setup.bash
+-- Up-to-date: /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/install/wallclimbpackage/share/wallclimbpackage/local_setup.sh
+-- Up-to-date: /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/install/wallclimbpackage/share/wallclimbpackage/local_setup.zsh
+-- Installing: /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/install/wallclimbpackage/share/wallclimbpackage/local_setup.dsv
+-- Installing: /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/install/wallclimbpackage/share/wallclimbpackage/package.dsv
+-- Up-to-date: /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/install/wallclimbpackage/share/ament_index/resource_index/packages/wallclimbpackage
+-- Up-to-date: /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/install/wallclimbpackage/share/wallclimbpackage/cmake/wallclimbpackageConfig.cmake
+-- Up-to-date: /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/install/wallclimbpackage/share/wallclimbpackage/cmake/wallclimbpackageConfig-version.cmake
+-- Up-to-date: /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/install/wallclimbpackage/share/wallclimbpackage/package.xml

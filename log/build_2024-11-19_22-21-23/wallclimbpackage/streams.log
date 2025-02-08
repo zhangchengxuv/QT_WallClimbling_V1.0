@@ -1,0 +1,28 @@
+[0.007s] Invoking command in '/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage -- -j12 -l12
+[0.043s] [ 10%] Automatic MOC and UIC for target wallclimbpackage
+[0.059s] [ 10%] Built target wallclimbpackage_autogen
+[0.084s] Consolidate compiler generated dependencies of target wallclimbpackage
+[0.099s] [ 20%] Building CXX object CMakeFiles/wallclimbpackage.dir/src/setCamera.cpp.o
+[8.382s] [ 30%] Linking CXX executable wallclimbpackage
+[9.485s] [100%] Built target wallclimbpackage
+[9.493s] Invoked command in '/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage -- -j12 -l12
+[9.531s] Invoking command in '/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage
+[9.536s] -- Install configuration: "Debug"
+[9.536s] -- Installing: /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/install/wallclimbpackage/lib/wallclimbpackage/wallclimbpackage
+[9.561s] -- Set runtime path of "/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/install/wallclimbpackage/lib/wallclimbpackage/wallclimbpackage" to ""
+[9.562s] -- Up-to-date: /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/install/wallclimbpackage/share/ament_index/resource_index/package_run_dependencies/wallclimbpackage
+[9.562s] -- Up-to-date: /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/install/wallclimbpackage/share/ament_index/resource_index/parent_prefix_path/wallclimbpackage
+[9.562s] -- Up-to-date: /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/install/wallclimbpackage/share/wallclimbpackage/environment/ament_prefix_path.sh
+[9.562s] -- Up-to-date: /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/install/wallclimbpackage/share/wallclimbpackage/environment/ament_prefix_path.dsv
+[9.562s] -- Up-to-date: /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/install/wallclimbpackage/share/wallclimbpackage/environment/path.sh
+[9.562s] -- Up-to-date: /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/install/wallclimbpackage/share/wallclimbpackage/environment/path.dsv
+[9.562s] -- Up-to-date: /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/install/wallclimbpackage/share/wallclimbpackage/local_setup.bash
+[9.562s] -- Up-to-date: /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/install/wallclimbpackage/share/wallclimbpackage/local_setup.sh
+[9.562s] -- Up-to-date: /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/install/wallclimbpackage/share/wallclimbpackage/local_setup.zsh
+[9.562s] -- Up-to-date: /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/install/wallclimbpackage/share/wallclimbpackage/local_setup.dsv
+[9.562s] -- Installing: /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/install/wallclimbpackage/share/wallclimbpackage/package.dsv
+[9.562s] -- Up-to-date: /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/install/wallclimbpackage/share/ament_index/resource_index/packages/wallclimbpackage
+[9.562s] -- Up-to-date: /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/install/wallclimbpackage/share/wallclimbpackage/cmake/wallclimbpackageConfig.cmake
+[9.562s] -- Up-to-date: /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/install/wallclimbpackage/share/wallclimbpackage/cmake/wallclimbpackageConfig-version.cmake
+[9.562s] -- Up-to-date: /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/install/wallclimbpackage/share/wallclimbpackage/package.xml
+[9.563s] Invoked command in '/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage

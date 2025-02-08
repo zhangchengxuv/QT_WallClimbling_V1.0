@@ -1,0 +1,4 @@
+/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.cpp: In member function ‘void MainWindow::display_tem(int)’:
+/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.cpp:84:34: warning: unused parameter ‘tem’ [-Wunused-parameter]
+   84 | void MainWindow::display_tem(int tem)
+      |                              ~~~~^~~

@@ -1,0 +1,153 @@
+[0.000000] (-) TimerEvent: {}
+[0.000305] (wallclimbpackage) JobQueued: {'identifier': 'wallclimbpackage', 'dependencies': OrderedDict()}
+[0.000580] (wallclimbpackage) JobStarted: {'identifier': 'wallclimbpackage'}
+[0.009004] (wallclimbpackage) JobProgress: {'identifier': 'wallclimbpackage', 'progress': 'cmake'}
+[0.010099] (wallclimbpackage) JobProgress: {'identifier': 'wallclimbpackage', 'progress': 'build'}
+[0.010149] (wallclimbpackage) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage', '--', '-j16', '-l16'], 'cwd': '/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('LANGUAGE', 'zh_CN:en'), ('LC_TIME', 'zh_CN.UTF-8'), ('USER', 'zhangchenxu'), ('XDG_SESSION_TYPE', 'x11'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('SHLVL', '1'), ('HOME', '/home/zhangchenxu'), ('DESKTOP_SESSION', 'ubuntu'), ('QTDIR', '/home/zhangchenxu/Qt/6.7.2/gcc_64'), ('GIO_LAUNCHED_DESKTOP_FILE', '/home/zhangchenxu/.local/share/applications/org.qt-project.qtcreator.desktop'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('ROS_PYTHON_VERSION', '3'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('MANAGERPID', '1329'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path'), ('SYSTEMD_EXEC_PID', '1512'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '4050'), ('COLCON_PREFIX_PATH', '/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/install'), ('IM_CONFIG_PHASE', '1'), ('QT_QPA_PLATFORMTHEME', 'qt5ct'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'fcitx'), ('LOGNAME', 'zhangchenxu'), ('JOURNAL_STREAM', '8:6103'), ('_', '/usr/bin/env'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('QSG_RHI_BACKEND', 'opengl'), ('USERNAME', 'zhangchenxu'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('INVOCATION_ID', '7a46c42fd9504a949f5527c7bbbc616e'), ('PAPERSIZE', 'a4'), ('SESSION_MANAGER', 'local/chenxz-pc:@/tmp/.ICE-unix/1483,unix/chenxz-pc:/tmp/.ICE-unix/1483'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('XDG_MENU_PREFIX', 'gnome-'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':1'), ('LANG', 'zh_CN.UTF-8'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XMODIFIERS', '@im'), ('AMENT_PREFIX_PATH', '/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/install/wallclimbpackage:/opt/ros/humble'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('LC_NAME', 'zh_CN.UTF-8'), ('SHELL', '/bin/bash'), ('GDMSESSION', 'ubuntu'), ('QT_ACCESSIBILITY', '1'), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('QT_IM_MODULE', 'fcitx'), ('PWD', '/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage'), ('CLUTTER_IM_MODULE', 'fcitx'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_PAPER', 'zh_CN.UTF-8'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/install/wallclimbpackage:/opt/ros/humble')]), 'shell': False}
+[0.079368] (wallclimbpackage) StdoutLine: {'line': b'[  7%] Automatic MOC and UIC for target wallclimbpackage\n'}
+[0.099672] (-) TimerEvent: {}
+[0.101014] (wallclimbpackage) StdoutLine: {'line': b"AutoUic: /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.ui: Warning: The name 'layoutWidget' (QWidget) is already in use, defaulting to 'layoutWidget1'.\n"}
+[0.101178] (wallclimbpackage) StdoutLine: {'line': b"/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.ui: Warning: The name 'layoutWidget' (QWidget) is already in use, defaulting to 'layoutWidget2'.\n"}
+[0.101226] (wallclimbpackage) StdoutLine: {'line': b"/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.ui: Warning: The name 'layoutWidget' (QWidget) is already in use, defaulting to 'layoutWidget3'.\n"}
+[0.113247] (wallclimbpackage) StdoutLine: {'line': b'[  7%] Built target wallclimbpackage_autogen\n'}
+[0.155885] (wallclimbpackage) StdoutLine: {'line': b'Consolidate compiler generated dependencies of target wallclimbpackage\n'}
+[0.192013] (wallclimbpackage) StdoutLine: {'line': b'[ 15%] Building CXX object CMakeFiles/wallclimbpackage.dir/src/mainwindow.cpp.o\n'}
+[0.199803] (-) TimerEvent: {}
+[0.300129] (-) TimerEvent: {}
+[0.400403] (-) TimerEvent: {}
+[0.500693] (-) TimerEvent: {}
+[0.600965] (-) TimerEvent: {}
+[0.701274] (-) TimerEvent: {}
+[0.801559] (-) TimerEvent: {}
+[0.901847] (-) TimerEvent: {}
+[1.002145] (-) TimerEvent: {}
+[1.102416] (-) TimerEvent: {}
+[1.202697] (-) TimerEvent: {}
+[1.302999] (-) TimerEvent: {}
+[1.403268] (-) TimerEvent: {}
+[1.503549] (-) TimerEvent: {}
+[1.603856] (-) TimerEvent: {}
+[1.704207] (-) TimerEvent: {}
+[1.804521] (-) TimerEvent: {}
+[1.904856] (-) TimerEvent: {}
+[2.005207] (-) TimerEvent: {}
+[2.105534] (-) TimerEvent: {}
+[2.205855] (-) TimerEvent: {}
+[2.306187] (-) TimerEvent: {}
+[2.406509] (-) TimerEvent: {}
+[2.506847] (-) TimerEvent: {}
+[2.607181] (-) TimerEvent: {}
+[2.707514] (-) TimerEvent: {}
+[2.807827] (-) TimerEvent: {}
+[2.908172] (-) TimerEvent: {}
+[3.008501] (-) TimerEvent: {}
+[3.108806] (-) TimerEvent: {}
+[3.209134] (-) TimerEvent: {}
+[3.309432] (-) TimerEvent: {}
+[3.409776] (-) TimerEvent: {}
+[3.510098] (-) TimerEvent: {}
+[3.610428] (-) TimerEvent: {}
+[3.710753] (-) TimerEvent: {}
+[3.811078] (-) TimerEvent: {}
+[3.911431] (-) TimerEvent: {}
+[4.011747] (-) TimerEvent: {}
+[4.112081] (-) TimerEvent: {}
+[4.212405] (-) TimerEvent: {}
+[4.312728] (-) TimerEvent: {}
+[4.413073] (-) TimerEvent: {}
+[4.513392] (-) TimerEvent: {}
+[4.613726] (-) TimerEvent: {}
+[4.714049] (-) TimerEvent: {}
+[4.814382] (-) TimerEvent: {}
+[4.914707] (-) TimerEvent: {}
+[5.015064] (-) TimerEvent: {}
+[5.115387] (-) TimerEvent: {}
+[5.215715] (-) TimerEvent: {}
+[5.316058] (-) TimerEvent: {}
+[5.416362] (-) TimerEvent: {}
+[5.516688] (-) TimerEvent: {}
+[5.617033] (-) TimerEvent: {}
+[5.717365] (-) TimerEvent: {}
+[5.817679] (-) TimerEvent: {}
+[5.918013] (-) TimerEvent: {}
+[6.018342] (-) TimerEvent: {}
+[6.118647] (-) TimerEvent: {}
+[6.218957] (-) TimerEvent: {}
+[6.319304] (-) TimerEvent: {}
+[6.419623] (-) TimerEvent: {}
+[6.519931] (-) TimerEvent: {}
+[6.620265] (-) TimerEvent: {}
+[6.720570] (-) TimerEvent: {}
+[6.820904] (-) TimerEvent: {}
+[6.921237] (-) TimerEvent: {}
+[7.021502] (-) TimerEvent: {}
+[7.121766] (-) TimerEvent: {}
+[7.222045] (-) TimerEvent: {}
+[7.322312] (-) TimerEvent: {}
+[7.422570] (-) TimerEvent: {}
+[7.522836] (-) TimerEvent: {}
+[7.623098] (-) TimerEvent: {}
+[7.723361] (-) TimerEvent: {}
+[7.823620] (-) TimerEvent: {}
+[7.923880] (-) TimerEvent: {}
+[8.024171] (-) TimerEvent: {}
+[8.124436] (-) TimerEvent: {}
+[8.209215] (wallclimbpackage) StdoutLine: {'line': b'[ 23%] Linking CXX executable wallclimbpackage\n'}
+[8.224562] (-) TimerEvent: {}
+[8.324928] (-) TimerEvent: {}
+[8.425296] (-) TimerEvent: {}
+[8.525669] (-) TimerEvent: {}
+[8.626082] (-) TimerEvent: {}
+[8.726419] (-) TimerEvent: {}
+[8.826782] (-) TimerEvent: {}
+[8.927209] (-) TimerEvent: {}
+[9.027610] (-) TimerEvent: {}
+[9.127992] (-) TimerEvent: {}
+[9.228345] (-) TimerEvent: {}
+[9.328725] (-) TimerEvent: {}
+[9.429086] (-) TimerEvent: {}
+[9.529452] (-) TimerEvent: {}
+[9.629816] (-) TimerEvent: {}
+[9.730177] (-) TimerEvent: {}
+[9.830501] (-) TimerEvent: {}
+[9.930794] (-) TimerEvent: {}
+[10.031052] (-) TimerEvent: {}
+[10.131370] (-) TimerEvent: {}
+[10.231694] (-) TimerEvent: {}
+[10.331999] (-) TimerEvent: {}
+[10.432340] (-) TimerEvent: {}
+[10.532658] (-) TimerEvent: {}
+[10.632999] (-) TimerEvent: {}
+[10.733321] (-) TimerEvent: {}
+[10.833640] (-) TimerEvent: {}
+[10.933963] (-) TimerEvent: {}
+[11.034313] (-) TimerEvent: {}
+[11.103755] (wallclimbpackage) StdoutLine: {'line': b'[100%] Built target wallclimbpackage\n'}
+[11.118541] (wallclimbpackage) CommandEnded: {'returncode': 0}
+[11.134438] (-) TimerEvent: {}
+[11.230817] (wallclimbpackage) JobProgress: {'identifier': 'wallclimbpackage', 'progress': 'install'}
+[11.234526] (-) TimerEvent: {}
+[11.248985] (wallclimbpackage) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage'], 'cwd': '/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('LANGUAGE', 'zh_CN:en'), ('LC_TIME', 'zh_CN.UTF-8'), ('USER', 'zhangchenxu'), ('XDG_SESSION_TYPE', 'x11'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('SHLVL', '1'), ('HOME', '/home/zhangchenxu'), ('DESKTOP_SESSION', 'ubuntu'), ('QTDIR', '/home/zhangchenxu/Qt/6.7.2/gcc_64'), ('GIO_LAUNCHED_DESKTOP_FILE', '/home/zhangchenxu/.local/share/applications/org.qt-project.qtcreator.desktop'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('ROS_PYTHON_VERSION', '3'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('MANAGERPID', '1329'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path'), ('SYSTEMD_EXEC_PID', '1512'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '4050'), ('COLCON_PREFIX_PATH', '/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/install'), ('IM_CONFIG_PHASE', '1'), ('QT_QPA_PLATFORMTHEME', 'qt5ct'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'fcitx'), ('LOGNAME', 'zhangchenxu'), ('JOURNAL_STREAM', '8:6103'), ('_', '/usr/bin/env'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('QSG_RHI_BACKEND', 'opengl'), ('USERNAME', 'zhangchenxu'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('INVOCATION_ID', '7a46c42fd9504a949f5527c7bbbc616e'), ('PAPERSIZE', 'a4'), ('SESSION_MANAGER', 'local/chenxz-pc:@/tmp/.ICE-unix/1483,unix/chenxz-pc:/tmp/.ICE-unix/1483'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('XDG_MENU_PREFIX', 'gnome-'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':1'), ('LANG', 'zh_CN.UTF-8'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XMODIFIERS', '@im'), ('AMENT_PREFIX_PATH', '/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/install/wallclimbpackage:/opt/ros/humble'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('LC_NAME', 'zh_CN.UTF-8'), ('SHELL', '/bin/bash'), ('GDMSESSION', 'ubuntu'), ('QT_ACCESSIBILITY', '1'), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('QT_IM_MODULE', 'fcitx'), ('PWD', '/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage'), ('CLUTTER_IM_MODULE', 'fcitx'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_PAPER', 'zh_CN.UTF-8'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/install/wallclimbpackage:/opt/ros/humble')]), 'shell': False}
+[11.257631] (wallclimbpackage) StdoutLine: {'line': b'-- Install configuration: "Debug"\n'}
+[11.257906] (wallclimbpackage) StdoutLine: {'line': b'-- Installing: /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/install/wallclimbpackage/lib/wallclimbpackage/wallclimbpackage\n'}
+[11.310394] (wallclimbpackage) StdoutLine: {'line': b'-- Set runtime path of "/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/install/wallclimbpackage/lib/wallclimbpackage/wallclimbpackage" to ""\n'}
+[11.310610] (wallclimbpackage) StdoutLine: {'line': b'-- Up-to-date: /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/install/wallclimbpackage/share/ament_index/resource_index/package_run_dependencies/wallclimbpackage\n'}
+[11.310864] (wallclimbpackage) StdoutLine: {'line': b'-- Up-to-date: /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/install/wallclimbpackage/share/ament_index/resource_index/parent_prefix_path/wallclimbpackage\n'}
+[11.310956] (wallclimbpackage) StdoutLine: {'line': b'-- Up-to-date: /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/install/wallclimbpackage/share/wallclimbpackage/environment/ament_prefix_path.sh\n'}
+[11.311065] (wallclimbpackage) StdoutLine: {'line': b'-- Up-to-date: /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/install/wallclimbpackage/share/wallclimbpackage/environment/ament_prefix_path.dsv\n'}
+[11.311158] (wallclimbpackage) StdoutLine: {'line': b'-- Up-to-date: /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/install/wallclimbpackage/share/wallclimbpackage/environment/path.sh\n'}
+[11.311245] (wallclimbpackage) StdoutLine: {'line': b'-- Up-to-date: /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/install/wallclimbpackage/share/wallclimbpackage/environment/path.dsv\n'}
+[11.311331] (wallclimbpackage) StdoutLine: {'line': b'-- Up-to-date: /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/install/wallclimbpackage/share/wallclimbpackage/local_setup.bash\n'}
+[11.311417] (wallclimbpackage) StdoutLine: {'line': b'-- Up-to-date: /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/install/wallclimbpackage/share/wallclimbpackage/local_setup.sh\n'}
+[11.311504] (wallclimbpackage) StdoutLine: {'line': b'-- Up-to-date: /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/install/wallclimbpackage/share/wallclimbpackage/local_setup.zsh\n'}
+[11.311590] (wallclimbpackage) StdoutLine: {'line': b'-- Up-to-date: /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/install/wallclimbpackage/share/wallclimbpackage/local_setup.dsv\n'}
+[11.311677] (wallclimbpackage) StdoutLine: {'line': b'-- Installing: /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/install/wallclimbpackage/share/wallclimbpackage/package.dsv\n'}
+[11.311763] (wallclimbpackage) StdoutLine: {'line': b'-- Up-to-date: /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/install/wallclimbpackage/share/ament_index/resource_index/packages/wallclimbpackage\n'}
+[11.311865] (wallclimbpackage) StdoutLine: {'line': b'-- Up-to-date: /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/install/wallclimbpackage/share/wallclimbpackage/cmake/wallclimbpackageConfig.cmake\n'}
+[11.311952] (wallclimbpackage) StdoutLine: {'line': b'-- Up-to-date: /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/install/wallclimbpackage/share/wallclimbpackage/cmake/wallclimbpackageConfig-version.cmake\n'}
+[11.312156] (wallclimbpackage) StdoutLine: {'line': b'-- Up-to-date: /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/install/wallclimbpackage/share/wallclimbpackage/package.xml\n'}
+[11.312780] (wallclimbpackage) CommandEnded: {'returncode': 0}
+[11.334662] (-) TimerEvent: {}
+[11.434991] (-) TimerEvent: {}
+[11.460279] (wallclimbpackage) JobEnded: {'identifier': 'wallclimbpackage', 'rc': 0}
+[11.461309] (-) EventReactorShutdown: {}

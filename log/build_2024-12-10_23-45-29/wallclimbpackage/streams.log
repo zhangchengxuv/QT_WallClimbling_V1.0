@@ -1,0 +1,36 @@
+[0.014s] Invoking command in '/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage -- -j16 -l16
+[0.084s] [  7%] Automatic MOC and UIC for target wallclimbpackage
+[0.688s] [  7%] Built target wallclimbpackage_autogen
+[0.734s] Consolidate compiler generated dependencies of target wallclimbpackage
+[0.761s] [ 15%] Building CXX object CMakeFiles/wallclimbpackage.dir/wallclimbpackage_autogen/mocs_compilation.cpp.o
+[0.762s] [ 23%] Building CXX object CMakeFiles/wallclimbpackage.dir/src/main.cpp.o
+[0.766s] [ 30%] Building CXX object CMakeFiles/wallclimbpackage.dir/src/mainwindow.cpp.o
+[0.766s] [ 46%] Building CXX object CMakeFiles/wallclimbpackage.dir/src/setWheelVoltage.cpp.o
+[0.766s] [ 46%] Building CXX object CMakeFiles/wallclimbpackage.dir/src/setDriverSpeed.cpp.o
+[0.769s] [ 61%] Building CXX object CMakeFiles/wallclimbpackage.dir/src/setArmVoltage.cpp.o
+[0.769s] [ 69%] Building CXX object CMakeFiles/wallclimbpackage.dir/src/setCamera.cpp.o
+[0.773s] [ 69%] Building CXX object CMakeFiles/wallclimbpackage.dir/src/setImuData.cpp.o
+[0.773s] [ 76%] Building CXX object CMakeFiles/wallclimbpackage.dir/src/setWeighData.cpp.o
+[0.779s] [ 84%] Building CXX object CMakeFiles/wallclimbpackage.dir/src/setSpeedaData.cpp.o
+[0.784s] [ 92%] Building CXX object CMakeFiles/wallclimbpackage.dir/src/settem.cpp.o
+[10.534s] /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.cpp: In constructor ‘MainWindow::MainWindow(QWidget*)’:
+[10.534s] /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.cpp:64:43: error: ‘temDataThread’ is not a member of ‘TemDataThread’
+[10.534s]    64 |     connect(temDataThread,&TemDataThread::temDataThread,this,&MainWindow::displaytem);
+[10.534s]       |                                           ^~~~~~~~~~~~~
+[10.534s] /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.cpp:64:75: error: ‘displaytem’ is not a member of ‘MainWindow’
+[10.534s]    64 |     connect(temDataThread,&TemDataThread::temDataThread,this,&MainWindow::displaytem);
+[10.534s]       |                                                                           ^~~~~~~~~~
+[10.547s] /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.cpp: At global scope:
+[10.547s] /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.cpp:133:6: error: no declaration matches ‘void MainWindow::displaytem(int)’
+[10.547s]   133 | void MainWindow::displaytem(int tem)
+[10.547s]       |      ^~~~~~~~~~
+[10.547s] /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.cpp:133:6: note: no functions named ‘void MainWindow::displaytem(int)’
+[10.548s] In file included from /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.cpp:1:
+[10.548s] /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.h:43:7: note: ‘class MainWindow’ defined here
+[10.548s]    43 | class MainWindow : public QMainWindow
+[10.548s]       |       ^~~~~~~~~~
+[13.545s] gmake[2]: *** [CMakeFiles/wallclimbpackage.dir/build.make:104：CMakeFiles/wallclimbpackage.dir/src/mainwindow.cpp.o] 错误 1
+[13.545s] gmake[2]: *** 正在等待未完成的任务....
+[19.183s] gmake[1]: *** [CMakeFiles/Makefile2:138：CMakeFiles/wallclimbpackage.dir/all] 错误 2
+[19.183s] gmake: *** [Makefile:146：all] 错误 2
+[19.189s] Invoked command in '/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage -- -j16 -l16

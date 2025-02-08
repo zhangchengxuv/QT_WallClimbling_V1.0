@@ -1,0 +1,80 @@
+[0.011s] Invoking command in '/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage -- -j16 -l16
+[0.069s] [  8%] Automatic MOC and UIC for target wallclimbpackage
+[0.101s] [  8%] Built target wallclimbpackage_autogen
+[0.141s] Consolidate compiler generated dependencies of target wallclimbpackage
+[0.169s] [ 16%] Building CXX object CMakeFiles/wallclimbpackage.dir/src/mainwindow.cpp.o
+[4.432s] /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.cpp: In constructor ‘MainWindow::MainWindow(QWidget*)’:
+[4.432s] /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.cpp:56:12: error: no matching function for call to ‘MainWindow::connect(WeighDataThread*&, void (SpeedDataThread::*)(int), MainWindow*, void (MainWindow::*)(float))’
+[4.433s]    56 |     connect(weighDataThread,&SpeedDataThread::speedEmitData1,this,&MainWindow::displayrt1data);
+[4.433s]       |     ~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[4.433s] In file included from /usr/include/x86_64-linux-gnu/qt5/QtWidgets/qwidget.h:45,
+[4.433s]                  from /usr/include/x86_64-linux-gnu/qt5/QtWidgets/qmainwindow.h:44,
+[4.433s]                  from /usr/include/x86_64-linux-gnu/qt5/QtWidgets/QMainWindow:1,
+[4.433s]                  from /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.h:4,
+[4.433s]                  from /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.cpp:1:
+[4.433s] /usr/include/x86_64-linux-gnu/qt5/QtCore/qobject.h:242:43: note: candidate: ‘static QMetaObject::Connection QObject::connect(const typename QtPrivate::FunctionPointer<Func>::Object*, Func1, const typename QtPrivate::FunctionPointer<Func2>::Object*, Func2, Qt::ConnectionType) [with Func1 = void (SpeedDataThread::*)(int); Func2 = void (MainWindow::*)(float); typename QtPrivate::FunctionPointer<Func>::Object = SpeedDataThread; typename QtPrivate::FunctionPointer<Func2>::Object = MainWindow]’
+[4.433s]   242 |     static inline QMetaObject::Connection connect(const typename QtPrivate::FunctionPointer<Func1>::Object *sender, Func1 signal,
+[4.433s]       |                                           ^~~~~~~
+[4.434s] /usr/include/x86_64-linux-gnu/qt5/QtCore/qobject.h:242:109: note:   no known conversion for argument 1 from ‘WeighDataThread*’ to ‘const Object*’ {aka ‘const SpeedDataThread*’}
+[4.434s]   242 |     static inline QMetaObject::Connection connect(const typename QtPrivate::FunctionPointer<Func1>::Object *sender, Func1 signal,
+[4.434s]       |                                                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~
+[4.434s] /usr/include/x86_64-linux-gnu/qt5/QtCore/qobject.h:274:13: note: candidate: ‘template<class Func1, class Func2> static typename std::enable_if<((int)(QtPrivate::FunctionPointer<Func2>::ArgumentCount) >= 0), QMetaObject::Connection>::type QObject::connect(const typename QtPrivate::FunctionPointer<Func>::Object*, Func1, Func2)’
+[4.434s]   274 |             connect(const typename QtPrivate::FunctionPointer<Func1>::Object *sender, Func1 signal, Func2 slot)
+[4.434s]       |             ^~~~~~~
+[4.434s] /usr/include/x86_64-linux-gnu/qt5/QtCore/qobject.h:274:13: note:   template argument deduction/substitution failed:
+[4.434s] /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.cpp:56:12: note:   candidate expects 3 arguments, 4 provided
+[4.434s]    56 |     connect(weighDataThread,&SpeedDataThread::speedEmitData1,this,&MainWindow::displayrt1data);
+[4.434s]       |     ~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[4.434s] In file included from /usr/include/x86_64-linux-gnu/qt5/QtWidgets/qwidget.h:45,
+[4.435s]                  from /usr/include/x86_64-linux-gnu/qt5/QtWidgets/qmainwindow.h:44,
+[4.435s]                  from /usr/include/x86_64-linux-gnu/qt5/QtWidgets/QMainWindow:1,
+[4.435s]                  from /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.h:4,
+[4.435s]                  from /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.cpp:1:
+[4.435s] /usr/include/x86_64-linux-gnu/qt5/QtCore/qobject.h:283:13: note: candidate: ‘template<class Func1, class Func2> static typename std::enable_if<(((int)(QtPrivate::FunctionPointer<Func2>::ArgumentCount) >= 0) && (! QtPrivate::FunctionPointer<Func2>::IsPointerToMemberFunction)), QMetaObject::Connection>::type QObject::connect(const typename QtPrivate::FunctionPointer<Func>::Object*, Func1, const QObject*, Func2, Qt::ConnectionType)’
+[4.435s]   283 |             connect(const typename QtPrivate::FunctionPointer<Func1>::Object *sender, Func1 signal, const QObject *context, Func2 slot,
+[4.435s]       |             ^~~~~~~
+[4.435s] /usr/include/x86_64-linux-gnu/qt5/QtCore/qobject.h:283:13: note:   template argument deduction/substitution failed:
+[4.435s] /usr/include/x86_64-linux-gnu/qt5/QtCore/qobject.h: In substitution of ‘template<class Func1, class Func2> static typename std::enable_if<(((int)(QtPrivate::FunctionPointer<Func2>::ArgumentCount) >= 0) && (! QtPrivate::FunctionPointer<Func2>::IsPointerToMemberFunction)), QMetaObject::Connection>::type QObject::connect(const typename QtPrivate::FunctionPointer<Func>::Object*, Func1, const QObject*, Func2, Qt::ConnectionType) [with Func1 = void (SpeedDataThread::*)(int); Func2 = void (MainWindow::*)(float)]’:
+[4.436s] /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.cpp:56:12:   required from here
+[4.436s] /usr/include/x86_64-linux-gnu/qt5/QtCore/qobject.h:283:13: error: no type named ‘type’ in ‘struct std::enable_if<false, QMetaObject::Connection>’
+[4.436s] /usr/include/x86_64-linux-gnu/qt5/QtCore/qobject.h:314:13: note: candidate: ‘template<class Func1, class Func2> static typename std::enable_if<(QtPrivate::FunctionPointer<Func2>::ArgumentCount == -1), QMetaObject::Connection>::type QObject::connect(const typename QtPrivate::FunctionPointer<Func>::Object*, Func1, Func2)’
+[4.436s]   314 |             connect(const typename QtPrivate::FunctionPointer<Func1>::Object *sender, Func1 signal, Func2 slot)
+[4.436s]       |             ^~~~~~~
+[4.436s] /usr/include/x86_64-linux-gnu/qt5/QtCore/qobject.h:314:13: note:   template argument deduction/substitution failed:
+[4.436s] /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.cpp:56:12: note:   candidate expects 3 arguments, 4 provided
+[4.436s]    56 |     connect(weighDataThread,&SpeedDataThread::speedEmitData1,this,&MainWindow::displayrt1data);
+[4.436s]       |     ~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[4.436s] In file included from /usr/include/x86_64-linux-gnu/qt5/QtWidgets/qwidget.h:45,
+[4.436s]                  from /usr/include/x86_64-linux-gnu/qt5/QtWidgets/qmainwindow.h:44,
+[4.437s]                  from /usr/include/x86_64-linux-gnu/qt5/QtWidgets/QMainWindow:1,
+[4.437s]                  from /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.h:4,
+[4.437s]                  from /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.cpp:1:
+[4.437s] /usr/include/x86_64-linux-gnu/qt5/QtCore/qobject.h:322:13: note: candidate: ‘template<class Func1, class Func2> static typename std::enable_if<(QtPrivate::FunctionPointer<Func2>::ArgumentCount == -1), QMetaObject::Connection>::type QObject::connect(const typename QtPrivate::FunctionPointer<Func>::Object*, Func1, const QObject*, Func2, Qt::ConnectionType)’
+[4.437s]   322 |             connect(const typename QtPrivate::FunctionPointer<Func1>::Object *sender, Func1 signal, const QObject *context, Func2 slot,
+[4.437s]       |             ^~~~~~~
+[4.437s] /usr/include/x86_64-linux-gnu/qt5/QtCore/qobject.h:322:13: note:   template argument deduction/substitution failed:
+[4.437s] /usr/include/x86_64-linux-gnu/qt5/QtCore/qobject.h: In substitution of ‘template<class Func1, class Func2> static typename std::enable_if<(QtPrivate::FunctionPointer<Func2>::ArgumentCount == -1), QMetaObject::Connection>::type QObject::connect(const typename QtPrivate::FunctionPointer<Func>::Object*, Func1, const QObject*, Func2, Qt::ConnectionType) [with Func1 = void (SpeedDataThread::*)(int); Func2 = void (MainWindow::*)(float)]’:
+[4.437s] /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.cpp:56:12:   required from here
+[4.438s] /usr/include/x86_64-linux-gnu/qt5/QtCore/qobject.h:322:13: error: no type named ‘type’ in ‘struct std::enable_if<false, QMetaObject::Connection>’
+[4.438s] /usr/include/x86_64-linux-gnu/qt5/QtCore/qobject.h:222:36: note: candidate: ‘static QMetaObject::Connection QObject::connect(const QObject*, const char*, const QObject*, const char*, Qt::ConnectionType)’
+[4.438s]   222 |     static QMetaObject::Connection connect(const QObject *sender, const char *signal,
+[4.438s]       |                                    ^~~~~~~
+[4.438s] /usr/include/x86_64-linux-gnu/qt5/QtCore/qobject.h:222:79: note:   no known conversion for argument 2 from ‘void (SpeedDataThread::*)(int)’ to ‘const char*’
+[4.438s]   222 |     static QMetaObject::Connection connect(const QObject *sender, const char *signal,
+[4.438s]       |                                                                   ~~~~~~~~~~~~^~~~~~
+[4.438s] /usr/include/x86_64-linux-gnu/qt5/QtCore/qobject.h:225:36: note: candidate: ‘static QMetaObject::Connection QObject::connect(const QObject*, const QMetaMethod&, const QObject*, const QMetaMethod&, Qt::ConnectionType)’
+[4.438s]   225 |     static QMetaObject::Connection connect(const QObject *sender, const QMetaMethod &signal,
+[4.439s]       |                                    ^~~~~~~
+[4.439s] /usr/include/x86_64-linux-gnu/qt5/QtCore/qobject.h:225:86: note:   no known conversion for argument 2 from ‘void (SpeedDataThread::*)(int)’ to ‘const QMetaMethod&’
+[4.439s]   225 |     static QMetaObject::Connection connect(const QObject *sender, const QMetaMethod &signal,
+[4.439s]       |                                                                   ~~~~~~~~~~~~~~~~~~~^~~~~~
+[4.439s] /usr/include/x86_64-linux-gnu/qt5/QtCore/qobject.h:481:32: note: candidate: ‘QMetaObject::Connection QObject::connect(const QObject*, const char*, const char*, Qt::ConnectionType) const’
+[4.439s]   481 | inline QMetaObject::Connection QObject::connect(const QObject *asender, const char *asignal,
+[4.439s]       |                                ^~~~~~~
+[4.439s] /usr/include/x86_64-linux-gnu/qt5/QtCore/qobject.h:481:85: note:   no known conversion for argument 2 from ‘void (SpeedDataThread::*)(int)’ to ‘const char*’
+[4.439s]   481 | inline QMetaObject::Connection QObject::connect(const QObject *asender, const char *asignal,
+[4.440s]       |                                                                         ~~~~~~~~~~~~^~~~~~~
+[6.291s] gmake[2]: *** [CMakeFiles/wallclimbpackage.dir/build.make:104：CMakeFiles/wallclimbpackage.dir/src/mainwindow.cpp.o] 错误 1
+[6.292s] gmake[1]: *** [CMakeFiles/Makefile2:138：CMakeFiles/wallclimbpackage.dir/all] 错误 2
+[6.292s] gmake: *** [Makefile:146：all] 错误 2
+[6.297s] Invoked command in '/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage -- -j16 -l16

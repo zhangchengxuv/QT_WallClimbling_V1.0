@@ -1,0 +1,16 @@
+[0.011s] Invoking command in '/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage -- -j16 -l16
+[0.084s] [  7%] Automatic MOC and UIC for target wallclimbpackage
+[0.111s] [  7%] Built target wallclimbpackage_autogen
+[0.164s] [ 15%] Building CXX object CMakeFiles/wallclimbpackage.dir/src/mainwindow.cpp.o
+[4.213s] /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.cpp: In constructor ‘MainWindow::MainWindow(QWidget*)’:
+[4.213s] /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.cpp:64:43: error: ‘temDataThread’ is not a member of ‘TemDataThread’
+[4.213s]    64 |     connect(temDataThread,&TemDataThread::temDataThread,this,&MainWindow::display_tem);
+[4.213s]       |                                           ^~~~~~~~~~~~~
+[4.215s] /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.cpp: In member function ‘void MainWindow::display_tem(int)’:
+[4.215s] /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.cpp:84:34: warning: unused parameter ‘tem’ [-Wunused-parameter]
+[4.215s]    84 | void MainWindow::display_tem(int tem)
+[4.215s]       |                              ~~~~^~~
+[5.886s] gmake[2]: *** [CMakeFiles/wallclimbpackage.dir/build.make:104：CMakeFiles/wallclimbpackage.dir/src/mainwindow.cpp.o] 错误 1
+[5.886s] gmake[1]: *** [CMakeFiles/Makefile2:138：CMakeFiles/wallclimbpackage.dir/all] 错误 2
+[5.887s] gmake: *** [Makefile:146：all] 错误 2
+[5.891s] Invoked command in '/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage -- -j16 -l16

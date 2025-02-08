@@ -1,0 +1,4 @@
+/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.cpp: In constructor ‘MainWindow::MainWindow(QWidget*)’:
+/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.cpp:25:16: warning: unused variable ‘dial’ [-Wunused-variable]
+   25 |     MyArmDial *dial = new MyArmDial(this);
+      |                ^~~~

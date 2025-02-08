@@ -1,0 +1,4 @@
+[ 10%] Automatic MOC and UIC for target wallclimbpackage
+[ 10%] Built target wallclimbpackage_autogen
+Consolidate compiler generated dependencies of target wallclimbpackage
+[ 20%] Building CXX object CMakeFiles/wallclimbpackage.dir/src/setCamera.cpp.o

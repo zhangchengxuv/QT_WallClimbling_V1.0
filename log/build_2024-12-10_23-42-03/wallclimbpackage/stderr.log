@@ -1,0 +1,19 @@
+/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.cpp: In constructor ‘MainWindow::MainWindow(QWidget*)’:
+/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.cpp:64:43: error: ‘temDataThread’ is not a member of ‘TemDataThread’
+   64 |     connect(temDataThread,&TemDataThread::temDataThread,this,&MainWindow::displaytem);
+      |                                           ^~~~~~~~~~~~~
+/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.cpp:64:75: error: ‘displaytem’ is not a member of ‘MainWindow’
+   64 |     connect(temDataThread,&TemDataThread::temDataThread,this,&MainWindow::displaytem);
+      |                                                                           ^~~~~~~~~~
+/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.cpp: At global scope:
+/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.cpp:133:6: error: no declaration matches ‘void MainWindow::displaytem(int)’
+  133 | void MainWindow::displaytem(int tem)
+      |      ^~~~~~~~~~
+/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.cpp:133:6: note: no functions named ‘void MainWindow::displaytem(int)’
+In file included from /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.cpp:1:
+/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.h:43:7: note: ‘class MainWindow’ defined here
+   43 | class MainWindow : public QMainWindow
+      |       ^~~~~~~~~~
+gmake[2]: *** [CMakeFiles/wallclimbpackage.dir/build.make:104：CMakeFiles/wallclimbpackage.dir/src/mainwindow.cpp.o] 错误 1
+gmake[1]: *** [CMakeFiles/Makefile2:138：CMakeFiles/wallclimbpackage.dir/all] 错误 2
+gmake: *** [Makefile:146：all] 错误 2

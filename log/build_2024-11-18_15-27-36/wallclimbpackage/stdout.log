@@ -1,0 +1,10 @@
+[ 12%] Automatic MOC and UIC for target wallclimbpackage
+[ 12%] Built target wallclimbpackage_autogen
+Consolidate compiler generated dependencies of target wallclimbpackage
+[ 25%] Building CXX object CMakeFiles/wallclimbpackage.dir/src/main.cpp.o
+[ 37%] Building CXX object CMakeFiles/wallclimbpackage.dir/src/setWheelVoltage.cpp.o
+[ 50%] Building CXX object CMakeFiles/wallclimbpackage.dir/src/mainwindow.cpp.o
+[ 62%] Building CXX object CMakeFiles/wallclimbpackage.dir/wallclimbpackage_autogen/mocs_compilation.cpp.o
+[ 75%] Building CXX object CMakeFiles/wallclimbpackage.dir/src/setDriverSpeed.cpp.o
+[ 87%] Building CXX object CMakeFiles/wallclimbpackage.dir/src/setArmVoltage.cpp.o
+[100%] Linking CXX executable wallclimbpackage

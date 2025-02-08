@@ -1,0 +1,17 @@
+[0.016s] Invoking command in '/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage -- -j16 -l16
+[0.112s] [  7%] Automatic MOC and UIC for target wallclimbpackage
+[0.141s] [  7%] Built target wallclimbpackage_autogen
+[0.197s] Consolidate compiler generated dependencies of target wallclimbpackage
+[0.218s] [ 15%] Building CXX object CMakeFiles/wallclimbpackage.dir/src/mainwindow.cpp.o
+[4.531s] /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.cpp: In constructor ‘MainWindow::MainWindow(QWidget*)’:
+[4.531s] /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.cpp:64:43: error: ‘temDataThread’ is not a member of ‘TemDataThread’
+[4.532s]    64 |     connect(temDataThread,&TemDataThread::temDataThread,this,&MainWindow::displaytem);
+[4.532s]       |                                           ^~~~~~~~~~~~~
+[4.537s] /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.cpp: In member function ‘void MainWindow::displaytem(int)’:
+[4.537s] /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.cpp:133:33: warning: unused parameter ‘tem’ [-Wunused-parameter]
+[4.537s]   133 | void MainWindow::displaytem(int tem)
+[4.537s]       |                             ~~~~^~~
+[6.196s] gmake[2]: *** [CMakeFiles/wallclimbpackage.dir/build.make:104：CMakeFiles/wallclimbpackage.dir/src/mainwindow.cpp.o] 错误 1
+[6.197s] gmake[1]: *** [CMakeFiles/Makefile2:138：CMakeFiles/wallclimbpackage.dir/all] 错误 2
+[6.198s] gmake: *** [Makefile:146：all] 错误 2
+[6.203s] Invoked command in '/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage -- -j16 -l16

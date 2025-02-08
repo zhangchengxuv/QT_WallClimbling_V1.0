@@ -1,0 +1,13 @@
+[ 16%] Automatic MOC and UIC for target wallclimbpackage
+[ 16%] Built target wallclimbpackage_autogen
+Consolidate compiler generated dependencies of target wallclimbpackage
+[ 50%] Building CXX object CMakeFiles/wallclimbpackage.dir/src/setDriverSpeed.cpp.o
+[ 50%] Building CXX object CMakeFiles/wallclimbpackage.dir/src/mainwindow.cpp.o
+/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.cpp: In member function ‘void MainWindow::on_speedSlider_valueChanged(int)’:
+/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.cpp:29:5: error: ‘speed_talker_node_cpp’ was not declared in this scope
+   29 |     speed_talker_node_cpp = rclcpp::Node::make_shared("speed_talker");
+      |     ^~~~~~~~~~~~~~~~~~~~~
+gmake[2]: *** [CMakeFiles/wallclimbpackage.dir/build.make:104：CMakeFiles/wallclimbpackage.dir/src/mainwindow.cpp.o] 错误 1
+gmake[2]: *** 正在等待未完成的任务....
+gmake[1]: *** [CMakeFiles/Makefile2:138：CMakeFiles/wallclimbpackage.dir/all] 错误 2
+gmake: *** [Makefile:146：all] 错误 2

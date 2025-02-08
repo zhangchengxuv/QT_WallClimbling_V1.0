@@ -1,0 +1,13 @@
+/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/setImuData.cpp:12:6: error: no declaration matches ‘void ImuDataThread::imu_data_cb()’
+   12 | void ImuDataThread::imu_data_cb()
+      |      ^~~~~~~~~~~~~
+In file included from /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/setImuData.cpp:1:
+/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.h:204:10: note: candidate is: ‘void ImuDataThread::imu_data_cb(std_msgs::msg::Float64MultiArray_<std::allocator<void> >::SharedPtr)’
+  204 |     void imu_data_cb(const std_msgs::msg::Float64MultiArray::SharedPtr msg);
+      |          ^~~~~~~~~~~
+/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.h:189:7: note: ‘class ImuDataThread’ defined here
+  189 | class ImuDataThread : public QThread
+      |       ^~~~~~~~~~~~~
+gmake[2]: *** [CMakeFiles/wallclimbpackage.dir/build.make:160：CMakeFiles/wallclimbpackage.dir/src/setImuData.cpp.o] 错误 1
+gmake[1]: *** [CMakeFiles/Makefile2:138：CMakeFiles/wallclimbpackage.dir/all] 错误 2
+gmake: *** [Makefile:146：all] 错误 2

@@ -1,0 +1,13 @@
+[0.011s] Invoking command in '/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage -- -j16 -l16
+[0.074s] [  7%] Automatic MOC and UIC for target wallclimbpackage
+[0.099s] [  7%] Built target wallclimbpackage_autogen
+[0.149s] Consolidate compiler generated dependencies of target wallclimbpackage
+[0.186s] [ 15%] Building CXX object CMakeFiles/wallclimbpackage.dir/src/mainwindow.cpp.o
+[8.241s] [ 23%] Linking CXX executable wallclimbpackage
+[10.785s] /usr/bin/ld: CMakeFiles/wallclimbpackage.dir/wallclimbpackage_autogen/mocs_compilation.cpp.o: in function `MainWindow::qt_static_metacall(QObject*, QMetaObject::Call, int, void**)':
+[10.785s] /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage/wallclimbpackage_autogen/UVLADIE3JM/moc_mainwindow.cpp:193: undefined reference to `MainWindow::displaytem(int)'
+[11.144s] collect2: error: ld returned 1 exit status
+[11.148s] gmake[2]: *** [CMakeFiles/wallclimbpackage.dir/build.make:395：wallclimbpackage] 错误 1
+[11.149s] gmake[1]: *** [CMakeFiles/Makefile2:138：CMakeFiles/wallclimbpackage.dir/all] 错误 2
+[11.149s] gmake: *** [Makefile:146：all] 错误 2
+[11.154s] Invoked command in '/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage -- -j16 -l16

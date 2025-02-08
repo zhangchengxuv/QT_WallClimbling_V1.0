@@ -1,0 +1,7 @@
+/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/speedthread.cpp:1:10: fatal error: speedthread.h: 没有那个文件或目录
+    1 | #include "speedthread.h"
+      |          ^~~~~~~~~~~~~~~
+compilation terminated.
+gmake[2]: *** [CMakeFiles/wallclimbpackage.dir/build.make:118：CMakeFiles/wallclimbpackage.dir/src/speedthread.cpp.o] 错误 1
+gmake[1]: *** [CMakeFiles/Makefile2:138：CMakeFiles/wallclimbpackage.dir/all] 错误 2
+gmake: *** [Makefile:146：all] 错误 2

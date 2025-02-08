@@ -1,0 +1,18 @@
+[ 10%] Automatic MOC and UIC for target wallclimbpackage
+[ 10%] Built target wallclimbpackage_autogen
+[ 30%] Building CXX object CMakeFiles/wallclimbpackage.dir/src/mainwindow.cpp.o
+[ 30%] Building CXX object CMakeFiles/wallclimbpackage.dir/src/setCamera.cpp.o
+/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.cpp:130:6: error: no declaration matches ‘void MainWindow::display_camera1(QImage)’
+  130 | void MainWindow::display_camera1(QImage image)
+      |      ^~~~~~~~~~
+In file included from /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.cpp:1:
+/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.h:65:10: note: candidate is: ‘void MainWindow::display_camera1(const QImage&)’
+   65 |     void display_camera1(const QImage &image);
+      |          ^~~~~~~~~~~~~~~
+/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.h:39:7: note: ‘class MainWindow’ defined here
+   39 | class MainWindow : public QMainWindow
+      |       ^~~~~~~~~~
+gmake[2]: *** [CMakeFiles/wallclimbpackage.dir/build.make:104：CMakeFiles/wallclimbpackage.dir/src/mainwindow.cpp.o] 错误 1
+gmake[2]: *** 正在等待未完成的任务....
+gmake[1]: *** [CMakeFiles/Makefile2:138：CMakeFiles/wallclimbpackage.dir/all] 错误 2
+gmake: *** [Makefile:146：all] 错误 2

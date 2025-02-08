@@ -1,0 +1,4 @@
+[0.011s] Invoking command in '/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage -- -j16 -l16
+[0.086s] [  7%] Automatic MOC and UIC for target wallclimbpackage
+[0.118s] [  7%] Built target wallclimbpackage_autogen
+[0.159s] [ 15%] Building CXX object CMakeFiles/wallclimbpackage.dir/src/settem.cpp.o

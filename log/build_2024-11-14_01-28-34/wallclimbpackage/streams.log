@@ -1,0 +1,25 @@
+[0.007s] Invoking command in '/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage -- -j12 -l12
+[0.043s] [ 16%] Automatic MOC and UIC for target wallclimbpackage
+[0.058s] [ 16%] Built target wallclimbpackage_autogen
+[0.070s] Consolidate compiler generated dependencies of target wallclimbpackage
+[0.079s] [ 33%] Building CXX object CMakeFiles/wallclimbpackage.dir/src/speedthread.cpp.o
+[0.535s] /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/speedthread.cpp:3:1: error: no declaration matches ‘speedThread::speedThread(QObject*)’
+[0.535s]     3 | speedThread::speedThread(QObject *parent)
+[0.535s]       | ^~~~~~~~~~~
+[0.535s] In file included from /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/speedthread.cpp:1:
+[0.535s] /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/include/speedthread.h:6:7: note: candidates are: ‘speedThread::speedThread(const speedThread&)’
+[0.535s]     6 | class speedThread : public QObject
+[0.535s]       |       ^~~~~~~~~~~
+[0.535s] /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/include/speedthread.h:11:5: note:                 ‘speedThread::speedThread(QWidget*)’
+[0.535s]    11 |     speedThread(QWidget *parent = nullptr) {
+[0.535s]       |     ^~~~~~~~~~~
+[0.535s] /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/include/speedthread.h:6:7: note: ‘class speedThread’ defined here
+[0.535s]     6 | class speedThread : public QObject
+[0.535s]       |       ^~~~~~~~~~~
+[0.535s] /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/speedthread.cpp:5:1: error: expected unqualified-id before ‘{’ token
+[0.535s]     5 | {}
+[0.535s]       | ^
+[0.585s] gmake[2]: *** [CMakeFiles/wallclimbpackage.dir/build.make:118：CMakeFiles/wallclimbpackage.dir/src/speedthread.cpp.o] 错误 1
+[0.585s] gmake[1]: *** [CMakeFiles/Makefile2:138：CMakeFiles/wallclimbpackage.dir/all] 错误 2
+[0.585s] gmake: *** [Makefile:146：all] 错误 2
+[0.586s] Invoked command in '/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage -- -j12 -l12

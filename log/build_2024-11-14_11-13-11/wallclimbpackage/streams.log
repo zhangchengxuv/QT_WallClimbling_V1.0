@@ -1,0 +1,13 @@
+[0.008s] Invoking command in '/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage -- -j12 -l12
+[0.044s] [ 20%] Automatic MOC and UIC for target wallclimbpackage
+[0.175s] [ 20%] Built target wallclimbpackage_autogen
+[0.194s] [ 40%] Building CXX object CMakeFiles/wallclimbpackage.dir/wallclimbpackage_autogen/mocs_compilation.cpp.o
+[0.196s] [ 80%] Building CXX object CMakeFiles/wallclimbpackage.dir/src/mainwindow.cpp.o
+[0.196s] [ 80%] Building CXX object CMakeFiles/wallclimbpackage.dir/src/main.cpp.o
+[1.715s] [100%] Linking CXX executable wallclimbpackage
+[1.860s] /usr/bin/ld: CMakeFiles/wallclimbpackage.dir/wallclimbpackage_autogen/mocs_compilation.cpp.o:(.data.rel.ro._ZTV12DriverThread[_ZTV12DriverThread]+0x70): undefined reference to `DriverThread::run()'
+[1.877s] collect2: error: ld returned 1 exit status
+[1.879s] gmake[2]: *** [CMakeFiles/wallclimbpackage.dir/build.make:132：wallclimbpackage] 错误 1
+[1.879s] gmake[1]: *** [CMakeFiles/Makefile2:138：CMakeFiles/wallclimbpackage.dir/all] 错误 2
+[1.879s] gmake: *** [Makefile:146：all] 错误 2
+[1.881s] Invoked command in '/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage -- -j12 -l12

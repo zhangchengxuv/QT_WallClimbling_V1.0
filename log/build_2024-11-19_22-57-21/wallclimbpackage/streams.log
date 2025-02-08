@@ -1,0 +1,19 @@
+[0.007s] Invoking command in '/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage -- -j12 -l12
+[0.042s] [ 10%] Automatic MOC and UIC for target wallclimbpackage
+[0.058s] [ 10%] Built target wallclimbpackage_autogen
+[0.083s] Consolidate compiler generated dependencies of target wallclimbpackage
+[0.097s] [ 20%] Building CXX object CMakeFiles/wallclimbpackage.dir/src/setCamera.cpp.o
+[3.147s] /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/setCamera.cpp: In member function ‘void Camera1DataThread::camera1_back(sensor_msgs::msg::CompressedImage_<std::allocator<void> >::SharedPtr)’:
+[3.147s] /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/setCamera.cpp:28:26: error: cannot convert ‘QImage*’ to ‘const QImage&’
+[3.147s]    28 |     emit image_1Received(img);
+[3.147s]       |                          ^~~
+[3.147s]       |                          |
+[3.147s]       |                          QImage*
+[3.147s] In file included from /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/setCamera.cpp:2:
+[3.147s] /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.h:233:40: note:   initializing argument 1 of ‘void Camera1DataThread::image_1Received(const QImage&)’
+[3.147s]   233 |     void image_1Received(const QImage &image);
+[3.147s]       |                          ~~~~~~~~~~~~~~^~~~~
+[5.181s] gmake[2]: *** [CMakeFiles/wallclimbpackage.dir/build.make:174：CMakeFiles/wallclimbpackage.dir/src/setCamera.cpp.o] 错误 1
+[5.181s] gmake[1]: *** [CMakeFiles/Makefile2:138：CMakeFiles/wallclimbpackage.dir/all] 错误 2
+[5.181s] gmake: *** [Makefile:146：all] 错误 2
+[5.183s] Invoked command in '/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage -- -j12 -l12

@@ -1,0 +1,51 @@
+[0.007s] Invoking command in '/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage -- -j12 -l12
+[0.046s] [ 12%] Automatic MOC and UIC for target wallclimbpackage
+[0.258s] [ 12%] Built target wallclimbpackage_autogen
+[0.280s] Consolidate compiler generated dependencies of target wallclimbpackage
+[0.300s] [ 37%] Building CXX object CMakeFiles/wallclimbpackage.dir/wallclimbpackage_autogen/mocs_compilation.cpp.o
+[0.300s] [ 37%] Building CXX object CMakeFiles/wallclimbpackage.dir/src/main.cpp.o
+[0.307s] [ 50%] Building CXX object CMakeFiles/wallclimbpackage.dir/src/mainwindow.cpp.o
+[0.307s] [ 62%] Building CXX object CMakeFiles/wallclimbpackage.dir/src/setDriverSpeed.cpp.o
+[0.307s] [ 75%] Building CXX object CMakeFiles/wallclimbpackage.dir/src/setArmVoltage.cpp.o
+[0.309s] [ 87%] Building CXX object CMakeFiles/wallclimbpackage.dir/src/setWheelVoltage.cpp.o
+[4.101s] In file included from /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/main.cpp:1:
+[4.101s] /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.h: In member function ‘virtual void RotatedDial::paintEvent(QPaintEvent*)’:
+[4.101s] /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.h:168:25: error: variable ‘QPainter painter’ has initializer but incomplete type
+[4.101s]   168 |         QPainter painter(this);
+[4.101s]       |                         ^
+[4.309s] In file included from /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/setDriverSpeed.cpp:1:
+[4.309s] /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.h: In member function ‘virtual void RotatedDial::paintEvent(QPaintEvent*)’:
+[4.309s] /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.h:168:25: error: variable ‘QPainter painter’ has initializer but incomplete type
+[4.309s]   168 |         QPainter painter(this);
+[4.309s]       |                         ^
+[4.465s] In file included from /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.cpp:1:
+[4.465s] /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.h: In member function ‘virtual void RotatedDial::paintEvent(QPaintEvent*)’:
+[4.465s] /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.h:168:25: error: variable ‘QPainter painter’ has initializer but incomplete type
+[4.465s]   168 |         QPainter painter(this);
+[4.465s]       |                         ^
+[4.486s] In file included from /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/setArmVoltage.cpp:1:
+[4.486s] /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.h: In member function ‘virtual void RotatedDial::paintEvent(QPaintEvent*)’:
+[4.486s] /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.h:168:25: error: variable ‘QPainter painter’ has initializer but incomplete type
+[4.486s]   168 |         QPainter painter(this);
+[4.486s]       |                         ^
+[4.497s] In file included from /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/setWheelVoltage.cpp:1:
+[4.498s] /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.h: In member function ‘virtual void RotatedDial::paintEvent(QPaintEvent*)’:
+[4.498s] /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.h:168:25: error: variable ‘QPainter painter’ has initializer but incomplete type
+[4.498s]   168 |         QPainter painter(this);
+[4.498s]       |                         ^
+[4.498s] In file included from /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage/wallclimbpackage_autogen/UVLADIE3JM/moc_mainwindow.cpp:10,
+[4.498s]                  from /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage/wallclimbpackage_autogen/mocs_compilation.cpp:2:
+[4.498s] /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage/wallclimbpackage_autogen/UVLADIE3JM/../../../../src/wallclimbpackage/src/mainwindow.h: In member function ‘virtual void RotatedDial::paintEvent(QPaintEvent*)’:
+[4.498s] /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage/wallclimbpackage_autogen/UVLADIE3JM/../../../../src/wallclimbpackage/src/mainwindow.h:168:25: error: variable ‘QPainter painter’ has initializer but incomplete type
+[4.498s]   168 |         QPainter painter(this);
+[4.498s]       |                         ^
+[4.503s] gmake[2]: *** [CMakeFiles/wallclimbpackage.dir/build.make:90：CMakeFiles/wallclimbpackage.dir/src/main.cpp.o] 错误 1
+[4.503s] gmake[2]: *** 正在等待未完成的任务....
+[5.004s] gmake[2]: *** [CMakeFiles/wallclimbpackage.dir/build.make:104：CMakeFiles/wallclimbpackage.dir/src/mainwindow.cpp.o] 错误 1
+[5.108s] gmake[2]: *** [CMakeFiles/wallclimbpackage.dir/build.make:118：CMakeFiles/wallclimbpackage.dir/src/setDriverSpeed.cpp.o] 错误 1
+[5.116s] gmake[2]: *** [CMakeFiles/wallclimbpackage.dir/build.make:76：CMakeFiles/wallclimbpackage.dir/wallclimbpackage_autogen/mocs_compilation.cpp.o] 错误 1
+[5.313s] gmake[2]: *** [CMakeFiles/wallclimbpackage.dir/build.make:146：CMakeFiles/wallclimbpackage.dir/src/setArmVoltage.cpp.o] 错误 1
+[5.317s] gmake[2]: *** [CMakeFiles/wallclimbpackage.dir/build.make:132：CMakeFiles/wallclimbpackage.dir/src/setWheelVoltage.cpp.o] 错误 1
+[5.318s] gmake[1]: *** [CMakeFiles/Makefile2:138：CMakeFiles/wallclimbpackage.dir/all] 错误 2
+[5.318s] gmake: *** [Makefile:146：all] 错误 2
+[5.319s] Invoked command in '/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage -- -j12 -l12

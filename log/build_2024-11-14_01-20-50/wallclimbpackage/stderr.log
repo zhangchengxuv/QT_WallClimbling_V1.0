@@ -1,0 +1,6 @@
+/usr/bin/ld: CMakeFiles/wallclimbpackage.dir/src/speedthread.cpp.o: in function `speedThread::speedThread(QObject*)':
+/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/speedthread.cpp:4: undefined reference to `vtable for speedThread'
+collect2: error: ld returned 1 exit status
+gmake[2]: *** [CMakeFiles/wallclimbpackage.dir/build.make:148：wallclimbpackage] 错误 1
+gmake[1]: *** [CMakeFiles/Makefile2:138：CMakeFiles/wallclimbpackage.dir/all] 错误 2
+gmake: *** [Makefile:146：all] 错误 2

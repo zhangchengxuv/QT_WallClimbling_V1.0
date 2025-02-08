@@ -1,0 +1,65 @@
+[0.007s] Invoking command in '/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage -- -j12 -l12
+[0.026s] -- Found ament_cmake: 1.3.10 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.118s] -- Found rclcpp: 16.0.10 (/opt/ros/humble/share/rclcpp/cmake)
+[0.158s] -- Found rosidl_generator_c: 3.1.5 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.164s] -- Found rosidl_adapter: 3.1.5 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.173s] -- Found rosidl_generator_cpp: 3.1.5 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.186s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.201s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.245s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.248s] -- Found rmw_fastrtps_cpp: 6.2.7 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[0.328s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[0.350s] -- Found FastRTPS: /opt/ros/humble/include  
+[0.382s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.392s] -- Looking for pthread.h
+[0.445s] -- Looking for pthread.h - found
+[0.445s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[0.496s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[0.496s] -- Found Threads: TRUE  
+[0.544s] -- Found ament_lint_auto: 0.12.11 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[0.586s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[0.587s] -- Configured cppcheck include dirs: /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/include;/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src
+[0.587s] -- Configured cppcheck exclude dirs and/or files: 
+[0.587s] -- Added test 'lint_cmake' to check CMake code style
+[0.588s] -- Added test 'uncrustify' to check C / C++ code style
+[0.588s] -- Configured uncrustify additional arguments: 
+[0.588s] -- Added test 'xmllint' to check XML markup files
+[0.589s] -- Configuring done
+[0.607s] -- Generating done
+[0.608s] -- Build files have been written to: /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage
+[0.634s] [ 16%] Automatic MOC and UIC for target wallclimbpackage
+[0.647s] [ 16%] Built target wallclimbpackage_autogen
+[0.659s] Consolidate compiler generated dependencies of target wallclimbpackage
+[0.667s] [ 33%] Building CXX object CMakeFiles/wallclimbpackage.dir/wallclimbpackage_autogen/mocs_compilation.cpp.o
+[0.667s] [ 50%] Building CXX object CMakeFiles/wallclimbpackage.dir/src/main.cpp.o
+[0.667s] [ 66%] Building CXX object CMakeFiles/wallclimbpackage.dir/src/mainwindow.cpp.o
+[0.668s] [ 83%] Building CXX object CMakeFiles/wallclimbpackage.dir/src/setDriverSpeed.cpp.o
+[0.746s] In file included from /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage/wallclimbpackage_autogen/UVLADIE3JM/moc_mainwindow.cpp:10,
+[0.746s]                  from /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage/wallclimbpackage_autogen/mocs_compilation.cpp:2:
+[0.746s] /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage/wallclimbpackage_autogen/UVLADIE3JM/../../../../src/wallclimbpackage/src/mainwindow.h:7:10: fatal error: rclcpp/rclcpp.hpp: 没有那个文件或目录
+[0.746s]     7 | #include <rclcpp/rclcpp.hpp>
+[0.746s]       |          ^~~~~~~~~~~~~~~~~~~
+[0.746s] compilation terminated.
+[0.747s] In file included from /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/setDriverSpeed.cpp:1:
+[0.747s] /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.h:7:10: fatal error: rclcpp/rclcpp.hpp: 没有那个文件或目录
+[0.747s]     7 | #include <rclcpp/rclcpp.hpp>
+[0.747s]       |          ^~~~~~~~~~~~~~~~~~~
+[0.747s] compilation terminated.
+[0.747s] In file included from /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/main.cpp:1:
+[0.747s] /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.h:7:10: fatal error: rclcpp/rclcpp.hpp: 没有那个文件或目录
+[0.747s]     7 | #include <rclcpp/rclcpp.hpp>
+[0.747s]       |          ^~~~~~~~~~~~~~~~~~~
+[0.747s] compilation terminated.
+[0.747s] In file included from /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.cpp:1:
+[0.747s] /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.h:7:10: fatal error: rclcpp/rclcpp.hpp: 没有那个文件或目录
+[0.747s]     7 | #include <rclcpp/rclcpp.hpp>
+[0.747s]       |          ^~~~~~~~~~~~~~~~~~~
+[0.747s] compilation terminated.
+[0.751s] gmake[2]: *** [CMakeFiles/wallclimbpackage.dir/build.make:90：CMakeFiles/wallclimbpackage.dir/src/main.cpp.o] 错误 1
+[0.751s] gmake[2]: *** 正在等待未完成的任务....
+[0.751s] gmake[2]: *** [CMakeFiles/wallclimbpackage.dir/build.make:76：CMakeFiles/wallclimbpackage.dir/wallclimbpackage_autogen/mocs_compilation.cpp.o] 错误 1
+[0.751s] gmake[2]: *** [CMakeFiles/wallclimbpackage.dir/build.make:104：CMakeFiles/wallclimbpackage.dir/src/mainwindow.cpp.o] 错误 1
+[0.751s] gmake[2]: *** [CMakeFiles/wallclimbpackage.dir/build.make:118：CMakeFiles/wallclimbpackage.dir/src/setDriverSpeed.cpp.o] 错误 1
+[0.751s] gmake[1]: *** [CMakeFiles/Makefile2:138：CMakeFiles/wallclimbpackage.dir/all] 错误 2
+[0.752s] gmake: *** [Makefile:146：all] 错误 2
+[0.753s] Invoked command in '/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage -- -j12 -l12

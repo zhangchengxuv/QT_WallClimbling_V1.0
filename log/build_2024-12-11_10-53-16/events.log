@@ -1,0 +1,191 @@
+[0.000000] (-) TimerEvent: {}
+[0.000199] (wallclimbpackage) JobQueued: {'identifier': 'wallclimbpackage', 'dependencies': OrderedDict()}
+[0.000248] (wallclimbpackage) JobStarted: {'identifier': 'wallclimbpackage'}
+[0.014249] (wallclimbpackage) JobProgress: {'identifier': 'wallclimbpackage', 'progress': 'cmake'}
+[0.016557] (wallclimbpackage) JobProgress: {'identifier': 'wallclimbpackage', 'progress': 'build'}
+[0.017477] (wallclimbpackage) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage', '--', '-j16', '-l16'], 'cwd': '/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('LANGUAGE', 'zh_CN:en'), ('LC_TIME', 'zh_CN.UTF-8'), ('USER', 'zhangchenxu'), ('XDG_SESSION_TYPE', 'x11'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('SHLVL', '1'), ('HOME', '/home/zhangchenxu'), ('DESKTOP_SESSION', 'ubuntu'), ('QTDIR', '/home/zhangchenxu/Qt/6.7.2/gcc_64'), ('GIO_LAUNCHED_DESKTOP_FILE', '/home/zhangchenxu/.local/share/applications/org.qt-project.qtcreator.desktop'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('ROS_PYTHON_VERSION', '3'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('MANAGERPID', '1306'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path'), ('SYSTEMD_EXEC_PID', '1488'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '4183'), ('COLCON_PREFIX_PATH', '/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/install'), ('IM_CONFIG_PHASE', '1'), ('QT_QPA_PLATFORMTHEME', 'qt5ct'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'fcitx'), ('LOGNAME', 'zhangchenxu'), ('JOURNAL_STREAM', '8:3776'), ('_', '/usr/bin/env'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('QSG_RHI_BACKEND', 'opengl'), ('USERNAME', 'zhangchenxu'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('INVOCATION_ID', '8e4112e23f704fe88e6e54084ed3cac6'), ('PAPERSIZE', 'a4'), ('SESSION_MANAGER', 'local/chenxz-pc:@/tmp/.ICE-unix/1461,unix/chenxz-pc:/tmp/.ICE-unix/1461'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('XDG_MENU_PREFIX', 'gnome-'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':1'), ('LANG', 'zh_CN.UTF-8'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XMODIFIERS', '@im'), ('AMENT_PREFIX_PATH', '/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/install/wallclimbpackage:/opt/ros/humble'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('LC_NAME', 'zh_CN.UTF-8'), ('SHELL', '/bin/bash'), ('GDMSESSION', 'ubuntu'), ('QT_ACCESSIBILITY', '1'), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('QT_IM_MODULE', 'fcitx'), ('PWD', '/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage'), ('CLUTTER_IM_MODULE', 'fcitx'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_PAPER', 'zh_CN.UTF-8'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/install/wallclimbpackage:/opt/ros/humble')]), 'shell': False}
+[0.099089] (-) TimerEvent: {}
+[0.116836] (wallclimbpackage) StdoutLine: {'line': b'[  7%] Automatic MOC and UIC for target wallclimbpackage\n'}
+[0.140978] (wallclimbpackage) StdoutLine: {'line': b"AutoUic: /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.ui: Warning: The name 'layoutWidget' (QWidget) is already in use, defaulting to 'layoutWidget1'.\n"}
+[0.141157] (wallclimbpackage) StdoutLine: {'line': b"/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.ui: Warning: The name 'layoutWidget' (QWidget) is already in use, defaulting to 'layoutWidget2'.\n"}
+[0.141213] (wallclimbpackage) StdoutLine: {'line': b"/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.ui: Warning: The name 'layoutWidget' (QWidget) is already in use, defaulting to 'layoutWidget3'.\n"}
+[0.199219] (-) TimerEvent: {}
+[0.299575] (-) TimerEvent: {}
+[0.399942] (-) TimerEvent: {}
+[0.500339] (-) TimerEvent: {}
+[0.576332] (wallclimbpackage) StdoutLine: {'line': b'[  7%] Built target wallclimbpackage_autogen\n'}
+[0.600492] (-) TimerEvent: {}
+[0.637632] (wallclimbpackage) StdoutLine: {'line': b'[ 15%] Building CXX object CMakeFiles/wallclimbpackage.dir/src/main.cpp.o\n'}
+[0.640330] (wallclimbpackage) StdoutLine: {'line': b'[ 23%] Building CXX object CMakeFiles/wallclimbpackage.dir/src/mainwindow.cpp.o\n'}
+[0.641440] (wallclimbpackage) StdoutLine: {'line': b'[ 30%] Building CXX object CMakeFiles/wallclimbpackage.dir/wallclimbpackage_autogen/mocs_compilation.cpp.o\n'}
+[0.643563] (wallclimbpackage) StdoutLine: {'line': b'[ 46%] Building CXX object CMakeFiles/wallclimbpackage.dir/src/setWheelVoltage.cpp.o\n'}
+[0.643880] (wallclimbpackage) StdoutLine: {'line': b'[ 46%] Building CXX object CMakeFiles/wallclimbpackage.dir/src/setArmVoltage.cpp.o\n'}
+[0.644020] (wallclimbpackage) StdoutLine: {'line': b'[ 53%] Building CXX object CMakeFiles/wallclimbpackage.dir/src/setImuData.cpp.o\n'}
+[0.645133] (wallclimbpackage) StdoutLine: {'line': b'[ 69%] Building CXX object CMakeFiles/wallclimbpackage.dir/src/setCamera.cpp.o\n'}
+[0.645424] (wallclimbpackage) StdoutLine: {'line': b'[ 69%] Building CXX object CMakeFiles/wallclimbpackage.dir/src/setDriverSpeed.cpp.o\n'}
+[0.646844] (wallclimbpackage) StdoutLine: {'line': b'[ 76%] Building CXX object CMakeFiles/wallclimbpackage.dir/src/setWeighData.cpp.o\n'}
+[0.648153] (wallclimbpackage) StdoutLine: {'line': b'[ 84%] Building CXX object CMakeFiles/wallclimbpackage.dir/src/setSpeedaData.cpp.o\n'}
+[0.660550] (wallclimbpackage) StdoutLine: {'line': b'[ 92%] Building CXX object CMakeFiles/wallclimbpackage.dir/src/settem.cpp.o\n'}
+[0.700626] (-) TimerEvent: {}
+[0.800976] (-) TimerEvent: {}
+[0.901337] (-) TimerEvent: {}
+[1.001893] (-) TimerEvent: {}
+[1.102235] (-) TimerEvent: {}
+[1.202603] (-) TimerEvent: {}
+[1.303087] (-) TimerEvent: {}
+[1.403599] (-) TimerEvent: {}
+[1.504040] (-) TimerEvent: {}
+[1.604504] (-) TimerEvent: {}
+[1.705285] (-) TimerEvent: {}
+[1.805760] (-) TimerEvent: {}
+[1.908596] (-) TimerEvent: {}
+[2.009115] (-) TimerEvent: {}
+[2.109592] (-) TimerEvent: {}
+[2.210049] (-) TimerEvent: {}
+[2.310538] (-) TimerEvent: {}
+[2.411009] (-) TimerEvent: {}
+[2.511476] (-) TimerEvent: {}
+[2.611928] (-) TimerEvent: {}
+[2.712370] (-) TimerEvent: {}
+[2.812821] (-) TimerEvent: {}
+[2.916581] (-) TimerEvent: {}
+[3.017034] (-) TimerEvent: {}
+[3.117521] (-) TimerEvent: {}
+[3.217956] (-) TimerEvent: {}
+[3.318422] (-) TimerEvent: {}
+[3.418874] (-) TimerEvent: {}
+[3.519302] (-) TimerEvent: {}
+[3.619745] (-) TimerEvent: {}
+[3.720218] (-) TimerEvent: {}
+[3.820722] (-) TimerEvent: {}
+[3.922768] (-) TimerEvent: {}
+[4.023182] (-) TimerEvent: {}
+[4.123571] (-) TimerEvent: {}
+[4.223991] (-) TimerEvent: {}
+[4.324425] (-) TimerEvent: {}
+[4.424895] (-) TimerEvent: {}
+[4.525351] (-) TimerEvent: {}
+[4.625786] (-) TimerEvent: {}
+[4.726222] (-) TimerEvent: {}
+[4.826690] (-) TimerEvent: {}
+[4.930561] (-) TimerEvent: {}
+[5.030975] (-) TimerEvent: {}
+[5.131517] (-) TimerEvent: {}
+[5.231952] (-) TimerEvent: {}
+[5.332396] (-) TimerEvent: {}
+[5.432870] (-) TimerEvent: {}
+[5.533311] (-) TimerEvent: {}
+[5.633772] (-) TimerEvent: {}
+[5.734216] (-) TimerEvent: {}
+[5.834723] (-) TimerEvent: {}
+[5.935170] (-) TimerEvent: {}
+[6.035563] (-) TimerEvent: {}
+[6.135989] (-) TimerEvent: {}
+[6.236434] (-) TimerEvent: {}
+[6.336909] (-) TimerEvent: {}
+[6.437320] (-) TimerEvent: {}
+[6.537767] (-) TimerEvent: {}
+[6.638177] (-) TimerEvent: {}
+[6.738589] (-) TimerEvent: {}
+[6.838995] (-) TimerEvent: {}
+[6.939412] (-) TimerEvent: {}
+[7.039871] (-) TimerEvent: {}
+[7.140287] (-) TimerEvent: {}
+[7.240735] (-) TimerEvent: {}
+[7.341171] (-) TimerEvent: {}
+[7.441682] (-) TimerEvent: {}
+[7.542834] (-) TimerEvent: {}
+[7.643262] (-) TimerEvent: {}
+[7.743726] (-) TimerEvent: {}
+[7.844152] (-) TimerEvent: {}
+[7.944618] (-) TimerEvent: {}
+[8.045317] (-) TimerEvent: {}
+[8.146030] (-) TimerEvent: {}
+[8.246530] (-) TimerEvent: {}
+[8.346986] (-) TimerEvent: {}
+[8.448007] (-) TimerEvent: {}
+[8.549854] (-) TimerEvent: {}
+[8.650587] (-) TimerEvent: {}
+[8.752011] (-) TimerEvent: {}
+[8.852534] (-) TimerEvent: {}
+[8.952955] (-) TimerEvent: {}
+[9.053368] (-) TimerEvent: {}
+[9.153809] (-) TimerEvent: {}
+[9.254254] (-) TimerEvent: {}
+[9.354702] (-) TimerEvent: {}
+[9.455092] (-) TimerEvent: {}
+[9.555489] (-) TimerEvent: {}
+[9.655828] (-) TimerEvent: {}
+[9.756175] (-) TimerEvent: {}
+[9.856529] (-) TimerEvent: {}
+[9.956874] (-) TimerEvent: {}
+[10.057205] (-) TimerEvent: {}
+[10.157554] (-) TimerEvent: {}
+[10.257914] (-) TimerEvent: {}
+[10.358272] (-) TimerEvent: {}
+[10.458643] (-) TimerEvent: {}
+[10.558958] (-) TimerEvent: {}
+[10.659353] (-) TimerEvent: {}
+[10.760195] (-) TimerEvent: {}
+[10.862136] (-) TimerEvent: {}
+[10.962639] (-) TimerEvent: {}
+[11.064100] (-) TimerEvent: {}
+[11.164551] (-) TimerEvent: {}
+[11.264908] (-) TimerEvent: {}
+[11.367594] (-) TimerEvent: {}
+[11.468058] (-) TimerEvent: {}
+[11.568529] (-) TimerEvent: {}
+[11.668965] (-) TimerEvent: {}
+[11.770195] (-) TimerEvent: {}
+[11.870692] (-) TimerEvent: {}
+[11.971106] (-) TimerEvent: {}
+[12.071573] (-) TimerEvent: {}
+[12.172129] (-) TimerEvent: {}
+[12.272790] (-) TimerEvent: {}
+[12.373212] (-) TimerEvent: {}
+[12.473889] (-) TimerEvent: {}
+[12.575158] (-) TimerEvent: {}
+[12.675549] (-) TimerEvent: {}
+[12.775918] (-) TimerEvent: {}
+[12.876471] (-) TimerEvent: {}
+[12.976980] (-) TimerEvent: {}
+[13.077493] (-) TimerEvent: {}
+[13.177909] (-) TimerEvent: {}
+[13.278314] (-) TimerEvent: {}
+[13.378744] (-) TimerEvent: {}
+[13.479166] (-) TimerEvent: {}
+[13.579593] (-) TimerEvent: {}
+[13.679984] (-) TimerEvent: {}
+[13.780372] (-) TimerEvent: {}
+[13.880826] (-) TimerEvent: {}
+[13.981223] (-) TimerEvent: {}
+[14.081654] (-) TimerEvent: {}
+[14.182151] (-) TimerEvent: {}
+[14.282572] (-) TimerEvent: {}
+[14.383004] (-) TimerEvent: {}
+[14.483420] (-) TimerEvent: {}
+[14.583955] (-) TimerEvent: {}
+[14.685008] (-) TimerEvent: {}
+[14.785415] (-) TimerEvent: {}
+[14.885860] (-) TimerEvent: {}
+[14.986288] (-) TimerEvent: {}
+[15.086727] (-) TimerEvent: {}
+[15.187120] (-) TimerEvent: {}
+[15.287568] (-) TimerEvent: {}
+[15.388025] (-) TimerEvent: {}
+[15.488489] (-) TimerEvent: {}
+[15.588888] (-) TimerEvent: {}
+[15.702818] (-) TimerEvent: {}
+[15.803224] (-) TimerEvent: {}
+[15.903608] (-) TimerEvent: {}
+[16.003997] (-) TimerEvent: {}
+[16.104420] (-) TimerEvent: {}
+[16.204874] (-) TimerEvent: {}
+[16.305262] (-) TimerEvent: {}
+[16.405715] (-) TimerEvent: {}
+[16.506145] (-) TimerEvent: {}
+[16.606544] (-) TimerEvent: {}
+[16.706914] (-) TimerEvent: {}
+[16.807274] (-) TimerEvent: {}
+[16.907681] (-) TimerEvent: {}
+[17.008045] (-) TimerEvent: {}

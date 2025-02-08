@@ -1,0 +1,43 @@
+[0.008s] Invoking command in '/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage -- -j12 -l12
+[0.045s] [ 14%] Automatic MOC and UIC for target wallclimbpackage
+[0.255s] [ 14%] Built target wallclimbpackage_autogen
+[0.282s] [ 42%] Building CXX object CMakeFiles/wallclimbpackage.dir/src/main.cpp.o
+[0.282s] [ 42%] Building CXX object CMakeFiles/wallclimbpackage.dir/wallclimbpackage_autogen/mocs_compilation.cpp.o
+[0.282s] [ 57%] Building CXX object CMakeFiles/wallclimbpackage.dir/src/mainwindow.cpp.o
+[0.285s] [ 71%] Building CXX object CMakeFiles/wallclimbpackage.dir/src/setWheelVoltage.cpp.o
+[0.285s] [ 85%] Building CXX object CMakeFiles/wallclimbpackage.dir/src/setDriverSpeed.cpp.o
+[3.657s] In file included from /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/setWheelVoltage.cpp:1:
+[3.657s] /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.h:147:2: error: expected ‘;’ after class definition
+[3.657s]   147 | }
+[3.657s]       |  ^
+[3.657s]       |  ;
+[3.785s] In file included from /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/setDriverSpeed.cpp:1:
+[3.785s] /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.h:147:2: error: expected ‘;’ after class definition
+[3.785s]   147 | }
+[3.785s]       |  ^
+[3.785s]       |  ;
+[3.830s] In file included from /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/main.cpp:1:
+[3.830s] /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.h:147:2: error: expected ‘;’ after class definition
+[3.830s]   147 | }
+[3.830s]       |  ^
+[3.831s]       |  ;
+[4.136s] In file included from /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage/wallclimbpackage_autogen/UVLADIE3JM/moc_mainwindow.cpp:10,
+[4.136s]                  from /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage/wallclimbpackage_autogen/mocs_compilation.cpp:2:
+[4.136s] /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage/wallclimbpackage_autogen/UVLADIE3JM/../../../../src/wallclimbpackage/src/mainwindow.h:147:2: error: expected ‘;’ after class definition
+[4.136s]   147 | }
+[4.136s]       |  ^
+[4.136s]       |  ;
+[4.201s] In file included from /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.cpp:1:
+[4.201s] /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.h:147:2: error: expected ‘;’ after class definition
+[4.201s]   147 | }
+[4.201s]       |  ^
+[4.201s]       |  ;
+[4.232s] gmake[2]: *** [CMakeFiles/wallclimbpackage.dir/build.make:90：CMakeFiles/wallclimbpackage.dir/src/main.cpp.o] 错误 1
+[4.232s] gmake[2]: *** 正在等待未完成的任务....
+[4.309s] gmake[2]: *** [CMakeFiles/wallclimbpackage.dir/build.make:132：CMakeFiles/wallclimbpackage.dir/src/setWheelVoltage.cpp.o] 错误 1
+[4.430s] gmake[2]: *** [CMakeFiles/wallclimbpackage.dir/build.make:118：CMakeFiles/wallclimbpackage.dir/src/setDriverSpeed.cpp.o] 错误 1
+[4.670s] gmake[2]: *** [CMakeFiles/wallclimbpackage.dir/build.make:76：CMakeFiles/wallclimbpackage.dir/wallclimbpackage_autogen/mocs_compilation.cpp.o] 错误 1
+[4.768s] gmake[2]: *** [CMakeFiles/wallclimbpackage.dir/build.make:104：CMakeFiles/wallclimbpackage.dir/src/mainwindow.cpp.o] 错误 1
+[4.768s] gmake[1]: *** [CMakeFiles/Makefile2:138：CMakeFiles/wallclimbpackage.dir/all] 错误 2
+[4.769s] gmake: *** [Makefile:146：all] 错误 2
+[4.780s] Invoked command in '/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage -- -j12 -l12

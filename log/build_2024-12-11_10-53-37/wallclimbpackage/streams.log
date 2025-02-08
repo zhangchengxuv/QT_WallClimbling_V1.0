@@ -1,0 +1,13 @@
+[0.019s] Invoking command in '/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage -- -j16 -l16
+[0.180s] [  7%] Automatic MOC and UIC for target wallclimbpackage
+[0.212s] [  7%] Built target wallclimbpackage_autogen
+[0.273s] Consolidate compiler generated dependencies of target wallclimbpackage
+[0.298s] [ 15%] Linking CXX executable wallclimbpackage
+[2.193s] /usr/bin/ld: CMakeFiles/wallclimbpackage.dir/wallclimbpackage_autogen/mocs_compilation.cpp.o:(.data.rel.ro._ZTV17Camera1DataThread[_ZTV17Camera1DataThread]+0x70): undefined reference to `Camera1DataThread::run()'
+[2.193s] /usr/bin/ld: CMakeFiles/wallclimbpackage.dir/wallclimbpackage_autogen/mocs_compilation.cpp.o:(.data.rel.ro._ZTV15WeighDataThread[_ZTV15WeighDataThread]+0x70): undefined reference to `WeighDataThread::run()'
+[2.193s] /usr/bin/ld: CMakeFiles/wallclimbpackage.dir/wallclimbpackage_autogen/mocs_compilation.cpp.o:(.data.rel.ro._ZTV13ImuDataThread[_ZTV13ImuDataThread]+0x70): undefined reference to `ImuDataThread::run()'
+[2.393s] collect2: error: ld returned 1 exit status
+[2.396s] gmake[2]: *** [CMakeFiles/wallclimbpackage.dir/build.make:395：wallclimbpackage] 错误 1
+[2.397s] gmake[1]: *** [CMakeFiles/Makefile2:138：CMakeFiles/wallclimbpackage.dir/all] 错误 2
+[2.397s] gmake: *** [Makefile:146：all] 错误 2
+[2.402s] Invoked command in '/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage -- -j16 -l16

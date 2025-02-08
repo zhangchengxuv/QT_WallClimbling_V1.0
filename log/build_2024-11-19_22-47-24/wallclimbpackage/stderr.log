@@ -1,0 +1,4 @@
+/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.cpp: In member function ‘void MainWindow::display_camera1(const QImage&)’:
+/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.cpp:130:48: warning: unused parameter ‘image’ [-Wunused-parameter]
+  130 | void MainWindow::display_camera1(const QImage &image)
+      |                                  ~~~~~~~~~~~~~~^~~~~

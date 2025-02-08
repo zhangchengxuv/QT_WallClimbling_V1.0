@@ -1,0 +1,12 @@
+/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.cpp:111:6: error: no declaration matches ‘void MainWindow::on_twistKeyboard_clicked()’
+  111 | void MainWindow::on_twistKeyboard_clicked()
+      |      ^~~~~~~~~~
+/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.cpp:111:6: note: no functions named ‘void MainWindow::on_twistKeyboard_clicked()’
+In file included from /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.cpp:1:
+/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.h:41:7: note: ‘class MainWindow’ defined here
+   41 | class MainWindow : public QMainWindow
+      |       ^~~~~~~~~~
+gmake[2]: *** [CMakeFiles/wallclimbpackage.dir/build.make:104：CMakeFiles/wallclimbpackage.dir/src/mainwindow.cpp.o] 错误 1
+gmake[2]: *** 正在等待未完成的任务....
+gmake[1]: *** [CMakeFiles/Makefile2:138：CMakeFiles/wallclimbpackage.dir/all] 错误 2
+gmake: *** [Makefile:146：all] 错误 2

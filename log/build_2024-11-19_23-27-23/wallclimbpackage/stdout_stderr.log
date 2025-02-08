@@ -1,0 +1,23 @@
+[ 10%] Automatic MOC and UIC for target wallclimbpackage
+[ 10%] Built target wallclimbpackage_autogen
+Consolidate compiler generated dependencies of target wallclimbpackage
+[ 20%] Building CXX object CMakeFiles/wallclimbpackage.dir/src/main.cpp.o
+[ 30%] Building CXX object CMakeFiles/wallclimbpackage.dir/src/mainwindow.cpp.o
+[ 40%] Building CXX object CMakeFiles/wallclimbpackage.dir/wallclimbpackage_autogen/mocs_compilation.cpp.o
+[ 50%] Building CXX object CMakeFiles/wallclimbpackage.dir/src/setDriverSpeed.cpp.o
+[ 60%] Building CXX object CMakeFiles/wallclimbpackage.dir/src/setWheelVoltage.cpp.o
+[ 70%] Building CXX object CMakeFiles/wallclimbpackage.dir/src/setArmVoltage.cpp.o
+[ 80%] Building CXX object CMakeFiles/wallclimbpackage.dir/src/setImuData.cpp.o
+[ 90%] Building CXX object CMakeFiles/wallclimbpackage.dir/src/setCamera.cpp.o
+/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.cpp: In constructor ‘MainWindow::MainWindow(QWidget*)’:
+/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.cpp:40:51: error: ‘image_1Received’ is not a member of ‘Camera1DataThread’
+   40 |     connect(camera1DataThread,&Camera1DataThread::image_1Received,this,&MainWindow::display_camera1);
+      |                                                   ^~~~~~~~~~~~~~~
+/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.cpp: In member function ‘void MainWindow::display_camera1(cv::Mat)’:
+/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.cpp:130:42: warning: unused parameter ‘img1’ [-Wunused-parameter]
+  130 | void MainWindow::display_camera1(cv::Mat img1)
+      |                                  ~~~~~~~~^~~~
+gmake[2]: *** [CMakeFiles/wallclimbpackage.dir/build.make:104：CMakeFiles/wallclimbpackage.dir/src/mainwindow.cpp.o] 错误 1
+gmake[2]: *** 正在等待未完成的任务....
+gmake[1]: *** [CMakeFiles/Makefile2:138：CMakeFiles/wallclimbpackage.dir/all] 错误 2
+gmake: *** [Makefile:146：all] 错误 2

@@ -1,0 +1,11 @@
+/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage/CMakeFiles/uninstall.dir
+/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage/CMakeFiles/wallclimbpackage_uninstall.dir
+/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage/CMakeFiles/wallclimbpackage.dir
+/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage/CMakeFiles/test.dir
+/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage/CMakeFiles/edit_cache.dir
+/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage/CMakeFiles/rebuild_cache.dir
+/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage/CMakeFiles/list_install_components.dir
+/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage/CMakeFiles/install.dir
+/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage/CMakeFiles/install/local.dir
+/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage/CMakeFiles/install/strip.dir
+/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage/CMakeFiles/wallclimbpackage_autogen.dir

@@ -1,0 +1,139 @@
+[0.000000] (-) TimerEvent: {}
+[0.000303] (wallclimbpackage) JobQueued: {'identifier': 'wallclimbpackage', 'dependencies': OrderedDict()}
+[0.000451] (wallclimbpackage) JobStarted: {'identifier': 'wallclimbpackage'}
+[0.005960] (wallclimbpackage) JobProgress: {'identifier': 'wallclimbpackage', 'progress': 'cmake'}
+[0.006675] (wallclimbpackage) JobProgress: {'identifier': 'wallclimbpackage', 'progress': 'build'}
+[0.006695] (wallclimbpackage) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage', '--', '-j12', '-l12'], 'cwd': '/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('LANGUAGE', 'zh_CN:en'), ('LC_TIME', 'zh_CN.UTF-8'), ('USER', 'zhangchenxu'), ('XDG_SESSION_TYPE', 'x11'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('SHLVL', '1'), ('HOME', '/home/zhangchenxu'), ('DESKTOP_SESSION', 'ubuntu'), ('QTDIR', '/home/zhangchenxu/Qt/6.7.2/gcc_64'), ('GIO_LAUNCHED_DESKTOP_FILE', '/home/zhangchenxu/.local/share/applications/org.qt-project.qtcreator.desktop'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('ROS_PYTHON_VERSION', '3'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('MANAGERPID', '1230'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path'), ('SYSTEMD_EXEC_PID', '1413'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '11261'), ('COLCON_PREFIX_PATH', '/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/install'), ('IM_CONFIG_PHASE', '1'), ('QT_QPA_PLATFORMTHEME', 'qt5ct'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'fcitx'), ('LOGNAME', 'zhangchenxu'), ('JOURNAL_STREAM', '8:15675'), ('_', '/usr/bin/env'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('QSG_RHI_BACKEND', 'opengl'), ('USERNAME', 'zhangchenxu'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('INVOCATION_ID', '9cdffbbd7b9d46c08acde3f426d54064'), ('PAPERSIZE', 'a4'), ('SESSION_MANAGER', 'local/chenxz-pc:@/tmp/.ICE-unix/1384,unix/chenxz-pc:/tmp/.ICE-unix/1384'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('XDG_MENU_PREFIX', 'gnome-'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':1'), ('LANG', 'zh_CN.UTF-8'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XMODIFIERS', '@im'), ('AMENT_PREFIX_PATH', '/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/install/wallclimbpackage:/opt/ros/humble'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('LC_NAME', 'zh_CN.UTF-8'), ('SHELL', '/bin/bash'), ('GDMSESSION', 'ubuntu'), ('QT_ACCESSIBILITY', '1'), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('QT_IM_MODULE', 'fcitx'), ('PWD', '/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage'), ('CLUTTER_IM_MODULE', 'fcitx'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_PAPER', 'zh_CN.UTF-8'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/install/wallclimbpackage:/opt/ros/humble')]), 'shell': False}
+[0.043902] (wallclimbpackage) StdoutLine: {'line': b'[ 12%] Automatic MOC and UIC for target wallclimbpackage\n'}
+[0.099877] (-) TimerEvent: {}
+[0.200117] (-) TimerEvent: {}
+[0.250308] (wallclimbpackage) StdoutLine: {'line': b'[ 12%] Built target wallclimbpackage_autogen\n'}
+[0.270164] (wallclimbpackage) StdoutLine: {'line': b'Consolidate compiler generated dependencies of target wallclimbpackage\n'}
+[0.286566] (wallclimbpackage) StdoutLine: {'line': b'[ 37%] Building CXX object CMakeFiles/wallclimbpackage.dir/src/mainwindow.cpp.o\n'}
+[0.286737] (wallclimbpackage) StdoutLine: {'line': b'[ 37%] Building CXX object CMakeFiles/wallclimbpackage.dir/src/main.cpp.o\n'}
+[0.286805] (wallclimbpackage) StdoutLine: {'line': b'[ 50%] Building CXX object CMakeFiles/wallclimbpackage.dir/wallclimbpackage_autogen/mocs_compilation.cpp.o\n'}
+[0.286867] (wallclimbpackage) StdoutLine: {'line': b'[ 62%] Building CXX object CMakeFiles/wallclimbpackage.dir/src/setDriverSpeed.cpp.o\n'}
+[0.286924] (wallclimbpackage) StdoutLine: {'line': b'[ 75%] Building CXX object CMakeFiles/wallclimbpackage.dir/src/setArmVoltage.cpp.o\n'}
+[0.286982] (wallclimbpackage) StdoutLine: {'line': b'[ 87%] Building CXX object CMakeFiles/wallclimbpackage.dir/src/setWheelVoltage.cpp.o\n'}
+[0.300221] (-) TimerEvent: {}
+[0.400457] (-) TimerEvent: {}
+[0.500700] (-) TimerEvent: {}
+[0.600959] (-) TimerEvent: {}
+[0.701246] (-) TimerEvent: {}
+[0.801526] (-) TimerEvent: {}
+[0.901798] (-) TimerEvent: {}
+[1.002071] (-) TimerEvent: {}
+[1.102360] (-) TimerEvent: {}
+[1.202630] (-) TimerEvent: {}
+[1.302905] (-) TimerEvent: {}
+[1.403226] (-) TimerEvent: {}
+[1.503511] (-) TimerEvent: {}
+[1.603803] (-) TimerEvent: {}
+[1.704074] (-) TimerEvent: {}
+[1.804367] (-) TimerEvent: {}
+[1.904640] (-) TimerEvent: {}
+[2.004918] (-) TimerEvent: {}
+[2.105235] (-) TimerEvent: {}
+[2.205533] (-) TimerEvent: {}
+[2.305819] (-) TimerEvent: {}
+[2.406107] (-) TimerEvent: {}
+[2.506394] (-) TimerEvent: {}
+[2.606655] (-) TimerEvent: {}
+[2.706923] (-) TimerEvent: {}
+[2.791890] (wallclimbpackage) StderrLine: {'line': b'/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/setWheelVoltage.cpp:3:1: error: expected class-name before \xe2\x80\x98void\xe2\x80\x99\n'}
+[2.792084] (wallclimbpackage) StderrLine: {'line': b'    3 | void VoltageWheelThread::run()\n'}
+[2.792164] (wallclimbpackage) StderrLine: {'line': b'      | ^~~~\n'}
+[2.792244] (wallclimbpackage) StderrLine: {'line': b'/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/setWheelVoltage.cpp:3:1: error: expected \xe2\x80\x98{\xe2\x80\x99 before \xe2\x80\x98void\xe2\x80\x99\n'}
+[2.792308] (wallclimbpackage) StderrLine: {'line': b'In file included from /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/setWheelVoltage.cpp:1:\n'}
+[2.792367] (wallclimbpackage) StderrLine: {'line': b'/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.h:154:1: error: new types may not be defined in a return type\n'}
+[2.792419] (wallclimbpackage) StderrLine: {'line': b'  154 | class MyArmDial : public arm\n'}
+[2.792486] (wallclimbpackage) StderrLine: {'line': b'      | ^~~~~\n'}
+[2.792553] (wallclimbpackage) StderrLine: {'line': b'/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.h:154:1: note: (perhaps a semicolon is missing after the definition of \xe2\x80\x98<type error>\xe2\x80\x99)\n'}
+[2.792623] (wallclimbpackage) StderrLine: {'line': b'/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.h:154:1: error: two or more data types in declaration of \xe2\x80\x98run\xe2\x80\x99\n'}
+[2.805693] (wallclimbpackage) StderrLine: {'line': b'In file included from /usr/include/x86_64-linux-gnu/qt5/QtCore/qglobal.h:105,\n'}
+[2.805891] (wallclimbpackage) StderrLine: {'line': b'                 from /usr/include/x86_64-linux-gnu/qt5/QtGui/qtguiglobal.h:43,\n'}
+[2.805983] (wallclimbpackage) StderrLine: {'line': b'                 from /usr/include/x86_64-linux-gnu/qt5/QtWidgets/qtwidgetsglobal.h:43,\n'}
+[2.806054] (wallclimbpackage) StderrLine: {'line': b'                 from /usr/include/x86_64-linux-gnu/qt5/QtWidgets/qmainwindow.h:43,\n'}
+[2.806113] (wallclimbpackage) StderrLine: {'line': b'                 from /usr/include/x86_64-linux-gnu/qt5/QtWidgets/QMainWindow:1,\n'}
+[2.806191] (wallclimbpackage) StderrLine: {'line': b'                 from /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage/wallclimbpackage_autogen/UVLADIE3JM/../../../../src/wallclimbpackage/src/mainwindow.h:4,\n'}
+[2.806257] (wallclimbpackage) StderrLine: {'line': b'                 from /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage/wallclimbpackage_autogen/UVLADIE3JM/moc_mainwindow.cpp:10,\n'}
+[2.806320] (wallclimbpackage) StderrLine: {'line': b'                 from /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage/wallclimbpackage_autogen/mocs_compilation.cpp:2:\n'}
+[2.806377] (wallclimbpackage) StderrLine: {'line': b'/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage/wallclimbpackage_autogen/UVLADIE3JM/moc_mainwindow.cpp:22:1: error: \xe2\x80\x98#pragma\xe2\x80\x99 is not allowed here\n'}
+[2.806433] (wallclimbpackage) StderrLine: {'line': b'   22 | QT_WARNING_PUSH\n'}
+[2.806494] (wallclimbpackage) StderrLine: {'line': b'      | ^~~~~~~~~~~~~~~\n'}
+[2.806557] (wallclimbpackage) StderrLine: {'line': b'/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage/wallclimbpackage_autogen/UVLADIE3JM/moc_mainwindow.cpp:23:1: error: \xe2\x80\x98#pragma\xe2\x80\x99 is not allowed here\n'}
+[2.806619] (wallclimbpackage) StderrLine: {'line': b'   23 | QT_WARNING_DISABLE_DEPRECATED\n'}
+[2.806684] (wallclimbpackage) StderrLine: {'line': b'      | ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~\n'}
+[2.806748] (wallclimbpackage) StderrLine: {'line': b'In file included from /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage/wallclimbpackage_autogen/UVLADIE3JM/moc_mainwindow.cpp:10,\n'}
+[2.806810] (wallclimbpackage) StderrLine: {'line': b'                 from /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage/wallclimbpackage_autogen/mocs_compilation.cpp:2:\n'}
+[2.806870] (wallclimbpackage) StderrLine: {'line': b'/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage/wallclimbpackage_autogen/UVLADIE3JM/../../../../src/wallclimbpackage/src/mainwindow.h:154:1: error: multiple types in one declaration\n'}
+[2.806945] (-) TimerEvent: {}
+[2.807029] (wallclimbpackage) StderrLine: {'line': b'  154 | class MyArmDial : public arm\n'}
+[2.807095] (wallclimbpackage) StderrLine: {'line': b'      | ^~~~~\n'}
+[2.839866] (wallclimbpackage) StderrLine: {'line': b'In file included from /usr/include/x86_64-linux-gnu/qt5/QtCore/qcoreapplication.h:47,\n'}
+[2.840075] (wallclimbpackage) StderrLine: {'line': b'                 from /usr/include/x86_64-linux-gnu/qt5/QtWidgets/qapplication.h:44,\n'}
+[2.840162] (wallclimbpackage) StderrLine: {'line': b'                 from /usr/include/x86_64-linux-gnu/qt5/QtWidgets/QApplication:1,\n'}
+[2.840252] (wallclimbpackage) StderrLine: {'line': b'                 from /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage/wallclimbpackage_autogen/include/ui_mainwindow.h:13,\n'}
+[2.840350] (wallclimbpackage) StderrLine: {'line': b'                 from /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.cpp:2:\n'}
+[2.840420] (wallclimbpackage) StderrLine: {'line': b'/usr/include/x86_64-linux-gnu/qt5/QtCore/qcoreevent.h:50:1: error: expected class-name before \xe2\x80\x98class\xe2\x80\x99\n'}
+[2.840485] (wallclimbpackage) StderrLine: {'line': b'   50 | class QEventPrivate;\n'}
+[2.840541] (wallclimbpackage) StderrLine: {'line': b'      | ^~~~~\n'}
+[2.840606] (wallclimbpackage) StderrLine: {'line': b'/usr/include/x86_64-linux-gnu/qt5/QtCore/qcoreevent.h:50:1: error: expected \xe2\x80\x98{\xe2\x80\x99 before \xe2\x80\x98class\xe2\x80\x99\n'}
+[2.840668] (wallclimbpackage) StderrLine: {'line': b'In file included from /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.cpp:1:\n'}
+[2.840733] (wallclimbpackage) StderrLine: {'line': b'/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.h:154:1: error: multiple types in one declaration\n'}
+[2.840800] (wallclimbpackage) StderrLine: {'line': b'  154 | class MyArmDial : public arm\n'}
+[2.840870] (wallclimbpackage) StderrLine: {'line': b'      | ^~~~~\n'}
+[2.907067] (-) TimerEvent: {}
+[3.007363] (-) TimerEvent: {}
+[3.107640] (-) TimerEvent: {}
+[3.184870] (wallclimbpackage) StderrLine: {'line': b'gmake[2]: *** [CMakeFiles/wallclimbpackage.dir/build.make:132\xef\xbc\x9aCMakeFiles/wallclimbpackage.dir/src/setWheelVoltage.cpp.o] \xe9\x94\x99\xe8\xaf\xaf 1\n'}
+[3.185003] (wallclimbpackage) StderrLine: {'line': b'gmake[2]: *** \xe6\xad\xa3\xe5\x9c\xa8\xe7\xad\x89\xe5\xbe\x85\xe6\x9c\xaa\xe5\xae\x8c\xe6\x88\x90\xe7\x9a\x84\xe4\xbb\xbb\xe5\x8a\xa1....\n'}
+[3.206912] (wallclimbpackage) StderrLine: {'line': b'gmake[2]: *** [CMakeFiles/wallclimbpackage.dir/build.make:76\xef\xbc\x9aCMakeFiles/wallclimbpackage.dir/wallclimbpackage_autogen/mocs_compilation.cpp.o] \xe9\x94\x99\xe8\xaf\xaf 1\n'}
+[3.207685] (-) TimerEvent: {}
+[3.306499] (wallclimbpackage) StderrLine: {'line': b'gmake[2]: *** [CMakeFiles/wallclimbpackage.dir/build.make:104\xef\xbc\x9aCMakeFiles/wallclimbpackage.dir/src/mainwindow.cpp.o] \xe9\x94\x99\xe8\xaf\xaf 1\n'}
+[3.307749] (-) TimerEvent: {}
+[3.371331] (wallclimbpackage) StderrLine: {'line': b'/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/setArmVoltage.cpp:4:1: error: expected class-name before \xe2\x80\x98void\xe2\x80\x99\n'}
+[3.371470] (wallclimbpackage) StderrLine: {'line': b'    4 | void VoltageArmThread::run()\n'}
+[3.371526] (wallclimbpackage) StderrLine: {'line': b'      | ^~~~\n'}
+[3.371571] (wallclimbpackage) StderrLine: {'line': b'/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/setArmVoltage.cpp:4:1: error: expected \xe2\x80\x98{\xe2\x80\x99 before \xe2\x80\x98void\xe2\x80\x99\n'}
+[3.371617] (wallclimbpackage) StderrLine: {'line': b'In file included from /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/setArmVoltage.cpp:1:\n'}
+[3.371662] (wallclimbpackage) StderrLine: {'line': b'/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.h:154:1: error: new types may not be defined in a return type\n'}
+[3.371705] (wallclimbpackage) StderrLine: {'line': b'  154 | class MyArmDial : public arm\n'}
+[3.371748] (wallclimbpackage) StderrLine: {'line': b'      | ^~~~~\n'}
+[3.371788] (wallclimbpackage) StderrLine: {'line': b'/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.h:154:1: note: (perhaps a semicolon is missing after the definition of \xe2\x80\x98<type error>\xe2\x80\x99)\n'}
+[3.371830] (wallclimbpackage) StderrLine: {'line': b'/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.h:154:1: error: two or more data types in declaration of \xe2\x80\x98run\xe2\x80\x99\n'}
+[3.407851] (-) TimerEvent: {}
+[3.477910] (wallclimbpackage) StderrLine: {'line': b'In file included from /usr/include/x86_64-linux-gnu/qt5/QtCore/qcoreapplication.h:47,\n'}
+[3.478049] (wallclimbpackage) StderrLine: {'line': b'                 from /usr/include/x86_64-linux-gnu/qt5/QtWidgets/qapplication.h:44,\n'}
+[3.478099] (wallclimbpackage) StderrLine: {'line': b'                 from /usr/include/x86_64-linux-gnu/qt5/QtWidgets/QApplication:1,\n'}
+[3.478141] (wallclimbpackage) StderrLine: {'line': b'                 from /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/main.cpp:2:\n'}
+[3.478190] (wallclimbpackage) StderrLine: {'line': b'/usr/include/x86_64-linux-gnu/qt5/QtCore/qcoreevent.h:50:1: error: expected class-name before \xe2\x80\x98class\xe2\x80\x99\n'}
+[3.478240] (wallclimbpackage) StderrLine: {'line': b'   50 | class QEventPrivate;\n'}
+[3.478282] (wallclimbpackage) StderrLine: {'line': b'      | ^~~~~\n'}
+[3.478322] (wallclimbpackage) StderrLine: {'line': b'/usr/include/x86_64-linux-gnu/qt5/QtCore/qcoreevent.h:50:1: error: expected \xe2\x80\x98{\xe2\x80\x99 before \xe2\x80\x98class\xe2\x80\x99\n'}
+[3.478376] (wallclimbpackage) StderrLine: {'line': b'In file included from /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/main.cpp:1:\n'}
+[3.478410] (wallclimbpackage) StderrLine: {'line': b'/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.h:154:1: error: multiple types in one declaration\n'}
+[3.478445] (wallclimbpackage) StderrLine: {'line': b'  154 | class MyArmDial : public arm\n'}
+[3.478481] (wallclimbpackage) StderrLine: {'line': b'      | ^~~~~\n'}
+[3.486789] (wallclimbpackage) StderrLine: {'line': b'/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/setDriverSpeed.cpp:4:1: error: expected class-name before \xe2\x80\x98void\xe2\x80\x99\n'}
+[3.486845] (wallclimbpackage) StderrLine: {'line': b'    4 | void DriverThread::run()\n'}
+[3.486888] (wallclimbpackage) StderrLine: {'line': b'      | ^~~~\n'}
+[3.486927] (wallclimbpackage) StderrLine: {'line': b'/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/setDriverSpeed.cpp:4:1: error: expected \xe2\x80\x98{\xe2\x80\x99 before \xe2\x80\x98void\xe2\x80\x99\n'}
+[3.486967] (wallclimbpackage) StderrLine: {'line': b'In file included from /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/setDriverSpeed.cpp:1:\n'}
+[3.487007] (wallclimbpackage) StderrLine: {'line': b'/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.h:154:1: error: new types may not be defined in a return type\n'}
+[3.487046] (wallclimbpackage) StderrLine: {'line': b'  154 | class MyArmDial : public arm\n'}
+[3.487084] (wallclimbpackage) StderrLine: {'line': b'      | ^~~~~\n'}
+[3.487121] (wallclimbpackage) StderrLine: {'line': b'/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.h:154:1: note: (perhaps a semicolon is missing after the definition of \xe2\x80\x98<type error>\xe2\x80\x99)\n'}
+[3.487162] (wallclimbpackage) StderrLine: {'line': b'/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.h:154:1: error: two or more data types in declaration of \xe2\x80\x98run\xe2\x80\x99\n'}
+[3.507920] (-) TimerEvent: {}
+[3.608122] (-) TimerEvent: {}
+[3.708358] (-) TimerEvent: {}
+[3.727310] (wallclimbpackage) StderrLine: {'line': b'gmake[2]: *** [CMakeFiles/wallclimbpackage.dir/build.make:146\xef\xbc\x9aCMakeFiles/wallclimbpackage.dir/src/setArmVoltage.cpp.o] \xe9\x94\x99\xe8\xaf\xaf 1\n'}
+[3.808447] (-) TimerEvent: {}
+[3.843868] (wallclimbpackage) StderrLine: {'line': b'gmake[2]: *** [CMakeFiles/wallclimbpackage.dir/build.make:90\xef\xbc\x9aCMakeFiles/wallclimbpackage.dir/src/main.cpp.o] \xe9\x94\x99\xe8\xaf\xaf 1\n'}
+[3.846041] (wallclimbpackage) StderrLine: {'line': b'gmake[2]: *** [CMakeFiles/wallclimbpackage.dir/build.make:118\xef\xbc\x9aCMakeFiles/wallclimbpackage.dir/src/setDriverSpeed.cpp.o] \xe9\x94\x99\xe8\xaf\xaf 1\n'}
+[3.846471] (wallclimbpackage) StderrLine: {'line': b'gmake[1]: *** [CMakeFiles/Makefile2:138\xef\xbc\x9aCMakeFiles/wallclimbpackage.dir/all] \xe9\x94\x99\xe8\xaf\xaf 2\n'}
+[3.846694] (wallclimbpackage) StderrLine: {'line': b'gmake: *** [Makefile:146\xef\xbc\x9aall] \xe9\x94\x99\xe8\xaf\xaf 2\n'}
+[3.848325] (wallclimbpackage) CommandEnded: {'returncode': 2}
+[3.883521] (wallclimbpackage) JobEnded: {'identifier': 'wallclimbpackage', 'rc': 2}
+[3.893783] (-) EventReactorShutdown: {}

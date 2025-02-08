@@ -1,0 +1,23 @@
+[0.016s] Invoking command in '/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage -- -j16 -l16
+[0.102s] [  7%] Automatic MOC and UIC for target wallclimbpackage
+[0.637s] [  7%] Built target wallclimbpackage_autogen
+[0.682s] Consolidate compiler generated dependencies of target wallclimbpackage
+[0.712s] [ 15%] Building CXX object CMakeFiles/wallclimbpackage.dir/wallclimbpackage_autogen/mocs_compilation.cpp.o
+[0.712s] [ 23%] Building CXX object CMakeFiles/wallclimbpackage.dir/src/main.cpp.o
+[0.712s] [ 30%] Building CXX object CMakeFiles/wallclimbpackage.dir/src/mainwindow.cpp.o
+[0.712s] [ 38%] Building CXX object CMakeFiles/wallclimbpackage.dir/src/setDriverSpeed.cpp.o
+[0.712s] [ 46%] Building CXX object CMakeFiles/wallclimbpackage.dir/src/setWheelVoltage.cpp.o
+[0.714s] [ 53%] Building CXX object CMakeFiles/wallclimbpackage.dir/src/setArmVoltage.cpp.o
+[0.716s] [ 61%] Building CXX object CMakeFiles/wallclimbpackage.dir/src/setImuData.cpp.o
+[0.719s] [ 69%] Building CXX object CMakeFiles/wallclimbpackage.dir/src/setCamera.cpp.o
+[0.721s] [ 76%] Building CXX object CMakeFiles/wallclimbpackage.dir/src/setWeighData.cpp.o
+[0.727s] [ 92%] Building CXX object CMakeFiles/wallclimbpackage.dir/src/setSpeedaData.cpp.o
+[0.728s] [ 92%] Building CXX object CMakeFiles/wallclimbpackage.dir/src/settem.cpp.o
+[18.464s] [100%] Linking CXX executable wallclimbpackage
+[21.005s] /usr/bin/ld: CMakeFiles/wallclimbpackage.dir/wallclimbpackage_autogen/mocs_compilation.cpp.o: in function `MainWindow::qt_static_metacall(QObject*, QMetaObject::Call, int, void**)':
+[21.005s] /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage/wallclimbpackage_autogen/UVLADIE3JM/moc_mainwindow.cpp:193: undefined reference to `MainWindow::display_tem(int)'
+[21.371s] collect2: error: ld returned 1 exit status
+[21.376s] gmake[2]: *** [CMakeFiles/wallclimbpackage.dir/build.make:395：wallclimbpackage] 错误 1
+[21.377s] gmake[1]: *** [CMakeFiles/Makefile2:138：CMakeFiles/wallclimbpackage.dir/all] 错误 2
+[21.378s] gmake: *** [Makefile:146：all] 错误 2
+[21.384s] Invoked command in '/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage -- -j16 -l16

@@ -1,0 +1,25 @@
+[  7%] Automatic MOC and UIC for target wallclimbpackage
+[  7%] Built target wallclimbpackage_autogen
+Consolidate compiler generated dependencies of target wallclimbpackage
+[ 15%] Building CXX object CMakeFiles/wallclimbpackage.dir/wallclimbpackage_autogen/mocs_compilation.cpp.o
+[ 23%] Building CXX object CMakeFiles/wallclimbpackage.dir/src/mainwindow.cpp.o
+[ 30%] Building CXX object CMakeFiles/wallclimbpackage.dir/src/setDriverSpeed.cpp.o
+[ 38%] Building CXX object CMakeFiles/wallclimbpackage.dir/src/setWheelVoltage.cpp.o
+[ 46%] Building CXX object CMakeFiles/wallclimbpackage.dir/src/setCamera.cpp.o
+[ 53%] Building CXX object CMakeFiles/wallclimbpackage.dir/src/setArmVoltage.cpp.o
+[ 61%] Building CXX object CMakeFiles/wallclimbpackage.dir/src/setImuData.cpp.o
+[ 69%] Building CXX object CMakeFiles/wallclimbpackage.dir/src/setWeighData.cpp.o
+[ 76%] Building CXX object CMakeFiles/wallclimbpackage.dir/src/settem.cpp.o
+[ 84%] Building CXX object CMakeFiles/wallclimbpackage.dir/src/setSpeedaData.cpp.o
+/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.cpp: In constructor ‘MainWindow::MainWindow(QWidget*)’:
+/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.cpp:64:43: error: ‘temDataThread’ is not a member of ‘TemDataThread’
+   64 |     connect(temDataThread,&TemDataThread::temDataThread,this,&MainWindow::displaytem);
+      |                                           ^~~~~~~~~~~~~
+/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.cpp: In member function ‘void MainWindow::displaytem(int)’:
+/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.cpp:133:33: warning: unused parameter ‘tem’ [-Wunused-parameter]
+  133 | void MainWindow::displaytem(int tem)
+      |                             ~~~~^~~
+gmake[2]: *** [CMakeFiles/wallclimbpackage.dir/build.make:104：CMakeFiles/wallclimbpackage.dir/src/mainwindow.cpp.o] 错误 1
+gmake[2]: *** 正在等待未完成的任务....
+gmake[1]: *** [CMakeFiles/Makefile2:138：CMakeFiles/wallclimbpackage.dir/all] 错误 2
+gmake: *** [Makefile:146：all] 错误 2

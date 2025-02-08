@@ -1,0 +1,25 @@
+[0.012s] Invoking command in '/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage -- -j16 -l16
+[0.072s] [  7%] Automatic MOC and UIC for target wallclimbpackage
+[0.097s] [  7%] Built target wallclimbpackage_autogen
+[0.146s] Consolidate compiler generated dependencies of target wallclimbpackage
+[0.173s] [ 15%] Building CXX object CMakeFiles/wallclimbpackage.dir/src/mainwindow.cpp.o
+[4.596s] /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.cpp: In constructor ‘MainWindow::MainWindow(QWidget*)’:
+[4.596s] /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.cpp:64:43: error: ‘temDataThread’ is not a member of ‘TemDataThread’
+[4.596s]    64 |     connect(temDataThread,&TemDataThread::temDataThread,this,&MainWindow::displaytem);
+[4.596s]       |                                           ^~~~~~~~~~~~~
+[4.596s] /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.cpp:64:75: error: ‘displaytem’ is not a member of ‘MainWindow’
+[4.596s]    64 |     connect(temDataThread,&TemDataThread::temDataThread,this,&MainWindow::displaytem);
+[4.596s]       |                                                                           ^~~~~~~~~~
+[4.602s] /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.cpp: At global scope:
+[4.602s] /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.cpp:133:6: error: no declaration matches ‘void MainWindow::displaytem(int)’
+[4.602s]   133 | void MainWindow::displaytem(int tem)
+[4.602s]       |      ^~~~~~~~~~
+[4.602s] /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.cpp:133:6: note: no functions named ‘void MainWindow::displaytem(int)’
+[4.603s] In file included from /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.cpp:1:
+[4.603s] /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.h:43:7: note: ‘class MainWindow’ defined here
+[4.603s]    43 | class MainWindow : public QMainWindow
+[4.603s]       |       ^~~~~~~~~~
+[6.344s] gmake[2]: *** [CMakeFiles/wallclimbpackage.dir/build.make:104：CMakeFiles/wallclimbpackage.dir/src/mainwindow.cpp.o] 错误 1
+[6.345s] gmake[1]: *** [CMakeFiles/Makefile2:138：CMakeFiles/wallclimbpackage.dir/all] 错误 2
+[6.345s] gmake: *** [Makefile:146：all] 错误 2
+[6.350s] Invoked command in '/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage -- -j16 -l16

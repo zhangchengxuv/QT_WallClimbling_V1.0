@@ -1,0 +1,23 @@
+[ 16%] Automatic MOC and UIC for target wallclimbpackage
+[ 16%] Built target wallclimbpackage_autogen
+Consolidate compiler generated dependencies of target wallclimbpackage
+[ 33%] Building CXX object CMakeFiles/wallclimbpackage.dir/src/speedthread.cpp.o
+/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/speedthread.cpp:3:1: error: no declaration matches ‘speedThread::speedThread(QObject*)’
+    3 | speedThread::speedThread(QObject *parent)
+      | ^~~~~~~~~~~
+In file included from /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/speedthread.cpp:1:
+/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/include/speedthread.h:6:7: note: candidates are: ‘speedThread::speedThread(const speedThread&)’
+    6 | class speedThread : public QObject
+      |       ^~~~~~~~~~~
+/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/include/speedthread.h:11:5: note:                 ‘speedThread::speedThread(QWidget*)’
+   11 |     speedThread(QWidget *parent = nullptr) {
+      |     ^~~~~~~~~~~
+/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/include/speedthread.h:6:7: note: ‘class speedThread’ defined here
+    6 | class speedThread : public QObject
+      |       ^~~~~~~~~~~
+/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/speedthread.cpp:5:1: error: expected unqualified-id before ‘{’ token
+    5 | {}
+      | ^
+gmake[2]: *** [CMakeFiles/wallclimbpackage.dir/build.make:118：CMakeFiles/wallclimbpackage.dir/src/speedthread.cpp.o] 错误 1
+gmake[1]: *** [CMakeFiles/Makefile2:138：CMakeFiles/wallclimbpackage.dir/all] 错误 2
+gmake: *** [Makefile:146：all] 错误 2

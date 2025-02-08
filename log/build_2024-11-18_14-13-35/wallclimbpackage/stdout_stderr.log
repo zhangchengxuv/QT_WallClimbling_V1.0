@@ -1,0 +1,92 @@
+[ 12%] Automatic MOC and UIC for target wallclimbpackage
+[ 12%] Built target wallclimbpackage_autogen
+Consolidate compiler generated dependencies of target wallclimbpackage
+[ 37%] Building CXX object CMakeFiles/wallclimbpackage.dir/src/mainwindow.cpp.o
+[ 37%] Building CXX object CMakeFiles/wallclimbpackage.dir/wallclimbpackage_autogen/mocs_compilation.cpp.o
+[ 50%] Building CXX object CMakeFiles/wallclimbpackage.dir/src/main.cpp.o
+[ 62%] Building CXX object CMakeFiles/wallclimbpackage.dir/src/setDriverSpeed.cpp.o
+[ 75%] Building CXX object CMakeFiles/wallclimbpackage.dir/src/setWheelVoltage.cpp.o
+[ 87%] Building CXX object CMakeFiles/wallclimbpackage.dir/src/setArmVoltage.cpp.o
+In file included from /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.cpp:1:
+/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.h: In member function ‘virtual void MyArmDial::wheelEvent(QWheelEvent*)’:
+/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.h:170:26: error: invalid use of incomplete type ‘class QWheelEvent’
+  170 |         int delta = event->angleDelta().y();
+      |                          ^~
+In file included from /usr/include/x86_64-linux-gnu/qt5/QtWidgets/qmainwindow.h:44,
+                 from /usr/include/x86_64-linux-gnu/qt5/QtWidgets/QMainWindow:1,
+                 from /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.h:4,
+                 from /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.cpp:1:
+/usr/include/x86_64-linux-gnu/qt5/QtWidgets/qwidget.h:73:7: note: forward declaration of ‘class QWheelEvent’
+   73 | class QWheelEvent;
+      |       ^~~~~~~~~~~
+In file included from /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/setWheelVoltage.cpp:1:
+/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.h: In member function ‘virtual void MyArmDial::wheelEvent(QWheelEvent*)’:
+/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.h:170:26: error: invalid use of incomplete type ‘class QWheelEvent’
+  170 |         int delta = event->angleDelta().y();
+      |                          ^~
+In file included from /usr/include/x86_64-linux-gnu/qt5/QtWidgets/qmainwindow.h:44,
+                 from /usr/include/x86_64-linux-gnu/qt5/QtWidgets/QMainWindow:1,
+                 from /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.h:4,
+                 from /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/setWheelVoltage.cpp:1:
+/usr/include/x86_64-linux-gnu/qt5/QtWidgets/qwidget.h:73:7: note: forward declaration of ‘class QWheelEvent’
+   73 | class QWheelEvent;
+      |       ^~~~~~~~~~~
+gmake[2]: *** [CMakeFiles/wallclimbpackage.dir/build.make:104：CMakeFiles/wallclimbpackage.dir/src/mainwindow.cpp.o] 错误 1
+gmake[2]: *** 正在等待未完成的任务....
+In file included from /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/setArmVoltage.cpp:1:
+/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.h: In member function ‘virtual void MyArmDial::wheelEvent(QWheelEvent*)’:
+/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.h:170:26: error: invalid use of incomplete type ‘class QWheelEvent’
+  170 |         int delta = event->angleDelta().y();
+      |                          ^~
+In file included from /usr/include/x86_64-linux-gnu/qt5/QtWidgets/qmainwindow.h:44,
+                 from /usr/include/x86_64-linux-gnu/qt5/QtWidgets/QMainWindow:1,
+                 from /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.h:4,
+                 from /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/setArmVoltage.cpp:1:
+/usr/include/x86_64-linux-gnu/qt5/QtWidgets/qwidget.h:73:7: note: forward declaration of ‘class QWheelEvent’
+   73 | class QWheelEvent;
+      |       ^~~~~~~~~~~
+gmake[2]: *** [CMakeFiles/wallclimbpackage.dir/build.make:132：CMakeFiles/wallclimbpackage.dir/src/setWheelVoltage.cpp.o] 错误 1
+In file included from /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/main.cpp:1:
+/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.h: In member function ‘virtual void MyArmDial::wheelEvent(QWheelEvent*)’:
+/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.h:170:26: error: invalid use of incomplete type ‘class QWheelEvent’
+  170 |         int delta = event->angleDelta().y();
+      |                          ^~
+In file included from /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage/wallclimbpackage_autogen/UVLADIE3JM/moc_mainwindow.cpp:10,
+                 from /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage/wallclimbpackage_autogen/mocs_compilation.cpp:2:
+/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage/wallclimbpackage_autogen/UVLADIE3JM/../../../../src/wallclimbpackage/src/mainwindow.h: In member function ‘virtual void MyArmDial::wheelEvent(QWheelEvent*)’:
+/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage/wallclimbpackage_autogen/UVLADIE3JM/../../../../src/wallclimbpackage/src/mainwindow.h:170:26: error: invalid use of incomplete type ‘class QWheelEvent’
+  170 |         int delta = event->angleDelta().y();
+      |                          ^~
+In file included from /usr/include/x86_64-linux-gnu/qt5/QtWidgets/qmainwindow.h:44,
+                 from /usr/include/x86_64-linux-gnu/qt5/QtWidgets/QMainWindow:1,
+                 from /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage/wallclimbpackage_autogen/UVLADIE3JM/../../../../src/wallclimbpackage/src/mainwindow.h:4,
+                 from /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage/wallclimbpackage_autogen/UVLADIE3JM/moc_mainwindow.cpp:10,
+                 from /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage/wallclimbpackage_autogen/mocs_compilation.cpp:2:
+/usr/include/x86_64-linux-gnu/qt5/QtWidgets/qwidget.h:73:7: note: forward declaration of ‘class QWheelEvent’
+   73 | class QWheelEvent;
+      |       ^~~~~~~~~~~
+In file included from /usr/include/x86_64-linux-gnu/qt5/QtWidgets/qmainwindow.h:44,
+                 from /usr/include/x86_64-linux-gnu/qt5/QtWidgets/QMainWindow:1,
+                 from /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.h:4,
+                 from /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/main.cpp:1:
+/usr/include/x86_64-linux-gnu/qt5/QtWidgets/qwidget.h:73:7: note: forward declaration of ‘class QWheelEvent’
+   73 | class QWheelEvent;
+      |       ^~~~~~~~~~~
+In file included from /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/setDriverSpeed.cpp:1:
+/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.h: In member function ‘virtual void MyArmDial::wheelEvent(QWheelEvent*)’:
+/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.h:170:26: error: invalid use of incomplete type ‘class QWheelEvent’
+  170 |         int delta = event->angleDelta().y();
+      |                          ^~
+In file included from /usr/include/x86_64-linux-gnu/qt5/QtWidgets/qmainwindow.h:44,
+                 from /usr/include/x86_64-linux-gnu/qt5/QtWidgets/QMainWindow:1,
+                 from /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.h:4,
+                 from /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/setDriverSpeed.cpp:1:
+/usr/include/x86_64-linux-gnu/qt5/QtWidgets/qwidget.h:73:7: note: forward declaration of ‘class QWheelEvent’
+   73 | class QWheelEvent;
+      |       ^~~~~~~~~~~
+gmake[2]: *** [CMakeFiles/wallclimbpackage.dir/build.make:146：CMakeFiles/wallclimbpackage.dir/src/setArmVoltage.cpp.o] 错误 1
+gmake[2]: *** [CMakeFiles/wallclimbpackage.dir/build.make:90：CMakeFiles/wallclimbpackage.dir/src/main.cpp.o] 错误 1
+gmake[2]: *** [CMakeFiles/wallclimbpackage.dir/build.make:76：CMakeFiles/wallclimbpackage.dir/wallclimbpackage_autogen/mocs_compilation.cpp.o] 错误 1
+gmake[2]: *** [CMakeFiles/wallclimbpackage.dir/build.make:118：CMakeFiles/wallclimbpackage.dir/src/setDriverSpeed.cpp.o] 错误 1
+gmake[1]: *** [CMakeFiles/Makefile2:138：CMakeFiles/wallclimbpackage.dir/all] 错误 2
+gmake: *** [Makefile:146：all] 错误 2

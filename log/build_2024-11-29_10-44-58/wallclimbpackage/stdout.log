@@ -1,0 +1,4 @@
+[  9%] Automatic MOC and UIC for target wallclimbpackage
+[  9%] Built target wallclimbpackage_autogen
+Consolidate compiler generated dependencies of target wallclimbpackage
+[ 18%] Linking CXX executable wallclimbpackage

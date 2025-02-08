@@ -1,0 +1,4 @@
+/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/setCamera.cpp: In member function ‘virtual void Camera1DataThread::run()’:
+/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/setCamera.cpp:7:9: warning: unused variable ‘qos’ [-Wunused-variable]
+    7 |     int qos = 10;
+      |         ^~~

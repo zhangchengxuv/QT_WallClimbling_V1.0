@@ -1,0 +1,4 @@
+/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/setWeighData.cpp: In member function ‘void WeighDataThread::weigh1_data_cb(std_msgs::msg::Float64)’:
+/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/setWeighData.cpp:13:67: warning: unused parameter ‘weigh1_msg’ [-Wunused-parameter]
+   13 | void WeighDataThread::weigh1_data_cb(const std_msgs::msg::Float64 weigh1_msg)
+      |                                      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~

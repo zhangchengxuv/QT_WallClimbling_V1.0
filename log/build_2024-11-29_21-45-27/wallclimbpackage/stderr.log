@@ -1,0 +1,4 @@
+/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.cpp: In member function ‘void MainWindow::on_pushButton_2_toggled(bool)’:
+/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.cpp:358:47: warning: unused parameter ‘checked’ [-Wunused-parameter]
+  358 | void MainWindow::on_pushButton_2_toggled(bool checked)
+      |                                          ~~~~~^~~~~~~

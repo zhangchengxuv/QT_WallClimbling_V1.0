@@ -1,0 +1,281 @@
+/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/setWheelVoltage.cpp: In member function ‘virtual void VoltageWheelThread::run()’:
+/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/setWheelVoltage.cpp:11:113: error: no match for ‘operator=’ (operand types are ‘rclcpp::Publisher<std_msgs::msg::Int32_<std::allocator<void> > >::SharedPtr’ {aka ‘std::shared_ptr<rclcpp::Publisher<std_msgs::msg::Int32_<std::allocator<void> > > >’} and ‘std::shared_ptr<rclcpp::Publisher<std_msgs::msg::Float32_<std::allocator<void> > > >’)
+   11 |         voltage_pub_ = ros2_stm32_talker_node_cpp->create_publisher<std_msgs::msg::Float32>("voltage_talker", 10);
+      |                                                                                                                 ^
+In file included from /usr/include/c++/11/memory:77,
+                 from /usr/include/x86_64-linux-gnu/qt5/QtCore/qsharedpointer_impl.h:71,
+                 from /usr/include/x86_64-linux-gnu/qt5/QtCore/qsharedpointer.h:48,
+                 from /usr/include/x86_64-linux-gnu/qt5/QtGui/qpixmap.h:48,
+                 from /usr/include/x86_64-linux-gnu/qt5/QtGui/qbrush.h:52,
+                 from /usr/include/x86_64-linux-gnu/qt5/QtGui/qpalette.h:46,
+                 from /usr/include/x86_64-linux-gnu/qt5/QtWidgets/qwidget.h:48,
+                 from /usr/include/x86_64-linux-gnu/qt5/QtWidgets/qmainwindow.h:44,
+                 from /usr/include/x86_64-linux-gnu/qt5/QtWidgets/QMainWindow:1,
+                 from /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.h:4,
+                 from /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/setWheelVoltage.cpp:1:
+/usr/include/c++/11/bits/shared_ptr.h:363:9: note: candidate: ‘template<class _Yp> std::shared_ptr<_Tp>::_Assignable<const std::shared_ptr<_Yp>&> std::shared_ptr<_Tp>::operator=(const std::shared_ptr<_Yp>&) [with _Yp = _Yp; _Tp = rclcpp::Publisher<std_msgs::msg::Int32_<std::allocator<void> > >]’
+  363 |         operator=(const shared_ptr<_Yp>& __r) noexcept
+      |         ^~~~~~~~
+/usr/include/c++/11/bits/shared_ptr.h:363:9: note:   template argument deduction/substitution failed:
+/usr/include/c++/11/bits/shared_ptr.h: In substitution of ‘template<class _Tp> template<class _Arg> using _Assignable = typename std::enable_if<std::is_assignable<std::__shared_ptr<_Tp>&, _Arg>::value, std::shared_ptr<_Tp>&>::type [with _Arg = const std::shared_ptr<rclcpp::Publisher<std_msgs::msg::Float32_<std::allocator<void> > > >&; _Tp = rclcpp::Publisher<std_msgs::msg::Int32_<std::allocator<void> > >]’:
+/usr/include/c++/11/bits/shared_ptr.h:363:2:   required by substitution of ‘template<class _Yp> std::shared_ptr<rclcpp::Publisher<std_msgs::msg::Int32_<std::allocator<void> > > >::_Assignable<const std::shared_ptr<_Tp>&> std::shared_ptr<rclcpp::Publisher<std_msgs::msg::Int32_<std::allocator<void> > > >::operator=<_Yp>(const std::shared_ptr<_Tp>&) [with _Yp = rclcpp::Publisher<std_msgs::msg::Float32_<std::allocator<void> > >]’
+/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/setWheelVoltage.cpp:11:113:   required from here
+/usr/include/c++/11/bits/shared_ptr.h:130:15: error: no type named ‘type’ in ‘struct std::enable_if<false, std::shared_ptr<rclcpp::Publisher<std_msgs::msg::Int32_<std::allocator<void> > > >&>’
+  130 |         using _Assignable = typename enable_if<
+      |               ^~~~~~~~~~~
+/usr/include/c++/11/bits/shared_ptr.h:374:9: note: candidate: ‘template<class _Yp> std::shared_ptr<_Tp>::_Assignable<std::auto_ptr<_Up> > std::shared_ptr<_Tp>::operator=(std::auto_ptr<_Up>&&) [with _Yp = _Yp; _Tp = rclcpp::Publisher<std_msgs::msg::Int32_<std::allocator<void> > >]’
+  374 |         operator=(auto_ptr<_Yp>&& __r)
+      |         ^~~~~~~~
+/usr/include/c++/11/bits/shared_ptr.h:374:9: note:   template argument deduction/substitution failed:
+/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/setWheelVoltage.cpp:11:113: note:   ‘std::shared_ptr<rclcpp::Publisher<std_msgs::msg::Float32_<std::allocator<void> > > >’ is not derived from ‘std::auto_ptr<_Up>’
+   11 |         voltage_pub_ = ros2_stm32_talker_node_cpp->create_publisher<std_msgs::msg::Float32>("voltage_talker", 10);
+      |                                                                                                                 ^
+In file included from /usr/include/c++/11/memory:77,
+                 from /usr/include/x86_64-linux-gnu/qt5/QtCore/qsharedpointer_impl.h:71,
+                 from /usr/include/x86_64-linux-gnu/qt5/QtCore/qsharedpointer.h:48,
+                 from /usr/include/x86_64-linux-gnu/qt5/QtGui/qpixmap.h:48,
+                 from /usr/include/x86_64-linux-gnu/qt5/QtGui/qbrush.h:52,
+                 from /usr/include/x86_64-linux-gnu/qt5/QtGui/qpalette.h:46,
+                 from /usr/include/x86_64-linux-gnu/qt5/QtWidgets/qwidget.h:48,
+                 from /usr/include/x86_64-linux-gnu/qt5/QtWidgets/qmainwindow.h:44,
+                 from /usr/include/x86_64-linux-gnu/qt5/QtWidgets/QMainWindow:1,
+                 from /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.h:4,
+                 from /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/setWheelVoltage.cpp:1:
+/usr/include/c++/11/bits/shared_ptr.h:391:9: note: candidate: ‘template<class _Yp> std::shared_ptr<_Tp>::_Assignable<std::shared_ptr<_Yp> > std::shared_ptr<_Tp>::operator=(std::shared_ptr<_Yp>&&) [with _Yp = _Yp; _Tp = rclcpp::Publisher<std_msgs::msg::Int32_<std::allocator<void> > >]’
+  391 |         operator=(shared_ptr<_Yp>&& __r) noexcept
+      |         ^~~~~~~~
+/usr/include/c++/11/bits/shared_ptr.h:391:9: note:   template argument deduction/substitution failed:
+/usr/include/c++/11/bits/shared_ptr.h: In substitution of ‘template<class _Tp> template<class _Arg> using _Assignable = typename std::enable_if<std::is_assignable<std::__shared_ptr<_Tp>&, _Arg>::value, std::shared_ptr<_Tp>&>::type [with _Arg = std::shared_ptr<rclcpp::Publisher<std_msgs::msg::Float32_<std::allocator<void> > > >; _Tp = rclcpp::Publisher<std_msgs::msg::Int32_<std::allocator<void> > >]’:
+/usr/include/c++/11/bits/shared_ptr.h:391:2:   required by substitution of ‘template<class _Yp> std::shared_ptr<rclcpp::Publisher<std_msgs::msg::Int32_<std::allocator<void> > > >::_Assignable<std::shared_ptr<_Tp> > std::shared_ptr<rclcpp::Publisher<std_msgs::msg::Int32_<std::allocator<void> > > >::operator=<_Yp>(std::shared_ptr<_Tp>&&) [with _Yp = rclcpp::Publisher<std_msgs::msg::Float32_<std::allocator<void> > >]’
+/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/setWheelVoltage.cpp:11:113:   required from here
+/usr/include/c++/11/bits/shared_ptr.h:130:15: error: no type named ‘type’ in ‘struct std::enable_if<false, std::shared_ptr<rclcpp::Publisher<std_msgs::msg::Int32_<std::allocator<void> > > >&>’
+  130 |         using _Assignable = typename enable_if<
+      |               ^~~~~~~~~~~
+/usr/include/c++/11/bits/shared_ptr.h:399:9: note: candidate: ‘template<class _Yp, class _Del> std::shared_ptr<_Tp>::_Assignable<std::unique_ptr<_Up, _Ep> > std::shared_ptr<_Tp>::operator=(std::unique_ptr<_Up, _Ep>&&) [with _Yp = _Yp; _Del = _Del; _Tp = rclcpp::Publisher<std_msgs::msg::Int32_<std::allocator<void> > >]’
+  399 |         operator=(unique_ptr<_Yp, _Del>&& __r)
+      |         ^~~~~~~~
+/usr/include/c++/11/bits/shared_ptr.h:399:9: note:   template argument deduction/substitution failed:
+/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/setWheelVoltage.cpp:11:113: note:   ‘std::shared_ptr<rclcpp::Publisher<std_msgs::msg::Float32_<std::allocator<void> > > >’ is not derived from ‘std::unique_ptr<_Tp, _Dp>’
+   11 |         voltage_pub_ = ros2_stm32_talker_node_cpp->create_publisher<std_msgs::msg::Float32>("voltage_talker", 10);
+      |                                                                                                                 ^
+In file included from /usr/include/c++/11/memory:77,
+                 from /usr/include/x86_64-linux-gnu/qt5/QtCore/qsharedpointer_impl.h:71,
+                 from /usr/include/x86_64-linux-gnu/qt5/QtCore/qsharedpointer.h:48,
+                 from /usr/include/x86_64-linux-gnu/qt5/QtGui/qpixmap.h:48,
+                 from /usr/include/x86_64-linux-gnu/qt5/QtGui/qbrush.h:52,
+                 from /usr/include/x86_64-linux-gnu/qt5/QtGui/qpalette.h:46,
+                 from /usr/include/x86_64-linux-gnu/qt5/QtWidgets/qwidget.h:48,
+                 from /usr/include/x86_64-linux-gnu/qt5/QtWidgets/qmainwindow.h:44,
+                 from /usr/include/x86_64-linux-gnu/qt5/QtWidgets/QMainWindow:1,
+                 from /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.h:4,
+                 from /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/setWheelVoltage.cpp:1:
+/usr/include/c++/11/bits/shared_ptr.h:359:19: note: candidate: ‘std::shared_ptr<_Tp>& std::shared_ptr<_Tp>::operator=(const std::shared_ptr<_Tp>&) [with _Tp = rclcpp::Publisher<std_msgs::msg::Int32_<std::allocator<void> > >]’
+  359 |       shared_ptr& operator=(const shared_ptr&) noexcept = default;
+      |                   ^~~~~~~~
+/usr/include/c++/11/bits/shared_ptr.h:359:29: note:   no known conversion for argument 1 from ‘std::shared_ptr<rclcpp::Publisher<std_msgs::msg::Float32_<std::allocator<void> > > >’ to ‘const std::shared_ptr<rclcpp::Publisher<std_msgs::msg::Int32_<std::allocator<void> > > >&’
+  359 |       shared_ptr& operator=(const shared_ptr&) noexcept = default;
+      |                             ^~~~~~~~~~~~~~~~~
+/usr/include/c++/11/bits/shared_ptr.h:383:7: note: candidate: ‘std::shared_ptr<_Tp>& std::shared_ptr<_Tp>::operator=(std::shared_ptr<_Tp>&&) [with _Tp = rclcpp::Publisher<std_msgs::msg::Int32_<std::allocator<void> > >]’
+  383 |       operator=(shared_ptr&& __r) noexcept
+      |       ^~~~~~~~
+/usr/include/c++/11/bits/shared_ptr.h:383:30: note:   no known conversion for argument 1 from ‘std::shared_ptr<rclcpp::Publisher<std_msgs::msg::Float32_<std::allocator<void> > > >’ to ‘std::shared_ptr<rclcpp::Publisher<std_msgs::msg::Int32_<std::allocator<void> > > >&&’
+  383 |       operator=(shared_ptr&& __r) noexcept
+      |                 ~~~~~~~~~~~~~^~~
+/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/setWheelVoltage.cpp:17:30: error: no matching function for call to ‘rclcpp::Publisher<std_msgs::msg::Int32_<std::allocator<void> > >::publish(std_msgs::msg::Float32_<std::allocator<void> >&)’
+   17 |         voltage_pub_->publish(voltage_data);
+      |         ~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~
+In file included from /opt/ros/humble/include/rclcpp/rclcpp/topic_statistics/subscription_topic_statistics.hpp:31,
+                 from /opt/ros/humble/include/rclcpp/rclcpp/subscription.hpp:50,
+                 from /opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:25,
+                 from /opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25,
+                 from /opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18,
+                 from /opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20,
+                 from /opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37,
+                 from /opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25,
+                 from /opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21,
+                 from /opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155,
+                 from /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.h:8,
+                 from /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/setWheelVoltage.cpp:1:
+/opt/ros/humble/include/rclcpp/rclcpp/publisher.hpp:251:3: note: candidate: ‘template<class T> std::enable_if_t<(rosidl_generator_traits::is_message<T>::value && std::is_same<T, typename rclcpp::TypeAdapter<MessageT>::ros_message_type>::value)> rclcpp::Publisher<MessageT, AllocatorT>::publish(std::unique_ptr<T, typename std::conditional<std::is_same<typename std::allocator_traits<typename std::allocator_traits<_Allocator>::rebind_traits<typename rclcpp::TypeAdapter<MessageT, void, void>::ros_message_type>::allocator_type>::rebind_alloc<typename rclcpp::TypeAdapter<MessageT, void, void>::ros_message_type>, std::allocator<typename rclcpp::TypeAdapter<MessageT>::ros_message_type> >::value, std::default_delete<typename rclcpp::TypeAdapter<MessageT>::ros_message_type>, rclcpp::allocator::AllocatorDeleter<typename std::allocator_traits<_Allocator>::rebind_traits<typename rclcpp::TypeAdapter<MessageT, void, void>::ros_message_type>::allocator_type> >::type>) [with T = T; MessageT = std_msgs::msg::Int32_<std::allocator<void> >; AllocatorT = std::allocator<void>]’
+  251 |   publish(std::unique_ptr<T, ROSMessageTypeDeleter> msg)
+      |   ^~~~~~~
+/opt/ros/humble/include/rclcpp/rclcpp/publisher.hpp:251:3: note:   template argument deduction/substitution failed:
+/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/setWheelVoltage.cpp:17:30: note:   ‘std_msgs::msg::Float32_<std::allocator<void> >’ is not derived from ‘std::unique_ptr<T, std::default_delete<std_msgs::msg::Int32_<std::allocator<void> > > >’
+   17 |         voltage_pub_->publish(voltage_data);
+      |         ~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~
+In file included from /opt/ros/humble/include/rclcpp/rclcpp/topic_statistics/subscription_topic_statistics.hpp:31,
+                 from /opt/ros/humble/include/rclcpp/rclcpp/subscription.hpp:50,
+                 from /opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:25,
+                 from /opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25,
+                 from /opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18,
+                 from /opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20,
+                 from /opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37,
+                 from /opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25,
+                 from /opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21,
+                 from /opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155,
+                 from /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.h:8,
+                 from /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/setWheelVoltage.cpp:1:
+/opt/ros/humble/include/rclcpp/rclcpp/publisher.hpp:292:3: note: candidate: ‘template<class T> std::enable_if_t<(rosidl_generator_traits::is_message<T>::value && std::is_same<T, typename rclcpp::TypeAdapter<MessageT>::ros_message_type>::value)> rclcpp::Publisher<MessageT, AllocatorT>::publish(const T&) [with T = T; MessageT = std_msgs::msg::Int32_<std::allocator<void> >; AllocatorT = std::allocator<void>]’
+  292 |   publish(const T & msg)
+      |   ^~~~~~~
+/opt/ros/humble/include/rclcpp/rclcpp/publisher.hpp:292:3: note:   template argument deduction/substitution failed:
+In file included from /usr/include/x86_64-linux-gnu/qt5/QtCore/qglobal.h:45,
+                 from /usr/include/x86_64-linux-gnu/qt5/QtGui/qtguiglobal.h:43,
+                 from /usr/include/x86_64-linux-gnu/qt5/QtWidgets/qtwidgetsglobal.h:43,
+                 from /usr/include/x86_64-linux-gnu/qt5/QtWidgets/qmainwindow.h:43,
+                 from /usr/include/x86_64-linux-gnu/qt5/QtWidgets/QMainWindow:1,
+                 from /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.h:4,
+                 from /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/setWheelVoltage.cpp:1:
+/usr/include/c++/11/type_traits: In substitution of ‘template<bool _Cond, class _Tp> using enable_if_t = typename std::enable_if::type [with bool _Cond = false; _Tp = void]’:
+/opt/ros/humble/include/rclcpp/rclcpp/publisher.hpp:292:3:   required by substitution of ‘template<class T> std::enable_if_t<(rosidl_generator_traits::is_message<T>::value && std::is_same<T, std_msgs::msg::Int32_<std::allocator<void> > >::value), void> rclcpp::Publisher<std_msgs::msg::Int32_<std::allocator<void> > >::publish<T>(const T&) [with T = std_msgs::msg::Float32_<std::allocator<void> >]’
+/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/setWheelVoltage.cpp:17:30:   required from here
+/usr/include/c++/11/type_traits:2579:11: error: no type named ‘type’ in ‘struct std::enable_if<false, void>’
+ 2579 |     using enable_if_t = typename enable_if<_Cond, _Tp>::type;
+      |           ^~~~~~~~~~~
+In file included from /opt/ros/humble/include/rclcpp/rclcpp/topic_statistics/subscription_topic_statistics.hpp:31,
+                 from /opt/ros/humble/include/rclcpp/rclcpp/subscription.hpp:50,
+                 from /opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:25,
+                 from /opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25,
+                 from /opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18,
+                 from /opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20,
+                 from /opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37,
+                 from /opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25,
+                 from /opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21,
+                 from /opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155,
+                 from /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.h:8,
+                 from /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/setWheelVoltage.cpp:1:
+/opt/ros/humble/include/rclcpp/rclcpp/publisher.hpp:322:3: note: candidate: ‘template<class T> std::enable_if_t<(typename rclcpp::TypeAdapter<MessageT>::is_specialized::value && std::is_same<T, typename rclcpp::TypeAdapter<MessageT>::custom_type>::value)> rclcpp::Publisher<MessageT, AllocatorT>::publish(std::unique_ptr<T, typename std::conditional<std::is_same<typename std::allocator_traits<typename std::allocator_traits<_Allocator>::rebind_traits<typename rclcpp::TypeAdapter<MessageT, void, void>::custom_type>::allocator_type>::rebind_alloc<typename rclcpp::TypeAdapter<MessageT, void, void>::custom_type>, std::allocator<typename rclcpp::TypeAdapter<MessageT>::custom_type> >::value, std::default_delete<typename rclcpp::TypeAdapter<MessageT>::custom_type>, rclcpp::allocator::AllocatorDeleter<typename std::allocator_traits<_Allocator>::rebind_traits<typename rclcpp::TypeAdapter<MessageT, void, void>::custom_type>::allocator_type> >::type>) [with T = T; MessageT = std_msgs::msg::Int32_<std::allocator<void> >; AllocatorT = std::allocator<void>]’
+  322 |   publish(std::unique_ptr<T, PublishedTypeDeleter> msg)
+      |   ^~~~~~~
+/opt/ros/humble/include/rclcpp/rclcpp/publisher.hpp:322:3: note:   template argument deduction/substitution failed:
+/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/setWheelVoltage.cpp:17:30: note:   ‘std_msgs::msg::Float32_<std::allocator<void> >’ is not derived from ‘std::unique_ptr<T, std::default_delete<std_msgs::msg::Int32_<std::allocator<void> > > >’
+   17 |         voltage_pub_->publish(voltage_data);
+      |         ~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~
+In file included from /opt/ros/humble/include/rclcpp/rclcpp/topic_statistics/subscription_topic_statistics.hpp:31,
+                 from /opt/ros/humble/include/rclcpp/rclcpp/subscription.hpp:50,
+                 from /opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:25,
+                 from /opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25,
+                 from /opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18,
+                 from /opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20,
+                 from /opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37,
+                 from /opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25,
+                 from /opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21,
+                 from /opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155,
+                 from /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.h:8,
+                 from /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/setWheelVoltage.cpp:1:
+/opt/ros/humble/include/rclcpp/rclcpp/publisher.hpp:364:3: note: candidate: ‘template<class T> std::enable_if_t<(typename rclcpp::TypeAdapter<MessageT>::is_specialized::value && std::is_same<T, typename rclcpp::TypeAdapter<MessageT>::custom_type>::value)> rclcpp::Publisher<MessageT, AllocatorT>::publish(const T&) [with T = T; MessageT = std_msgs::msg::Int32_<std::allocator<void> >; AllocatorT = std::allocator<void>]’
+  364 |   publish(const T & msg)
+      |   ^~~~~~~
+/opt/ros/humble/include/rclcpp/rclcpp/publisher.hpp:364:3: note:   template argument deduction/substitution failed:
+/opt/ros/humble/include/rclcpp/rclcpp/publisher.hpp:383:3: note: candidate: ‘void rclcpp::Publisher<MessageT, AllocatorT>::publish(const rcl_serialized_message_t&) [with MessageT = std_msgs::msg::Int32_<std::allocator<void> >; AllocatorT = std::allocator<void>; rcl_serialized_message_t = rcutils_uint8_array_s]’
+  383 |   publish(const rcl_serialized_message_t & serialized_msg)
+      |   ^~~~~~~
+/opt/ros/humble/include/rclcpp/rclcpp/publisher.hpp:383:44: note:   no known conversion for argument 1 from ‘std_msgs::msg::Float32_<std::allocator<void> >’ to ‘const rcl_serialized_message_t&’ {aka ‘const rcutils_uint8_array_s&’}
+  383 |   publish(const rcl_serialized_message_t & serialized_msg)
+      |           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~
+/opt/ros/humble/include/rclcpp/rclcpp/publisher.hpp:389:3: note: candidate: ‘void rclcpp::Publisher<MessageT, AllocatorT>::publish(const rclcpp::SerializedMessage&) [with MessageT = std_msgs::msg::Int32_<std::allocator<void> >; AllocatorT = std::allocator<void>]’
+  389 |   publish(const SerializedMessage & serialized_msg)
+      |   ^~~~~~~
+/opt/ros/humble/include/rclcpp/rclcpp/publisher.hpp:389:37: note:   no known conversion for argument 1 from ‘std_msgs::msg::Float32_<std::allocator<void> >’ to ‘const rclcpp::SerializedMessage&’
+  389 |   publish(const SerializedMessage & serialized_msg)
+      |           ~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~
+/opt/ros/humble/include/rclcpp/rclcpp/publisher.hpp:403:3: note: candidate: ‘void rclcpp::Publisher<MessageT, AllocatorT>::publish(rclcpp::LoanedMessage<typename rclcpp::TypeAdapter<MessageT>::ros_message_type, AllocatorT>&&) [with MessageT = std_msgs::msg::Int32_<std::allocator<void> >; AllocatorT = std::allocator<void>; typename rclcpp::TypeAdapter<MessageT>::ros_message_type = std_msgs::msg::Int32_<std::allocator<void> >]’
+  403 |   publish(rclcpp::LoanedMessage<ROSMessageType, AllocatorT> && loaned_msg)
+      |   ^~~~~~~
+/opt/ros/humble/include/rclcpp/rclcpp/publisher.hpp:403:64: note:   no known conversion for argument 1 from ‘std_msgs::msg::Float32_<std::allocator<void> >’ to ‘rclcpp::LoanedMessage<std_msgs::msg::Int32_<std::allocator<void> >, std::allocator<void> >&&’
+  403 |   publish(rclcpp::LoanedMessage<ROSMessageType, AllocatorT> && loaned_msg)
+      |           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~
+/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/setWheelVoltage.cpp:22:30: error: no matching function for call to ‘rclcpp::Publisher<std_msgs::msg::Int32_<std::allocator<void> > >::publish(std_msgs::msg::Float32_<std::allocator<void> >&)’
+   22 |         voltage_pub_->publish(voltage_data);
+      |         ~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~
+In file included from /opt/ros/humble/include/rclcpp/rclcpp/topic_statistics/subscription_topic_statistics.hpp:31,
+                 from /opt/ros/humble/include/rclcpp/rclcpp/subscription.hpp:50,
+                 from /opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:25,
+                 from /opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25,
+                 from /opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18,
+                 from /opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20,
+                 from /opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37,
+                 from /opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25,
+                 from /opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21,
+                 from /opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155,
+                 from /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.h:8,
+                 from /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/setWheelVoltage.cpp:1:
+/opt/ros/humble/include/rclcpp/rclcpp/publisher.hpp:251:3: note: candidate: ‘template<class T> std::enable_if_t<(rosidl_generator_traits::is_message<T>::value && std::is_same<T, typename rclcpp::TypeAdapter<MessageT>::ros_message_type>::value)> rclcpp::Publisher<MessageT, AllocatorT>::publish(std::unique_ptr<T, typename std::conditional<std::is_same<typename std::allocator_traits<typename std::allocator_traits<_Allocator>::rebind_traits<typename rclcpp::TypeAdapter<MessageT, void, void>::ros_message_type>::allocator_type>::rebind_alloc<typename rclcpp::TypeAdapter<MessageT, void, void>::ros_message_type>, std::allocator<typename rclcpp::TypeAdapter<MessageT>::ros_message_type> >::value, std::default_delete<typename rclcpp::TypeAdapter<MessageT>::ros_message_type>, rclcpp::allocator::AllocatorDeleter<typename std::allocator_traits<_Allocator>::rebind_traits<typename rclcpp::TypeAdapter<MessageT, void, void>::ros_message_type>::allocator_type> >::type>) [with T = T; MessageT = std_msgs::msg::Int32_<std::allocator<void> >; AllocatorT = std::allocator<void>]’
+  251 |   publish(std::unique_ptr<T, ROSMessageTypeDeleter> msg)
+      |   ^~~~~~~
+/opt/ros/humble/include/rclcpp/rclcpp/publisher.hpp:251:3: note:   template argument deduction/substitution failed:
+/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/setWheelVoltage.cpp:22:30: note:   ‘std_msgs::msg::Float32_<std::allocator<void> >’ is not derived from ‘std::unique_ptr<T, std::default_delete<std_msgs::msg::Int32_<std::allocator<void> > > >’
+   22 |         voltage_pub_->publish(voltage_data);
+      |         ~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~
+In file included from /opt/ros/humble/include/rclcpp/rclcpp/topic_statistics/subscription_topic_statistics.hpp:31,
+                 from /opt/ros/humble/include/rclcpp/rclcpp/subscription.hpp:50,
+                 from /opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:25,
+                 from /opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25,
+                 from /opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18,
+                 from /opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20,
+                 from /opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37,
+                 from /opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25,
+                 from /opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21,
+                 from /opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155,
+                 from /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.h:8,
+                 from /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/setWheelVoltage.cpp:1:
+/opt/ros/humble/include/rclcpp/rclcpp/publisher.hpp:292:3: note: candidate: ‘template<class T> std::enable_if_t<(rosidl_generator_traits::is_message<T>::value && std::is_same<T, typename rclcpp::TypeAdapter<MessageT>::ros_message_type>::value)> rclcpp::Publisher<MessageT, AllocatorT>::publish(const T&) [with T = T; MessageT = std_msgs::msg::Int32_<std::allocator<void> >; AllocatorT = std::allocator<void>]’
+  292 |   publish(const T & msg)
+      |   ^~~~~~~
+/opt/ros/humble/include/rclcpp/rclcpp/publisher.hpp:292:3: note:   template argument deduction/substitution failed:
+/opt/ros/humble/include/rclcpp/rclcpp/publisher.hpp:322:3: note: candidate: ‘template<class T> std::enable_if_t<(typename rclcpp::TypeAdapter<MessageT>::is_specialized::value && std::is_same<T, typename rclcpp::TypeAdapter<MessageT>::custom_type>::value)> rclcpp::Publisher<MessageT, AllocatorT>::publish(std::unique_ptr<T, typename std::conditional<std::is_same<typename std::allocator_traits<typename std::allocator_traits<_Allocator>::rebind_traits<typename rclcpp::TypeAdapter<MessageT, void, void>::custom_type>::allocator_type>::rebind_alloc<typename rclcpp::TypeAdapter<MessageT, void, void>::custom_type>, std::allocator<typename rclcpp::TypeAdapter<MessageT>::custom_type> >::value, std::default_delete<typename rclcpp::TypeAdapter<MessageT>::custom_type>, rclcpp::allocator::AllocatorDeleter<typename std::allocator_traits<_Allocator>::rebind_traits<typename rclcpp::TypeAdapter<MessageT, void, void>::custom_type>::allocator_type> >::type>) [with T = T; MessageT = std_msgs::msg::Int32_<std::allocator<void> >; AllocatorT = std::allocator<void>]’
+  322 |   publish(std::unique_ptr<T, PublishedTypeDeleter> msg)
+      |   ^~~~~~~
+/opt/ros/humble/include/rclcpp/rclcpp/publisher.hpp:322:3: note:   template argument deduction/substitution failed:
+/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/setWheelVoltage.cpp:22:30: note:   ‘std_msgs::msg::Float32_<std::allocator<void> >’ is not derived from ‘std::unique_ptr<T, std::default_delete<std_msgs::msg::Int32_<std::allocator<void> > > >’
+   22 |         voltage_pub_->publish(voltage_data);
+      |         ~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~
+In file included from /opt/ros/humble/include/rclcpp/rclcpp/topic_statistics/subscription_topic_statistics.hpp:31,
+                 from /opt/ros/humble/include/rclcpp/rclcpp/subscription.hpp:50,
+                 from /opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:25,
+                 from /opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25,
+                 from /opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18,
+                 from /opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20,
+                 from /opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37,
+                 from /opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25,
+                 from /opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21,
+                 from /opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155,
+                 from /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.h:8,
+                 from /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/setWheelVoltage.cpp:1:
+/opt/ros/humble/include/rclcpp/rclcpp/publisher.hpp:364:3: note: candidate: ‘template<class T> std::enable_if_t<(typename rclcpp::TypeAdapter<MessageT>::is_specialized::value && std::is_same<T, typename rclcpp::TypeAdapter<MessageT>::custom_type>::value)> rclcpp::Publisher<MessageT, AllocatorT>::publish(const T&) [with T = T; MessageT = std_msgs::msg::Int32_<std::allocator<void> >; AllocatorT = std::allocator<void>]’
+  364 |   publish(const T & msg)
+      |   ^~~~~~~
+/opt/ros/humble/include/rclcpp/rclcpp/publisher.hpp:364:3: note:   template argument deduction/substitution failed:
+/opt/ros/humble/include/rclcpp/rclcpp/publisher.hpp:383:3: note: candidate: ‘void rclcpp::Publisher<MessageT, AllocatorT>::publish(const rcl_serialized_message_t&) [with MessageT = std_msgs::msg::Int32_<std::allocator<void> >; AllocatorT = std::allocator<void>; rcl_serialized_message_t = rcutils_uint8_array_s]’
+  383 |   publish(const rcl_serialized_message_t & serialized_msg)
+      |   ^~~~~~~
+/opt/ros/humble/include/rclcpp/rclcpp/publisher.hpp:383:44: note:   no known conversion for argument 1 from ‘std_msgs::msg::Float32_<std::allocator<void> >’ to ‘const rcl_serialized_message_t&’ {aka ‘const rcutils_uint8_array_s&’}
+  383 |   publish(const rcl_serialized_message_t & serialized_msg)
+      |           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~
+/opt/ros/humble/include/rclcpp/rclcpp/publisher.hpp:389:3: note: candidate: ‘void rclcpp::Publisher<MessageT, AllocatorT>::publish(const rclcpp::SerializedMessage&) [with MessageT = std_msgs::msg::Int32_<std::allocator<void> >; AllocatorT = std::allocator<void>]’
+  389 |   publish(const SerializedMessage & serialized_msg)
+      |   ^~~~~~~
+/opt/ros/humble/include/rclcpp/rclcpp/publisher.hpp:389:37: note:   no known conversion for argument 1 from ‘std_msgs::msg::Float32_<std::allocator<void> >’ to ‘const rclcpp::SerializedMessage&’
+  389 |   publish(const SerializedMessage & serialized_msg)
+      |           ~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~
+/opt/ros/humble/include/rclcpp/rclcpp/publisher.hpp:403:3: note: candidate: ‘void rclcpp::Publisher<MessageT, AllocatorT>::publish(rclcpp::LoanedMessage<typename rclcpp::TypeAdapter<MessageT>::ros_message_type, AllocatorT>&&) [with MessageT = std_msgs::msg::Int32_<std::allocator<void> >; AllocatorT = std::allocator<void>; typename rclcpp::TypeAdapter<MessageT>::ros_message_type = std_msgs::msg::Int32_<std::allocator<void> >]’
+  403 |   publish(rclcpp::LoanedMessage<ROSMessageType, AllocatorT> && loaned_msg)
+      |   ^~~~~~~
+/opt/ros/humble/include/rclcpp/rclcpp/publisher.hpp:403:64: note:   no known conversion for argument 1 from ‘std_msgs::msg::Float32_<std::allocator<void> >’ to ‘rclcpp::LoanedMessage<std_msgs::msg::Int32_<std::allocator<void> >, std::allocator<void> >&&’
+  403 |   publish(rclcpp::LoanedMessage<ROSMessageType, AllocatorT> && loaned_msg)
+      |           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~
+/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.cpp: In member function ‘void MainWindow::on_pushButton_clicked()’:
+/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.cpp:91:63: error: cannot convert ‘QString’ to ‘float’
+   91 |     voltageWheelThread->setVoltageValue(ui->setpushvalue->text());
+      |                                         ~~~~~~~~~~~~~~~~~~~~~~^~
+      |                                                               |
+      |                                                               QString
+In file included from /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.cpp:1:
+/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.h:148:32: note:   initializing argument 1 of ‘void VoltageWheelThread::setVoltageValue(float)’
+  148 |     void setVoltageValue(float value)
+      |                          ~~~~~~^~~~~
+gmake[2]: *** [CMakeFiles/wallclimbpackage.dir/build.make:132：CMakeFiles/wallclimbpackage.dir/src/setWheelVoltage.cpp.o] 错误 1
+gmake[2]: *** 正在等待未完成的任务....
+gmake[2]: *** [CMakeFiles/wallclimbpackage.dir/build.make:104：CMakeFiles/wallclimbpackage.dir/src/mainwindow.cpp.o] 错误 1
+gmake[1]: *** [CMakeFiles/Makefile2:138：CMakeFiles/wallclimbpackage.dir/all] 错误 2
+gmake: *** [Makefile:146：all] 错误 2

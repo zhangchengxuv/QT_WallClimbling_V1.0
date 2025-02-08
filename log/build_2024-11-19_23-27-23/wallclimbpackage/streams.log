@@ -1,0 +1,25 @@
+[0.011s] Invoking command in '/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage -- -j12 -l12
+[0.084s] [ 10%] Automatic MOC and UIC for target wallclimbpackage
+[0.554s] [ 10%] Built target wallclimbpackage_autogen
+[0.599s] Consolidate compiler generated dependencies of target wallclimbpackage
+[0.627s] [ 20%] Building CXX object CMakeFiles/wallclimbpackage.dir/src/main.cpp.o
+[0.629s] [ 30%] Building CXX object CMakeFiles/wallclimbpackage.dir/src/mainwindow.cpp.o
+[0.629s] [ 40%] Building CXX object CMakeFiles/wallclimbpackage.dir/wallclimbpackage_autogen/mocs_compilation.cpp.o
+[0.632s] [ 50%] Building CXX object CMakeFiles/wallclimbpackage.dir/src/setDriverSpeed.cpp.o
+[0.646s] [ 60%] Building CXX object CMakeFiles/wallclimbpackage.dir/src/setWheelVoltage.cpp.o
+[0.646s] [ 70%] Building CXX object CMakeFiles/wallclimbpackage.dir/src/setArmVoltage.cpp.o
+[0.647s] [ 80%] Building CXX object CMakeFiles/wallclimbpackage.dir/src/setImuData.cpp.o
+[0.657s] [ 90%] Building CXX object CMakeFiles/wallclimbpackage.dir/src/setCamera.cpp.o
+[7.378s] /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.cpp: In constructor ‘MainWindow::MainWindow(QWidget*)’:
+[7.379s] /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.cpp:40:51: error: ‘image_1Received’ is not a member of ‘Camera1DataThread’
+[7.379s]    40 |     connect(camera1DataThread,&Camera1DataThread::image_1Received,this,&MainWindow::display_camera1);
+[7.379s]       |                                                   ^~~~~~~~~~~~~~~
+[7.382s] /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.cpp: In member function ‘void MainWindow::display_camera1(cv::Mat)’:
+[7.382s] /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.cpp:130:42: warning: unused parameter ‘img1’ [-Wunused-parameter]
+[7.382s]   130 | void MainWindow::display_camera1(cv::Mat img1)
+[7.382s]       |                                  ~~~~~~~~^~~~
+[8.782s] gmake[2]: *** [CMakeFiles/wallclimbpackage.dir/build.make:104：CMakeFiles/wallclimbpackage.dir/src/mainwindow.cpp.o] 错误 1
+[8.782s] gmake[2]: *** 正在等待未完成的任务....
+[14.013s] gmake[1]: *** [CMakeFiles/Makefile2:138：CMakeFiles/wallclimbpackage.dir/all] 错误 2
+[14.013s] gmake: *** [Makefile:146：all] 错误 2
+[14.020s] Invoked command in '/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage -- -j12 -l12

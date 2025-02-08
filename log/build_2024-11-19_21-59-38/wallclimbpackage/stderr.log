@@ -1,0 +1,4 @@
+/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/setCamera.cpp: In member function ‘void Camera1DataThread::camera1_back(sensor_msgs::msg::CompressedImage_<std::allocator<void> >::SharedPtr)’:
+/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/setCamera.cpp:10:89: warning: unused parameter ‘img_msg’ [-Wunused-parameter]
+   10 | void Camera1DataThread::camera1_back(const sensor_msgs::msg::CompressedImage::SharedPtr img_msg)
+      |                                      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~

@@ -1,0 +1,11 @@
+[  7%] Automatic MOC and UIC for target wallclimbpackage
+[  7%] Built target wallclimbpackage_autogen
+Consolidate compiler generated dependencies of target wallclimbpackage
+[ 15%] Linking CXX executable wallclimbpackage
+/usr/bin/ld: CMakeFiles/wallclimbpackage.dir/wallclimbpackage_autogen/mocs_compilation.cpp.o:(.data.rel.ro._ZTV17Camera1DataThread[_ZTV17Camera1DataThread]+0x70): undefined reference to `Camera1DataThread::run()'
+/usr/bin/ld: CMakeFiles/wallclimbpackage.dir/wallclimbpackage_autogen/mocs_compilation.cpp.o:(.data.rel.ro._ZTV15WeighDataThread[_ZTV15WeighDataThread]+0x70): undefined reference to `WeighDataThread::run()'
+/usr/bin/ld: CMakeFiles/wallclimbpackage.dir/wallclimbpackage_autogen/mocs_compilation.cpp.o:(.data.rel.ro._ZTV13ImuDataThread[_ZTV13ImuDataThread]+0x70): undefined reference to `ImuDataThread::run()'
+collect2: error: ld returned 1 exit status
+gmake[2]: *** [CMakeFiles/wallclimbpackage.dir/build.make:395：wallclimbpackage] 错误 1
+gmake[1]: *** [CMakeFiles/Makefile2:138：CMakeFiles/wallclimbpackage.dir/all] 错误 2
+gmake: *** [Makefile:146：all] 错误 2

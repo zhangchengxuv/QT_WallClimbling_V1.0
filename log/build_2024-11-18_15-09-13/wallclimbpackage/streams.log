@@ -1,0 +1,13 @@
+[0.007s] Invoking command in '/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage -- -j12 -l12
+[0.043s] [ 12%] Automatic MOC and UIC for target wallclimbpackage
+[0.058s] [ 12%] Built target wallclimbpackage_autogen
+[0.079s] Consolidate compiler generated dependencies of target wallclimbpackage
+[0.092s] [ 25%] Building CXX object CMakeFiles/wallclimbpackage.dir/src/mainwindow.cpp.o
+[2.443s] /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.cpp: In constructor ‘MainWindow::MainWindow(QWidget*)’:
+[2.443s] /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.cpp:17:13: error: ‘class QGraphicsDropShadowEffect’ has no member named ‘setDirection’
+[2.443s]    17 |     effect->setDirection(135);
+[2.443s]       |             ^~~~~~~~~~~~
+[2.809s] gmake[2]: *** [CMakeFiles/wallclimbpackage.dir/build.make:104：CMakeFiles/wallclimbpackage.dir/src/mainwindow.cpp.o] 错误 1
+[2.809s] gmake[1]: *** [CMakeFiles/Makefile2:138：CMakeFiles/wallclimbpackage.dir/all] 错误 2
+[2.809s] gmake: *** [Makefile:146：all] 错误 2
+[2.811s] Invoked command in '/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage -- -j12 -l12

@@ -1,0 +1,7 @@
+/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.cpp: In member function ‘void MainWindow::display_imu(double, double, double)’:
+/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.cpp:102:50: warning: unused parameter ‘dis_p’ [-Wunused-parameter]
+  102 | void MainWindow::display_imu(double dis_r,double dis_p,double dis_y)
+      |                                           ~~~~~~~^~~~~
+/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.cpp:102:63: warning: unused parameter ‘dis_y’ [-Wunused-parameter]
+  102 | void MainWindow::display_imu(double dis_r,double dis_p,double dis_y)
+      |                                                        ~~~~~~~^~~~~

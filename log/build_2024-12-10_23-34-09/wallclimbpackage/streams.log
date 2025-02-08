@@ -1,0 +1,48 @@
+[0.018s] Invoking command in '/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage -- -j16 -l16
+[0.074s] -- Found ament_cmake: 1.3.10 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.339s] -- Found rclcpp: 16.0.10 (/opt/ros/humble/share/rclcpp/cmake)
+[0.403s] -- Found rosidl_generator_c: 3.1.5 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.409s] -- Found rosidl_adapter: 3.1.5 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.421s] -- Found rosidl_generator_cpp: 3.1.5 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.441s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.465s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.540s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.545s] -- Found rmw_fastrtps_cpp: 6.2.7 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[0.776s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.878s] -- Found sensor_msgs: 4.2.4 (/opt/ros/humble/share/sensor_msgs/cmake)
+[0.934s] -- Found image_transport: 3.1.9 (/opt/ros/humble/share/image_transport/cmake)
+[0.988s] -- Found cv_bridge: 3.2.1 (/opt/ros/humble/share/cv_bridge/cmake)
+[1.025s] -- Found ament_lint_auto: 0.12.11 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[1.147s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[1.147s] -- Configured cppcheck include dirs: /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/include;/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src
+[1.147s] -- Configured cppcheck exclude dirs and/or files: 
+[1.149s] -- Added test 'lint_cmake' to check CMake code style
+[1.152s] -- Added test 'uncrustify' to check C / C++ code style
+[1.152s] -- Configured uncrustify additional arguments: 
+[1.153s] -- Added test 'xmllint' to check XML markup files
+[1.156s] -- Configuring done
+[1.232s] -- Generating done
+[1.236s] -- Build files have been written to: /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage
+[1.296s] [  7%] Automatic MOC and UIC for target wallclimbpackage
+[1.918s] [  7%] Built target wallclimbpackage_autogen
+[1.983s] Consolidate compiler generated dependencies of target wallclimbpackage
+[2.019s] [ 15%] Building CXX object CMakeFiles/wallclimbpackage.dir/wallclimbpackage_autogen/mocs_compilation.cpp.o
+[2.021s] [ 23%] Building CXX object CMakeFiles/wallclimbpackage.dir/src/main.cpp.o
+[2.025s] [ 30%] Building CXX object CMakeFiles/wallclimbpackage.dir/src/mainwindow.cpp.o
+[2.025s] [ 38%] Building CXX object CMakeFiles/wallclimbpackage.dir/src/setDriverSpeed.cpp.o
+[2.027s] [ 46%] Building CXX object CMakeFiles/wallclimbpackage.dir/src/setWheelVoltage.cpp.o
+[2.027s] [ 53%] Building CXX object CMakeFiles/wallclimbpackage.dir/src/setArmVoltage.cpp.o
+[2.030s] [ 61%] Building CXX object CMakeFiles/wallclimbpackage.dir/src/setCamera.cpp.o
+[2.030s] [ 69%] Building CXX object CMakeFiles/wallclimbpackage.dir/src/setImuData.cpp.o
+[2.041s] [ 76%] Building CXX object CMakeFiles/wallclimbpackage.dir/src/setWeighData.cpp.o
+[2.043s] [ 84%] Building CXX object CMakeFiles/wallclimbpackage.dir/src/settem.cpp.o
+[2.043s] [ 92%] Building CXX object CMakeFiles/wallclimbpackage.dir/src/setSpeedaData.cpp.o
+[12.839s] /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/settem.cpp: In member function ‘virtual void TemDataThread::run()’:
+[12.839s] /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/settem.cpp:27:12: error: return-statement with a value, in function returning ‘void’ [-fpermissive]
+[12.839s]    27 |     return 0;
+[12.839s]       |            ^
+[15.953s] gmake[2]: *** [CMakeFiles/wallclimbpackage.dir/build.make:216：CMakeFiles/wallclimbpackage.dir/src/settem.cpp.o] 错误 1
+[15.954s] gmake[2]: *** 正在等待未完成的任务....
+[23.400s] gmake[1]: *** [CMakeFiles/Makefile2:138：CMakeFiles/wallclimbpackage.dir/all] 错误 2
+[23.400s] gmake: *** [Makefile:146：all] 错误 2
+[23.414s] Invoked command in '/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage -- -j16 -l16

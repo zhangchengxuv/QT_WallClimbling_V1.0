@@ -1,0 +1,14 @@
+[ 14%] Automatic MOC and UIC for target wallclimbpackage
+[ 14%] Built target wallclimbpackage_autogen
+Consolidate compiler generated dependencies of target wallclimbpackage
+[ 42%] Building CXX object CMakeFiles/wallclimbpackage.dir/wallclimbpackage_autogen/mocs_compilation.cpp.o
+[ 42%] Building CXX object CMakeFiles/wallclimbpackage.dir/src/main.cpp.o
+[ 57%] Building CXX object CMakeFiles/wallclimbpackage.dir/src/setDriverSpeed.cpp.o
+[ 71%] Building CXX object CMakeFiles/wallclimbpackage.dir/src/mainwindow.cpp.o
+[ 85%] Building CXX object CMakeFiles/wallclimbpackage.dir/src/setWheelVoltage.cpp.o
+[100%] Linking CXX executable wallclimbpackage
+/usr/bin/ld: CMakeFiles/wallclimbpackage.dir/wallclimbpackage_autogen/mocs_compilation.cpp.o:(.data.rel.ro._ZTV16VoltageArmThread[_ZTV16VoltageArmThread]+0x70): undefined reference to `VoltageArmThread::run()'
+collect2: error: ld returned 1 exit status
+gmake[2]: *** [CMakeFiles/wallclimbpackage.dir/build.make:226：wallclimbpackage] 错误 1
+gmake[1]: *** [CMakeFiles/Makefile2:138：CMakeFiles/wallclimbpackage.dir/all] 错误 2
+gmake: *** [Makefile:146：all] 错误 2

@@ -1,0 +1,14 @@
+/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/setCamera.cpp:10:6: error: no declaration matches ‘void Camera1DataThread::camera1_back()’
+   10 | void Camera1DataThread::camera1_back()
+      |      ^~~~~~~~~~~~~~~~~
+In file included from /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/setCamera.cpp:2:
+/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.h:229:10: note: candidate is: ‘void Camera1DataThread::camera1_back(sensor_msgs::msg::CompressedImage_<std::allocator<void> >::SharedPtr)’
+  229 |     void camera1_back(const sensor_msgs::msg::CompressedImage::SharedPtr img_msg);
+      |          ^~~~~~~~~~~~
+/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.h:209:7: note: ‘class Camera1DataThread’ defined here
+  209 | class Camera1DataThread : public QThread
+      |       ^~~~~~~~~~~~~~~~~
+gmake[2]: *** [CMakeFiles/wallclimbpackage.dir/build.make:174：CMakeFiles/wallclimbpackage.dir/src/setCamera.cpp.o] 错误 1
+gmake[2]: *** 正在等待未完成的任务....
+gmake[1]: *** [CMakeFiles/Makefile2:138：CMakeFiles/wallclimbpackage.dir/all] 错误 2
+gmake: *** [Makefile:146：all] 错误 2

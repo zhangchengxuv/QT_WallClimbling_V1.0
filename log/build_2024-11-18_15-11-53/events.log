@@ -1,0 +1,111 @@
+[0.000000] (-) TimerEvent: {}
+[0.000193] (wallclimbpackage) JobQueued: {'identifier': 'wallclimbpackage', 'dependencies': OrderedDict()}
+[0.000513] (wallclimbpackage) JobStarted: {'identifier': 'wallclimbpackage'}
+[0.006216] (wallclimbpackage) JobProgress: {'identifier': 'wallclimbpackage', 'progress': 'cmake'}
+[0.007017] (wallclimbpackage) JobProgress: {'identifier': 'wallclimbpackage', 'progress': 'build'}
+[0.007046] (wallclimbpackage) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage', '--', '-j12', '-l12'], 'cwd': '/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('LANGUAGE', 'zh_CN:en'), ('LC_TIME', 'zh_CN.UTF-8'), ('USER', 'zhangchenxu'), ('XDG_SESSION_TYPE', 'x11'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('SHLVL', '1'), ('HOME', '/home/zhangchenxu'), ('DESKTOP_SESSION', 'ubuntu'), ('QTDIR', '/home/zhangchenxu/Qt/6.7.2/gcc_64'), ('GIO_LAUNCHED_DESKTOP_FILE', '/home/zhangchenxu/.local/share/applications/org.qt-project.qtcreator.desktop'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('ROS_PYTHON_VERSION', '3'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('MANAGERPID', '1230'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path'), ('SYSTEMD_EXEC_PID', '1413'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '11261'), ('COLCON_PREFIX_PATH', '/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/install'), ('IM_CONFIG_PHASE', '1'), ('QT_QPA_PLATFORMTHEME', 'qt5ct'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'fcitx'), ('LOGNAME', 'zhangchenxu'), ('JOURNAL_STREAM', '8:15675'), ('_', '/usr/bin/env'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('QSG_RHI_BACKEND', 'opengl'), ('USERNAME', 'zhangchenxu'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('INVOCATION_ID', '9cdffbbd7b9d46c08acde3f426d54064'), ('PAPERSIZE', 'a4'), ('SESSION_MANAGER', 'local/chenxz-pc:@/tmp/.ICE-unix/1384,unix/chenxz-pc:/tmp/.ICE-unix/1384'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('XDG_MENU_PREFIX', 'gnome-'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':1'), ('LANG', 'zh_CN.UTF-8'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XMODIFIERS', '@im'), ('AMENT_PREFIX_PATH', '/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/install/wallclimbpackage:/opt/ros/humble'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('LC_NAME', 'zh_CN.UTF-8'), ('SHELL', '/bin/bash'), ('GDMSESSION', 'ubuntu'), ('QT_ACCESSIBILITY', '1'), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('QT_IM_MODULE', 'fcitx'), ('PWD', '/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage'), ('CLUTTER_IM_MODULE', 'fcitx'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_PAPER', 'zh_CN.UTF-8'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/install/wallclimbpackage:/opt/ros/humble')]), 'shell': False}
+[0.046269] (wallclimbpackage) StdoutLine: {'line': b'[ 12%] Automatic MOC and UIC for target wallclimbpackage\n'}
+[0.099863] (-) TimerEvent: {}
+[0.200149] (-) TimerEvent: {}
+[0.258050] (wallclimbpackage) StdoutLine: {'line': b'[ 12%] Built target wallclimbpackage_autogen\n'}
+[0.280015] (wallclimbpackage) StdoutLine: {'line': b'Consolidate compiler generated dependencies of target wallclimbpackage\n'}
+[0.300718] (wallclimbpackage) StdoutLine: {'line': b'[ 37%] Building CXX object CMakeFiles/wallclimbpackage.dir/wallclimbpackage_autogen/mocs_compilation.cpp.o\n'}
+[0.300888] (-) TimerEvent: {}
+[0.300979] (wallclimbpackage) StdoutLine: {'line': b'[ 37%] Building CXX object CMakeFiles/wallclimbpackage.dir/src/main.cpp.o\n'}
+[0.307666] (wallclimbpackage) StdoutLine: {'line': b'[ 50%] Building CXX object CMakeFiles/wallclimbpackage.dir/src/mainwindow.cpp.o\n'}
+[0.307832] (wallclimbpackage) StdoutLine: {'line': b'[ 62%] Building CXX object CMakeFiles/wallclimbpackage.dir/src/setDriverSpeed.cpp.o\n'}
+[0.307918] (wallclimbpackage) StdoutLine: {'line': b'[ 75%] Building CXX object CMakeFiles/wallclimbpackage.dir/src/setArmVoltage.cpp.o\n'}
+[0.309119] (wallclimbpackage) StdoutLine: {'line': b'[ 87%] Building CXX object CMakeFiles/wallclimbpackage.dir/src/setWheelVoltage.cpp.o\n'}
+[0.400996] (-) TimerEvent: {}
+[0.501248] (-) TimerEvent: {}
+[0.601514] (-) TimerEvent: {}
+[0.701780] (-) TimerEvent: {}
+[0.802054] (-) TimerEvent: {}
+[0.904522] (-) TimerEvent: {}
+[1.004813] (-) TimerEvent: {}
+[1.105111] (-) TimerEvent: {}
+[1.205389] (-) TimerEvent: {}
+[1.305677] (-) TimerEvent: {}
+[1.405966] (-) TimerEvent: {}
+[1.506278] (-) TimerEvent: {}
+[1.606657] (-) TimerEvent: {}
+[1.709524] (-) TimerEvent: {}
+[1.809822] (-) TimerEvent: {}
+[1.910136] (-) TimerEvent: {}
+[2.010493] (-) TimerEvent: {}
+[2.110875] (-) TimerEvent: {}
+[2.211176] (-) TimerEvent: {}
+[2.311480] (-) TimerEvent: {}
+[2.411774] (-) TimerEvent: {}
+[2.512090] (-) TimerEvent: {}
+[2.612389] (-) TimerEvent: {}
+[2.718525] (-) TimerEvent: {}
+[2.818825] (-) TimerEvent: {}
+[2.919112] (-) TimerEvent: {}
+[3.019401] (-) TimerEvent: {}
+[3.119703] (-) TimerEvent: {}
+[3.219998] (-) TimerEvent: {}
+[3.320281] (-) TimerEvent: {}
+[3.420527] (-) TimerEvent: {}
+[3.520794] (-) TimerEvent: {}
+[3.621040] (-) TimerEvent: {}
+[3.721292] (-) TimerEvent: {}
+[3.821538] (-) TimerEvent: {}
+[3.921794] (-) TimerEvent: {}
+[4.022051] (-) TimerEvent: {}
+[4.100980] (wallclimbpackage) StderrLine: {'line': b'In file included from /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/main.cpp:1:\n'}
+[4.101196] (wallclimbpackage) StderrLine: {'line': b'/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.h: In member function \xe2\x80\x98virtual void RotatedDial::paintEvent(QPaintEvent*)\xe2\x80\x99:\n'}
+[4.101294] (wallclimbpackage) StderrLine: {'line': b'/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.h:168:25: error: variable \xe2\x80\x98QPainter painter\xe2\x80\x99 has initializer but incomplete type\n'}
+[4.101373] (wallclimbpackage) StderrLine: {'line': b'  168 |         QPainter painter(this);\n'}
+[4.101438] (wallclimbpackage) StderrLine: {'line': b'      |                         ^\n'}
+[4.122159] (-) TimerEvent: {}
+[4.222479] (-) TimerEvent: {}
+[4.309098] (wallclimbpackage) StderrLine: {'line': b'In file included from /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/setDriverSpeed.cpp:1:\n'}
+[4.309289] (wallclimbpackage) StderrLine: {'line': b'/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.h: In member function \xe2\x80\x98virtual void RotatedDial::paintEvent(QPaintEvent*)\xe2\x80\x99:\n'}
+[4.309381] (wallclimbpackage) StderrLine: {'line': b'/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.h:168:25: error: variable \xe2\x80\x98QPainter painter\xe2\x80\x99 has initializer but incomplete type\n'}
+[4.309465] (wallclimbpackage) StderrLine: {'line': b'  168 |         QPainter painter(this);\n'}
+[4.309546] (wallclimbpackage) StderrLine: {'line': b'      |                         ^\n'}
+[4.322568] (-) TimerEvent: {}
+[4.422856] (-) TimerEvent: {}
+[4.465126] (wallclimbpackage) StderrLine: {'line': b'In file included from /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.cpp:1:\n'}
+[4.465304] (wallclimbpackage) StderrLine: {'line': b'/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.h: In member function \xe2\x80\x98virtual void RotatedDial::paintEvent(QPaintEvent*)\xe2\x80\x99:\n'}
+[4.465369] (wallclimbpackage) StderrLine: {'line': b'/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.h:168:25: error: variable \xe2\x80\x98QPainter painter\xe2\x80\x99 has initializer but incomplete type\n'}
+[4.465427] (wallclimbpackage) StderrLine: {'line': b'  168 |         QPainter painter(this);\n'}
+[4.465502] (wallclimbpackage) StderrLine: {'line': b'      |                         ^\n'}
+[4.485974] (wallclimbpackage) StderrLine: {'line': b'In file included from /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/setArmVoltage.cpp:1:\n'}
+[4.486133] (wallclimbpackage) StderrLine: {'line': b'/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.h: In member function \xe2\x80\x98virtual void RotatedDial::paintEvent(QPaintEvent*)\xe2\x80\x99:\n'}
+[4.486192] (wallclimbpackage) StderrLine: {'line': b'/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.h:168:25: error: variable \xe2\x80\x98QPainter painter\xe2\x80\x99 has initializer but incomplete type\n'}
+[4.486243] (wallclimbpackage) StderrLine: {'line': b'  168 |         QPainter painter(this);\n'}
+[4.486292] (wallclimbpackage) StderrLine: {'line': b'      |                         ^\n'}
+[4.497884] (wallclimbpackage) StderrLine: {'line': b'In file included from /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/setWheelVoltage.cpp:1:\n'}
+[4.498011] (wallclimbpackage) StderrLine: {'line': b'/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.h: In member function \xe2\x80\x98virtual void RotatedDial::paintEvent(QPaintEvent*)\xe2\x80\x99:\n'}
+[4.498060] (wallclimbpackage) StderrLine: {'line': b'/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.h:168:25: error: variable \xe2\x80\x98QPainter painter\xe2\x80\x99 has initializer but incomplete type\n'}
+[4.498106] (wallclimbpackage) StderrLine: {'line': b'  168 |         QPainter painter(this);\n'}
+[4.498152] (wallclimbpackage) StderrLine: {'line': b'      |                         ^\n'}
+[4.498716] (wallclimbpackage) StderrLine: {'line': b'In file included from /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage/wallclimbpackage_autogen/UVLADIE3JM/moc_mainwindow.cpp:10,\n'}
+[4.498785] (wallclimbpackage) StderrLine: {'line': b'                 from /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage/wallclimbpackage_autogen/mocs_compilation.cpp:2:\n'}
+[4.498833] (wallclimbpackage) StderrLine: {'line': b'/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage/wallclimbpackage_autogen/UVLADIE3JM/../../../../src/wallclimbpackage/src/mainwindow.h: In member function \xe2\x80\x98virtual void RotatedDial::paintEvent(QPaintEvent*)\xe2\x80\x99:\n'}
+[4.498880] (wallclimbpackage) StderrLine: {'line': b'/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage/wallclimbpackage_autogen/UVLADIE3JM/../../../../src/wallclimbpackage/src/mainwindow.h:168:25: error: variable \xe2\x80\x98QPainter painter\xe2\x80\x99 has initializer but incomplete type\n'}
+[4.498930] (wallclimbpackage) StderrLine: {'line': b'  168 |         QPainter painter(this);\n'}
+[4.498974] (wallclimbpackage) StderrLine: {'line': b'      |                         ^\n'}
+[4.503110] (wallclimbpackage) StderrLine: {'line': b'gmake[2]: *** [CMakeFiles/wallclimbpackage.dir/build.make:90\xef\xbc\x9aCMakeFiles/wallclimbpackage.dir/src/main.cpp.o] \xe9\x94\x99\xe8\xaf\xaf 1\n'}
+[4.503186] (wallclimbpackage) StderrLine: {'line': b'gmake[2]: *** \xe6\xad\xa3\xe5\x9c\xa8\xe7\xad\x89\xe5\xbe\x85\xe6\x9c\xaa\xe5\xae\x8c\xe6\x88\x90\xe7\x9a\x84\xe4\xbb\xbb\xe5\x8a\xa1....\n'}
+[4.522929] (-) TimerEvent: {}
+[4.623149] (-) TimerEvent: {}
+[4.723374] (-) TimerEvent: {}
+[4.823622] (-) TimerEvent: {}
+[4.923901] (-) TimerEvent: {}
+[5.004006] (wallclimbpackage) StderrLine: {'line': b'gmake[2]: *** [CMakeFiles/wallclimbpackage.dir/build.make:104\xef\xbc\x9aCMakeFiles/wallclimbpackage.dir/src/mainwindow.cpp.o] \xe9\x94\x99\xe8\xaf\xaf 1\n'}
+[5.023989] (-) TimerEvent: {}
+[5.108061] (wallclimbpackage) StderrLine: {'line': b'gmake[2]: *** [CMakeFiles/wallclimbpackage.dir/build.make:118\xef\xbc\x9aCMakeFiles/wallclimbpackage.dir/src/setDriverSpeed.cpp.o] \xe9\x94\x99\xe8\xaf\xaf 1\n'}
+[5.116368] (wallclimbpackage) StderrLine: {'line': b'gmake[2]: *** [CMakeFiles/wallclimbpackage.dir/build.make:76\xef\xbc\x9aCMakeFiles/wallclimbpackage.dir/wallclimbpackage_autogen/mocs_compilation.cpp.o] \xe9\x94\x99\xe8\xaf\xaf 1\n'}
+[5.124056] (-) TimerEvent: {}
+[5.224271] (-) TimerEvent: {}
+[5.313923] (wallclimbpackage) StderrLine: {'line': b'gmake[2]: *** [CMakeFiles/wallclimbpackage.dir/build.make:146\xef\xbc\x9aCMakeFiles/wallclimbpackage.dir/src/setArmVoltage.cpp.o] \xe9\x94\x99\xe8\xaf\xaf 1\n'}
+[5.317910] (wallclimbpackage) StderrLine: {'line': b'gmake[2]: *** [CMakeFiles/wallclimbpackage.dir/build.make:132\xef\xbc\x9aCMakeFiles/wallclimbpackage.dir/src/setWheelVoltage.cpp.o] \xe9\x94\x99\xe8\xaf\xaf 1\n'}
+[5.318189] (wallclimbpackage) StderrLine: {'line': b'gmake[1]: *** [CMakeFiles/Makefile2:138\xef\xbc\x9aCMakeFiles/wallclimbpackage.dir/all] \xe9\x94\x99\xe8\xaf\xaf 2\n'}
+[5.318379] (wallclimbpackage) StderrLine: {'line': b'gmake: *** [Makefile:146\xef\xbc\x9aall] \xe9\x94\x99\xe8\xaf\xaf 2\n'}
+[5.319910] (wallclimbpackage) CommandEnded: {'returncode': 2}
+[5.324329] (-) TimerEvent: {}
+[5.354998] (wallclimbpackage) JobEnded: {'identifier': 'wallclimbpackage', 'rc': 2}
+[5.365251] (-) EventReactorShutdown: {}

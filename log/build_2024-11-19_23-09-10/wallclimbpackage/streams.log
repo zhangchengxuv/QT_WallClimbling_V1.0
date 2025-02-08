@@ -1,0 +1,20 @@
+[0.007s] Invoking command in '/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage -- -j12 -l12
+[0.046s] [ 10%] Automatic MOC and UIC for target wallclimbpackage
+[0.062s] [ 10%] Built target wallclimbpackage_autogen
+[0.092s] [ 30%] Building CXX object CMakeFiles/wallclimbpackage.dir/src/mainwindow.cpp.o
+[0.092s] [ 30%] Building CXX object CMakeFiles/wallclimbpackage.dir/src/setCamera.cpp.o
+[3.446s] /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.cpp:130:6: error: no declaration matches ‘void MainWindow::display_camera1(QImage)’
+[3.446s]   130 | void MainWindow::display_camera1(QImage image)
+[3.446s]       |      ^~~~~~~~~~
+[3.446s] In file included from /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.cpp:1:
+[3.446s] /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.h:65:10: note: candidate is: ‘void MainWindow::display_camera1(const QImage&)’
+[3.446s]    65 |     void display_camera1(const QImage &image);
+[3.446s]       |          ^~~~~~~~~~~~~~~
+[3.446s] /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.h:39:7: note: ‘class MainWindow’ defined here
+[3.446s]    39 | class MainWindow : public QMainWindow
+[3.446s]       |       ^~~~~~~~~~
+[4.407s] gmake[2]: *** [CMakeFiles/wallclimbpackage.dir/build.make:104：CMakeFiles/wallclimbpackage.dir/src/mainwindow.cpp.o] 错误 1
+[4.407s] gmake[2]: *** 正在等待未完成的任务....
+[8.789s] gmake[1]: *** [CMakeFiles/Makefile2:138：CMakeFiles/wallclimbpackage.dir/all] 错误 2
+[8.789s] gmake: *** [Makefile:146：all] 错误 2
+[8.791s] Invoked command in '/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage -- -j12 -l12

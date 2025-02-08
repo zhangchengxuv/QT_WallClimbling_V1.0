@@ -1,0 +1,17 @@
+[ 10%] Automatic MOC and UIC for target wallclimbpackage
+[ 10%] Built target wallclimbpackage_autogen
+Consolidate compiler generated dependencies of target wallclimbpackage
+[ 20%] Building CXX object CMakeFiles/wallclimbpackage.dir/src/setCamera.cpp.o
+/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/setCamera.cpp: In member function ‘void Camera1DataThread::camera1_back(sensor_msgs::msg::CompressedImage_<std::allocator<void> >::SharedPtr)’:
+/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/setCamera.cpp:28:26: error: cannot convert ‘QImage*’ to ‘const QImage&’
+   28 |     emit image_1Received(img);
+      |                          ^~~
+      |                          |
+      |                          QImage*
+In file included from /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/setCamera.cpp:2:
+/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.h:233:40: note:   initializing argument 1 of ‘void Camera1DataThread::image_1Received(const QImage&)’
+  233 |     void image_1Received(const QImage &image);
+      |                          ~~~~~~~~~~~~~~^~~~~
+gmake[2]: *** [CMakeFiles/wallclimbpackage.dir/build.make:174：CMakeFiles/wallclimbpackage.dir/src/setCamera.cpp.o] 错误 1
+gmake[1]: *** [CMakeFiles/Makefile2:138：CMakeFiles/wallclimbpackage.dir/all] 错误 2
+gmake: *** [Makefile:146：all] 错误 2

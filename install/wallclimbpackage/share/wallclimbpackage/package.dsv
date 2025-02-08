@@ -1,0 +1,8 @@
+source;share/wallclimbpackage/hook/cmake_prefix_path.ps1
+source;share/wallclimbpackage/hook/cmake_prefix_path.dsv
+source;share/wallclimbpackage/hook/cmake_prefix_path.sh
+source;share/wallclimbpackage/local_setup.bash
+source;share/wallclimbpackage/local_setup.dsv
+source;share/wallclimbpackage/local_setup.ps1
+source;share/wallclimbpackage/local_setup.sh
+source;share/wallclimbpackage/local_setup.zsh

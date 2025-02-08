@@ -1,0 +1,19 @@
+[0.016s] Invoking command in '/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage -- -j12 -l12
+[0.083s] [  9%] Automatic MOC and UIC for target wallclimbpackage
+[0.345s] [  9%] Built target wallclimbpackage_autogen
+[0.384s] [ 18%] Building CXX object CMakeFiles/wallclimbpackage.dir/src/setDriverSpeed.cpp.o
+[0.384s] [ 27%] Building CXX object CMakeFiles/wallclimbpackage.dir/src/mainwindow.cpp.o
+[0.384s] [ 36%] Building CXX object CMakeFiles/wallclimbpackage.dir/wallclimbpackage_autogen/mocs_compilation.cpp.o
+[0.385s] [ 45%] Building CXX object CMakeFiles/wallclimbpackage.dir/src/main.cpp.o
+[0.386s] [ 54%] Building CXX object CMakeFiles/wallclimbpackage.dir/src/setArmVoltage.cpp.o
+[0.388s] [ 63%] Building CXX object CMakeFiles/wallclimbpackage.dir/src/setWheelVoltage.cpp.o
+[0.388s] [ 72%] Building CXX object CMakeFiles/wallclimbpackage.dir/src/setCamera.cpp.o
+[0.392s] [ 81%] Building CXX object CMakeFiles/wallclimbpackage.dir/src/setImuData.cpp.o
+[0.399s] [ 90%] Building CXX object CMakeFiles/wallclimbpackage.dir/src/setWeighData.cpp.o
+[13.391s] [100%] Linking CXX executable wallclimbpackage
+[14.699s] /usr/bin/ld: CMakeFiles/wallclimbpackage.dir/wallclimbpackage_autogen/mocs_compilation.cpp.o:(.data.rel.ro._ZTV15SpeedDataThread[_ZTV15SpeedDataThread]+0x70): undefined reference to `SpeedDataThread::run()'
+[14.927s] collect2: error: ld returned 1 exit status
+[14.931s] gmake[2]: *** [CMakeFiles/wallclimbpackage.dir/build.make:363：wallclimbpackage] 错误 1
+[14.932s] gmake[1]: *** [CMakeFiles/Makefile2:138：CMakeFiles/wallclimbpackage.dir/all] 错误 2
+[14.932s] gmake: *** [Makefile:146：all] 错误 2
+[14.934s] Invoked command in '/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage -- -j12 -l12

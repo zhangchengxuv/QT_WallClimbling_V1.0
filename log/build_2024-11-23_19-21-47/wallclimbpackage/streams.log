@@ -1,0 +1,18 @@
+[0.008s] Invoking command in '/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage -- -j12 -l12
+[0.049s] [ 10%] Automatic MOC and UIC for target wallclimbpackage
+[0.309s] [ 10%] Built target wallclimbpackage_autogen
+[0.339s] [ 40%] Building CXX object CMakeFiles/wallclimbpackage.dir/src/main.cpp.o
+[0.339s] [ 40%] Building CXX object CMakeFiles/wallclimbpackage.dir/src/mainwindow.cpp.o
+[0.339s] [ 40%] Building CXX object CMakeFiles/wallclimbpackage.dir/wallclimbpackage_autogen/mocs_compilation.cpp.o
+[0.340s] [ 50%] Building CXX object CMakeFiles/wallclimbpackage.dir/src/setDriverSpeed.cpp.o
+[0.341s] [ 60%] Building CXX object CMakeFiles/wallclimbpackage.dir/src/setWheelVoltage.cpp.o
+[0.343s] [ 70%] Building CXX object CMakeFiles/wallclimbpackage.dir/src/setArmVoltage.cpp.o
+[0.343s] [ 80%] Building CXX object CMakeFiles/wallclimbpackage.dir/src/setCamera.cpp.o
+[0.343s] [ 90%] Building CXX object CMakeFiles/wallclimbpackage.dir/src/setImuData.cpp.o
+[10.950s] [100%] Linking CXX executable wallclimbpackage
+[12.085s] /usr/bin/ld: CMakeFiles/wallclimbpackage.dir/wallclimbpackage_autogen/mocs_compilation.cpp.o:(.data.rel.ro._ZTV15WeighDataThread[_ZTV15WeighDataThread]+0x70): undefined reference to `WeighDataThread::run()'
+[12.268s] collect2: error: ld returned 1 exit status
+[12.269s] gmake[2]: *** [CMakeFiles/wallclimbpackage.dir/build.make:347：wallclimbpackage] 错误 1
+[12.269s] gmake[1]: *** [CMakeFiles/Makefile2:138：CMakeFiles/wallclimbpackage.dir/all] 错误 2
+[12.269s] gmake: *** [Makefile:146：all] 错误 2
+[12.271s] Invoked command in '/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage -- -j12 -l12

@@ -1,0 +1,5 @@
+/usr/bin/ld: CMakeFiles/wallclimbpackage.dir/wallclimbpackage_autogen/mocs_compilation.cpp.o:(.data.rel.ro._ZTV18VoltageWheelThread[_ZTV18VoltageWheelThread]+0x70): undefined reference to `VoltageWheelThread::run()'
+collect2: error: ld returned 1 exit status
+gmake[2]: *** [CMakeFiles/wallclimbpackage.dir/build.make:210：wallclimbpackage] 错误 1
+gmake[1]: *** [CMakeFiles/Makefile2:138：CMakeFiles/wallclimbpackage.dir/all] 错误 2
+gmake: *** [Makefile:146：all] 错误 2

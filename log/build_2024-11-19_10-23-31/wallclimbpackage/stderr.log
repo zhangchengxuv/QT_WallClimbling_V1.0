@@ -1,0 +1,36 @@
+/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/setImuData.cpp: In member function ‘void ImuDataThread::imu_data_cb(std_msgs::msg::Float64MultiArray_<std::allocator<void> >::SharedPtr)’:
+/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/setImuData.cpp:19:12: error: no matching function for call to ‘QDebug::QDebug()’
+   19 |     QDebug()<<"roll"<<roll;
+      |            ^
+In file included from /usr/include/x86_64-linux-gnu/qt5/QtCore/QDebug:1,
+                 from /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.h:6,
+                 from /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/setImuData.cpp:1:
+/usr/include/x86_64-linux-gnu/qt5/QtCore/qdebug.h:118:5: note: candidate: ‘QDebug::QDebug(QDebug&&)’
+  118 |     QDebug(QDebug &&other) noexcept : stream{qExchange(other.stream, nullptr)} {}
+      |     ^~~~~~
+/usr/include/x86_64-linux-gnu/qt5/QtCore/qdebug.h:118:5: note:   candidate expects 1 argument, 0 provided
+/usr/include/x86_64-linux-gnu/qt5/QtCore/qdebug.h:117:12: note: candidate: ‘QDebug::QDebug(const QDebug&)’
+  117 |     inline QDebug(const QDebug &o):stream(o.stream) { ++stream->ref; }
+      |            ^~~~~~
+/usr/include/x86_64-linux-gnu/qt5/QtCore/qdebug.h:117:12: note:   candidate expects 1 argument, 0 provided
+/usr/include/x86_64-linux-gnu/qt5/QtCore/qdebug.h:116:12: note: candidate: ‘QDebug::QDebug(QtMsgType)’
+  116 |     inline QDebug(QtMsgType t) : stream(new Stream(t)) {}
+      |            ^~~~~~
+/usr/include/x86_64-linux-gnu/qt5/QtCore/qdebug.h:116:12: note:   candidate expects 1 argument, 0 provided
+/usr/include/x86_64-linux-gnu/qt5/QtCore/qdebug.h:115:12: note: candidate: ‘QDebug::QDebug(QString*)’
+  115 |     inline QDebug(QString *string) : stream(new Stream(string)) {}
+      |            ^~~~~~
+/usr/include/x86_64-linux-gnu/qt5/QtCore/qdebug.h:115:12: note:   candidate expects 1 argument, 0 provided
+/usr/include/x86_64-linux-gnu/qt5/QtCore/qdebug.h:114:12: note: candidate: ‘QDebug::QDebug(QIODevice*)’
+  114 |     inline QDebug(QIODevice *device) : stream(new Stream(device)) {}
+      |            ^~~~~~
+/usr/include/x86_64-linux-gnu/qt5/QtCore/qdebug.h:114:12: note:   candidate expects 1 argument, 0 provided
+/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/setImuData.cpp:16:12: warning: unused variable ‘pitch’ [-Wunused-variable]
+   16 |     double pitch = msg->data[1];
+      |            ^~~~~
+/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/setImuData.cpp:17:12: warning: unused variable ‘yaw’ [-Wunused-variable]
+   17 |     double yaw = msg->data[2];
+      |            ^~~
+gmake[2]: *** [CMakeFiles/wallclimbpackage.dir/build.make:160：CMakeFiles/wallclimbpackage.dir/src/setImuData.cpp.o] 错误 1
+gmake[1]: *** [CMakeFiles/Makefile2:138：CMakeFiles/wallclimbpackage.dir/all] 错误 2
+gmake: *** [Makefile:146：all] 错误 2

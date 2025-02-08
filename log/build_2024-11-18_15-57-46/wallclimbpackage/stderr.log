@@ -1,0 +1,4 @@
+/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.cpp: In member function ‘void MainWindow::on_armAngle_valueChanged(int)’:
+/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.cpp:90:17: warning: variable ‘isFirstTime’ set but not used [-Wunused-but-set-variable]
+   90 |     static bool isFirstTime = true; // 用于标记是否是首次调用
+      |                 ^~~~~~~~~~~

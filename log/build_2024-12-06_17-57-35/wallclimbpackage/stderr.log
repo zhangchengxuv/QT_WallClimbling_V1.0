@@ -1,0 +1,4 @@
+/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/setSpeedaData.cpp: In member function ‘void SpeedDataThread::speed_data1_cb(std_msgs::msg::Int32_<std::allocator<void> >::SharedPtr)’:
+/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/setSpeedaData.cpp:18:11: warning: unused variable ‘turespeed1’ [-Wunused-variable]
+   18 |     float turespeed1 = (wheel1speed/100/101)*3.14/18;
+      |           ^~~~~~~~~~

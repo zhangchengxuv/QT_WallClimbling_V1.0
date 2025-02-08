@@ -1,0 +1,8 @@
+/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/settem.cpp: In member function ‘virtual void TemDataThread::run()’:
+/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/settem.cpp:27:12: error: return-statement with a value, in function returning ‘void’ [-fpermissive]
+   27 |     return 0;
+      |            ^
+gmake[2]: *** [CMakeFiles/wallclimbpackage.dir/build.make:216：CMakeFiles/wallclimbpackage.dir/src/settem.cpp.o] 错误 1
+gmake[2]: *** 正在等待未完成的任务....
+gmake[1]: *** [CMakeFiles/Makefile2:138：CMakeFiles/wallclimbpackage.dir/all] 错误 2
+gmake: *** [Makefile:146：all] 错误 2

@@ -1,0 +1,24 @@
+[0.010s] Invoking command in '/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage -- -j12 -l12
+[0.066s] [ 14%] Automatic MOC and UIC for target wallclimbpackage
+[0.391s] [ 14%] Built target wallclimbpackage_autogen
+[0.420s] Consolidate compiler generated dependencies of target wallclimbpackage
+[0.436s] [ 42%] Building CXX object CMakeFiles/wallclimbpackage.dir/src/main.cpp.o
+[0.436s] [ 71%] Building CXX object CMakeFiles/wallclimbpackage.dir/src/mainwindow.cpp.o
+[0.436s] [ 71%] Building CXX object CMakeFiles/wallclimbpackage.dir/src/setDriverSpeed.cpp.o
+[0.437s] [ 71%] Building CXX object CMakeFiles/wallclimbpackage.dir/wallclimbpackage_autogen/mocs_compilation.cpp.o
+[0.447s] [ 85%] Building CXX object CMakeFiles/wallclimbpackage.dir/src/setWheelVoltage.cpp.o
+[4.214s] /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.cpp:61:6: error: no declaration matches ‘void MainWindow::onError(QProcess::ProcessError)’
+[4.214s]    61 | void MainWindow::onError(QProcess::ProcessError error) {
+[4.214s]       |      ^~~~~~~~~~
+[4.215s] In file included from /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.cpp:1:
+[4.215s] /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.h:34:10: note: candidate is: ‘void MainWindow::onError()’
+[4.215s]    34 |     void onError();
+[4.215s]       |          ^~~~~~~
+[4.215s] /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.h:21:7: note: ‘class MainWindow’ defined here
+[4.215s]    21 | class MainWindow : public QMainWindow
+[4.215s]       |       ^~~~~~~~~~
+[4.602s] gmake[2]: *** [CMakeFiles/wallclimbpackage.dir/build.make:104：CMakeFiles/wallclimbpackage.dir/src/mainwindow.cpp.o] 错误 1
+[4.603s] gmake[2]: *** 正在等待未完成的任务....
+[5.966s] gmake[1]: *** [CMakeFiles/Makefile2:138：CMakeFiles/wallclimbpackage.dir/all] 错误 2
+[5.966s] gmake: *** [Makefile:146：all] 错误 2
+[5.969s] Invoked command in '/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage -- -j12 -l12

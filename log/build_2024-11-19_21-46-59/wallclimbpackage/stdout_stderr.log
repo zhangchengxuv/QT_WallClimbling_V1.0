@@ -1,0 +1,144 @@
+-- Found ament_cmake: 1.3.10 (/opt/ros/humble/share/ament_cmake/cmake)
+-- Found rclcpp: 16.0.10 (/opt/ros/humble/share/rclcpp/cmake)
+-- Found rosidl_generator_c: 3.1.5 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+-- Found rosidl_adapter: 3.1.5 (/opt/ros/humble/share/rosidl_adapter/cmake)
+-- Found rosidl_generator_cpp: 3.1.5 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+-- Found rmw_fastrtps_cpp: 6.2.7 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+-- Using RMW implementation 'rmw_fastrtps_cpp' as default
+-- Found sensor_msgs: 4.2.4 (/opt/ros/humble/share/sensor_msgs/cmake)
+-- Found image_transport: 3.1.9 (/opt/ros/humble/share/image_transport/cmake)
+-- Found cv_bridge: 3.2.1 (/opt/ros/humble/share/cv_bridge/cmake)
+-- Found OpenCV: /usr (found version "4.5.4") 
+-- Found ament_lint_auto: 0.12.11 (/opt/ros/humble/share/ament_lint_auto/cmake)
+-- Added test 'cppcheck' to perform static code analysis on C / C++ code
+-- Configured cppcheck include dirs: /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/include;/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src
+-- Configured cppcheck exclude dirs and/or files: 
+-- Added test 'lint_cmake' to check CMake code style
+-- Added test 'uncrustify' to check C / C++ code style
+-- Configured uncrustify additional arguments: 
+-- Added test 'xmllint' to check XML markup files
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage
+[ 11%] Automatic MOC and UIC for target wallclimbpackage
+[ 11%] Built target wallclimbpackage_autogen
+Consolidate compiler generated dependencies of target wallclimbpackage
+[ 22%] Building CXX object CMakeFiles/wallclimbpackage.dir/wallclimbpackage_autogen/mocs_compilation.cpp.o
+[ 33%] Building CXX object CMakeFiles/wallclimbpackage.dir/src/main.cpp.o
+[ 44%] Building CXX object CMakeFiles/wallclimbpackage.dir/src/mainwindow.cpp.o
+[ 55%] Building CXX object CMakeFiles/wallclimbpackage.dir/src/setDriverSpeed.cpp.o
+[ 66%] Building CXX object CMakeFiles/wallclimbpackage.dir/src/setWheelVoltage.cpp.o
+[ 77%] Building CXX object CMakeFiles/wallclimbpackage.dir/src/setImuData.cpp.o
+[ 88%] Building CXX object CMakeFiles/wallclimbpackage.dir/src/setArmVoltage.cpp.o
+In file included from /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/setWheelVoltage.cpp:1:
+/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.h:209:14: error: ISO C++ forbids declaration of ‘camera1DataThread’ with no type [-fpermissive]
+  209 |     explicit camera1DataThread(QWidget *parent = nullptr)
+      |              ^~~~~~~~~~~~~~~~~
+/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.h:209:5: error: only declarations of constructors and conversion operators can be ‘explicit’
+  209 |     explicit camera1DataThread(QWidget *parent = nullptr)
+      |     ^~~~~~~~
+/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.h:213:23: error: expected class-name before ‘(’ token
+  213 |     ~camera1DataThread()
+      |                       ^
+/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.h: In member function ‘int Camera1DataThread::camera1DataThread(QWidget*)’:
+/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.h:212:5: warning: no return statement in function returning non-void [-Wreturn-type]
+  212 |     }
+      |     ^
+In file included from /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/setDriverSpeed.cpp:1:
+/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.h:209:14: error: ISO C++ forbids declaration of ‘camera1DataThread’ with no type [-fpermissive]
+  209 |     explicit camera1DataThread(QWidget *parent = nullptr)
+      |              ^~~~~~~~~~~~~~~~~
+/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.h:209:5: error: only declarations of constructors and conversion operators can be ‘explicit’
+  209 |     explicit camera1DataThread(QWidget *parent = nullptr)
+      |     ^~~~~~~~
+/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.h:213:23: error: expected class-name before ‘(’ token
+  213 |     ~camera1DataThread()
+      |                       ^
+/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.h: In member function ‘int Camera1DataThread::camera1DataThread(QWidget*)’:
+/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.h:212:5: warning: no return statement in function returning non-void [-Wreturn-type]
+  212 |     }
+      |     ^
+In file included from /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.cpp:1:
+/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.h:209:14: error: ISO C++ forbids declaration of ‘camera1DataThread’ with no type [-fpermissive]
+  209 |     explicit camera1DataThread(QWidget *parent = nullptr)
+      |              ^~~~~~~~~~~~~~~~~
+/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.h:209:5: error: only declarations of constructors and conversion operators can be ‘explicit’
+  209 |     explicit camera1DataThread(QWidget *parent = nullptr)
+      |     ^~~~~~~~
+/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.h:213:23: error: expected class-name before ‘(’ token
+  213 |     ~camera1DataThread()
+      |                       ^
+/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.h: In member function ‘int Camera1DataThread::camera1DataThread(QWidget*)’:
+/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.h:212:5: warning: no return statement in function returning non-void [-Wreturn-type]
+  212 |     }
+      |     ^
+In file included from /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/setArmVoltage.cpp:1:
+/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.h:209:14: error: ISO C++ forbids declaration of ‘camera1DataThread’ with no type [-fpermissive]
+  209 |     explicit camera1DataThread(QWidget *parent = nullptr)
+      |              ^~~~~~~~~~~~~~~~~
+/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.h:209:5: error: only declarations of constructors and conversion operators can be ‘explicit’
+  209 |     explicit camera1DataThread(QWidget *parent = nullptr)
+      |     ^~~~~~~~
+/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.h:213:23: error: expected class-name before ‘(’ token
+  213 |     ~camera1DataThread()
+      |                       ^
+/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.h: In member function ‘int Camera1DataThread::camera1DataThread(QWidget*)’:
+/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.h:212:5: warning: no return statement in function returning non-void [-Wreturn-type]
+  212 |     }
+      |     ^
+gmake[2]: *** [CMakeFiles/wallclimbpackage.dir/build.make:118：CMakeFiles/wallclimbpackage.dir/src/setDriverSpeed.cpp.o] 错误 1
+gmake[2]: *** 正在等待未完成的任务....
+In file included from /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/main.cpp:1:
+/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.h:209:14: error: ISO C++ forbids declaration of ‘camera1DataThread’ with no type [-fpermissive]
+  209 |     explicit camera1DataThread(QWidget *parent = nullptr)
+      |              ^~~~~~~~~~~~~~~~~
+/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.h:209:5: error: only declarations of constructors and conversion operators can be ‘explicit’
+  209 |     explicit camera1DataThread(QWidget *parent = nullptr)
+      |     ^~~~~~~~
+/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.h:213:23: error: expected class-name before ‘(’ token
+  213 |     ~camera1DataThread()
+      |                       ^
+/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.h: In member function ‘int Camera1DataThread::camera1DataThread(QWidget*)’:
+/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.h:212:5: warning: no return statement in function returning non-void [-Wreturn-type]
+  212 |     }
+      |     ^
+gmake[2]: *** [CMakeFiles/wallclimbpackage.dir/build.make:132：CMakeFiles/wallclimbpackage.dir/src/setWheelVoltage.cpp.o] 错误 1
+In file included from /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage/wallclimbpackage_autogen/UVLADIE3JM/moc_mainwindow.cpp:10,
+                 from /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage/wallclimbpackage_autogen/mocs_compilation.cpp:2:
+/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage/wallclimbpackage_autogen/UVLADIE3JM/../../../../src/wallclimbpackage/src/mainwindow.h:209:14: error: ISO C++ forbids declaration of ‘camera1DataThread’ with no type [-fpermissive]
+  209 |     explicit camera1DataThread(QWidget *parent = nullptr)
+      |              ^~~~~~~~~~~~~~~~~
+/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage/wallclimbpackage_autogen/UVLADIE3JM/../../../../src/wallclimbpackage/src/mainwindow.h:209:5: error: only declarations of constructors and conversion operators can be ‘explicit’
+  209 |     explicit camera1DataThread(QWidget *parent = nullptr)
+      |     ^~~~~~~~
+/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage/wallclimbpackage_autogen/UVLADIE3JM/../../../../src/wallclimbpackage/src/mainwindow.h:213:23: error: expected class-name before ‘(’ token
+  213 |     ~camera1DataThread()
+      |                       ^
+/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage/wallclimbpackage_autogen/UVLADIE3JM/../../../../src/wallclimbpackage/src/mainwindow.h: In member function ‘int Camera1DataThread::camera1DataThread(QWidget*)’:
+/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage/wallclimbpackage_autogen/UVLADIE3JM/../../../../src/wallclimbpackage/src/mainwindow.h:212:5: warning: no return statement in function returning non-void [-Wreturn-type]
+  212 |     }
+      |     ^
+In file included from /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/setImuData.cpp:1:
+/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.h:209:14: error: ISO C++ forbids declaration of ‘camera1DataThread’ with no type [-fpermissive]
+  209 |     explicit camera1DataThread(QWidget *parent = nullptr)
+      |              ^~~~~~~~~~~~~~~~~
+/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.h:209:5: error: only declarations of constructors and conversion operators can be ‘explicit’
+  209 |     explicit camera1DataThread(QWidget *parent = nullptr)
+      |     ^~~~~~~~
+/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.h:213:23: error: expected class-name before ‘(’ token
+  213 |     ~camera1DataThread()
+      |                       ^
+/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.h: In member function ‘int Camera1DataThread::camera1DataThread(QWidget*)’:
+/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.h:212:5: warning: no return statement in function returning non-void [-Wreturn-type]
+  212 |     }
+      |     ^
+gmake[2]: *** [CMakeFiles/wallclimbpackage.dir/build.make:104：CMakeFiles/wallclimbpackage.dir/src/mainwindow.cpp.o] 错误 1
+gmake[2]: *** [CMakeFiles/wallclimbpackage.dir/build.make:90：CMakeFiles/wallclimbpackage.dir/src/main.cpp.o] 错误 1
+gmake[2]: *** [CMakeFiles/wallclimbpackage.dir/build.make:76：CMakeFiles/wallclimbpackage.dir/wallclimbpackage_autogen/mocs_compilation.cpp.o] 错误 1
+gmake[2]: *** [CMakeFiles/wallclimbpackage.dir/build.make:146：CMakeFiles/wallclimbpackage.dir/src/setArmVoltage.cpp.o] 错误 1
+gmake[2]: *** [CMakeFiles/wallclimbpackage.dir/build.make:160：CMakeFiles/wallclimbpackage.dir/src/setImuData.cpp.o] 错误 1
+gmake[1]: *** [CMakeFiles/Makefile2:138：CMakeFiles/wallclimbpackage.dir/all] 错误 2
+gmake: *** [Makefile:146：all] 错误 2

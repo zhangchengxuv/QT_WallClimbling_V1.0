@@ -1,0 +1,148 @@
+[0.000000] (-) TimerEvent: {}
+[0.000098] (wallclimbpackage) JobQueued: {'identifier': 'wallclimbpackage', 'dependencies': OrderedDict()}
+[0.000417] (wallclimbpackage) JobStarted: {'identifier': 'wallclimbpackage'}
+[0.005991] (wallclimbpackage) JobProgress: {'identifier': 'wallclimbpackage', 'progress': 'cmake'}
+[0.006732] (wallclimbpackage) JobProgress: {'identifier': 'wallclimbpackage', 'progress': 'build'}
+[0.006751] (wallclimbpackage) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage', '--', '-j12', '-l12'], 'cwd': '/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('LANGUAGE', 'zh_CN:en'), ('LC_TIME', 'zh_CN.UTF-8'), ('USER', 'zhangchenxu'), ('XDG_SESSION_TYPE', 'x11'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('SHLVL', '1'), ('HOME', '/home/zhangchenxu'), ('DESKTOP_SESSION', 'ubuntu'), ('QTDIR', '/home/zhangchenxu/Qt/6.7.2/gcc_64'), ('GIO_LAUNCHED_DESKTOP_FILE', '/home/zhangchenxu/.local/share/applications/org.qt-project.qtcreator.desktop'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('ROS_PYTHON_VERSION', '3'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('MANAGERPID', '1230'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path'), ('SYSTEMD_EXEC_PID', '1413'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '11261'), ('COLCON_PREFIX_PATH', '/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/install'), ('IM_CONFIG_PHASE', '1'), ('QT_QPA_PLATFORMTHEME', 'qt5ct'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'fcitx'), ('LOGNAME', 'zhangchenxu'), ('JOURNAL_STREAM', '8:15675'), ('_', '/usr/bin/env'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('QSG_RHI_BACKEND', 'opengl'), ('USERNAME', 'zhangchenxu'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('INVOCATION_ID', '9cdffbbd7b9d46c08acde3f426d54064'), ('PAPERSIZE', 'a4'), ('SESSION_MANAGER', 'local/chenxz-pc:@/tmp/.ICE-unix/1384,unix/chenxz-pc:/tmp/.ICE-unix/1384'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('XDG_MENU_PREFIX', 'gnome-'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':1'), ('LANG', 'zh_CN.UTF-8'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XMODIFIERS', '@im'), ('AMENT_PREFIX_PATH', '/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/install/wallclimbpackage:/opt/ros/humble'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('LC_NAME', 'zh_CN.UTF-8'), ('SHELL', '/bin/bash'), ('GDMSESSION', 'ubuntu'), ('QT_ACCESSIBILITY', '1'), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('QT_IM_MODULE', 'fcitx'), ('PWD', '/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage'), ('CLUTTER_IM_MODULE', 'fcitx'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_PAPER', 'zh_CN.UTF-8'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/install/wallclimbpackage:/opt/ros/humble')]), 'shell': False}
+[0.044605] (wallclimbpackage) StdoutLine: {'line': b'[ 12%] Automatic MOC and UIC for target wallclimbpackage\n'}
+[0.099886] (-) TimerEvent: {}
+[0.200147] (-) TimerEvent: {}
+[0.251174] (wallclimbpackage) StdoutLine: {'line': b'[ 12%] Built target wallclimbpackage_autogen\n'}
+[0.270941] (wallclimbpackage) StdoutLine: {'line': b'Consolidate compiler generated dependencies of target wallclimbpackage\n'}
+[0.284767] (wallclimbpackage) StdoutLine: {'line': b'[ 37%] Building CXX object CMakeFiles/wallclimbpackage.dir/src/mainwindow.cpp.o\n'}
+[0.284922] (wallclimbpackage) StdoutLine: {'line': b'[ 37%] Building CXX object CMakeFiles/wallclimbpackage.dir/wallclimbpackage_autogen/mocs_compilation.cpp.o\n'}
+[0.285502] (wallclimbpackage) StdoutLine: {'line': b'[ 50%] Building CXX object CMakeFiles/wallclimbpackage.dir/src/main.cpp.o\n'}
+[0.286523] (wallclimbpackage) StdoutLine: {'line': b'[ 62%] Building CXX object CMakeFiles/wallclimbpackage.dir/src/setDriverSpeed.cpp.o\n'}
+[0.287210] (wallclimbpackage) StdoutLine: {'line': b'[ 75%] Building CXX object CMakeFiles/wallclimbpackage.dir/src/setWheelVoltage.cpp.o\n'}
+[0.288319] (wallclimbpackage) StdoutLine: {'line': b'[ 87%] Building CXX object CMakeFiles/wallclimbpackage.dir/src/setArmVoltage.cpp.o\n'}
+[0.300422] (-) TimerEvent: {}
+[0.400653] (-) TimerEvent: {}
+[0.500883] (-) TimerEvent: {}
+[0.601143] (-) TimerEvent: {}
+[0.701422] (-) TimerEvent: {}
+[0.801694] (-) TimerEvent: {}
+[0.901978] (-) TimerEvent: {}
+[1.002283] (-) TimerEvent: {}
+[1.102586] (-) TimerEvent: {}
+[1.202869] (-) TimerEvent: {}
+[1.303164] (-) TimerEvent: {}
+[1.403425] (-) TimerEvent: {}
+[1.503721] (-) TimerEvent: {}
+[1.604011] (-) TimerEvent: {}
+[1.704283] (-) TimerEvent: {}
+[1.804576] (-) TimerEvent: {}
+[1.904866] (-) TimerEvent: {}
+[2.005148] (-) TimerEvent: {}
+[2.105437] (-) TimerEvent: {}
+[2.205741] (-) TimerEvent: {}
+[2.306066] (-) TimerEvent: {}
+[2.406365] (-) TimerEvent: {}
+[2.506649] (-) TimerEvent: {}
+[2.607449] (-) TimerEvent: {}
+[2.707723] (-) TimerEvent: {}
+[2.808003] (-) TimerEvent: {}
+[2.908331] (-) TimerEvent: {}
+[2.948253] (wallclimbpackage) StderrLine: {'line': b'In file included from /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.cpp:1:\n'}
+[2.948485] (wallclimbpackage) StderrLine: {'line': b'/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.h: In member function \xe2\x80\x98virtual void MyArmDial::wheelEvent(QWheelEvent*)\xe2\x80\x99:\n'}
+[2.948586] (wallclimbpackage) StderrLine: {'line': b'/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.h:170:26: error: invalid use of incomplete type \xe2\x80\x98class QWheelEvent\xe2\x80\x99\n'}
+[2.948669] (wallclimbpackage) StderrLine: {'line': b'  170 |         int delta = event->angleDelta().y();\n'}
+[2.948742] (wallclimbpackage) StderrLine: {'line': b'      |                          ^~\n'}
+[2.948815] (wallclimbpackage) StderrLine: {'line': b'In file included from /usr/include/x86_64-linux-gnu/qt5/QtWidgets/qmainwindow.h:44,\n'}
+[2.948888] (wallclimbpackage) StderrLine: {'line': b'                 from /usr/include/x86_64-linux-gnu/qt5/QtWidgets/QMainWindow:1,\n'}
+[2.948958] (wallclimbpackage) StderrLine: {'line': b'                 from /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.h:4,\n'}
+[2.949020] (wallclimbpackage) StderrLine: {'line': b'                 from /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.cpp:1:\n'}
+[2.949075] (wallclimbpackage) StderrLine: {'line': b'/usr/include/x86_64-linux-gnu/qt5/QtWidgets/qwidget.h:73:7: note: forward declaration of \xe2\x80\x98class QWheelEvent\xe2\x80\x99\n'}
+[2.949131] (wallclimbpackage) StderrLine: {'line': b'   73 | class QWheelEvent;\n'}
+[2.949195] (wallclimbpackage) StderrLine: {'line': b'      |       ^~~~~~~~~~~\n'}
+[3.008435] (-) TimerEvent: {}
+[3.025272] (wallclimbpackage) StderrLine: {'line': b'In file included from /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/setWheelVoltage.cpp:1:\n'}
+[3.025472] (wallclimbpackage) StderrLine: {'line': b'/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.h: In member function \xe2\x80\x98virtual void MyArmDial::wheelEvent(QWheelEvent*)\xe2\x80\x99:\n'}
+[3.025570] (wallclimbpackage) StderrLine: {'line': b'/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.h:170:26: error: invalid use of incomplete type \xe2\x80\x98class QWheelEvent\xe2\x80\x99\n'}
+[3.025663] (wallclimbpackage) StderrLine: {'line': b'  170 |         int delta = event->angleDelta().y();\n'}
+[3.025734] (wallclimbpackage) StderrLine: {'line': b'      |                          ^~\n'}
+[3.025807] (wallclimbpackage) StderrLine: {'line': b'In file included from /usr/include/x86_64-linux-gnu/qt5/QtWidgets/qmainwindow.h:44,\n'}
+[3.025879] (wallclimbpackage) StderrLine: {'line': b'                 from /usr/include/x86_64-linux-gnu/qt5/QtWidgets/QMainWindow:1,\n'}
+[3.025946] (wallclimbpackage) StderrLine: {'line': b'                 from /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.h:4,\n'}
+[3.026013] (wallclimbpackage) StderrLine: {'line': b'                 from /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/setWheelVoltage.cpp:1:\n'}
+[3.026085] (wallclimbpackage) StderrLine: {'line': b'/usr/include/x86_64-linux-gnu/qt5/QtWidgets/qwidget.h:73:7: note: forward declaration of \xe2\x80\x98class QWheelEvent\xe2\x80\x99\n'}
+[3.026155] (wallclimbpackage) StderrLine: {'line': b'   73 | class QWheelEvent;\n'}
+[3.026220] (wallclimbpackage) StderrLine: {'line': b'      |       ^~~~~~~~~~~\n'}
+[3.108544] (-) TimerEvent: {}
+[3.208840] (-) TimerEvent: {}
+[3.309135] (-) TimerEvent: {}
+[3.407985] (wallclimbpackage) StderrLine: {'line': b'gmake[2]: *** [CMakeFiles/wallclimbpackage.dir/build.make:104\xef\xbc\x9aCMakeFiles/wallclimbpackage.dir/src/mainwindow.cpp.o] \xe9\x94\x99\xe8\xaf\xaf 1\n'}
+[3.408115] (wallclimbpackage) StderrLine: {'line': b'gmake[2]: *** \xe6\xad\xa3\xe5\x9c\xa8\xe7\xad\x89\xe5\xbe\x85\xe6\x9c\xaa\xe5\xae\x8c\xe6\x88\x90\xe7\x9a\x84\xe4\xbb\xbb\xe5\x8a\xa1....\n'}
+[3.409181] (-) TimerEvent: {}
+[3.509350] (-) TimerEvent: {}
+[3.529291] (wallclimbpackage) StderrLine: {'line': b'In file included from /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/setArmVoltage.cpp:1:\n'}
+[3.529443] (wallclimbpackage) StderrLine: {'line': b'/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.h: In member function \xe2\x80\x98virtual void MyArmDial::wheelEvent(QWheelEvent*)\xe2\x80\x99:\n'}
+[3.529502] (wallclimbpackage) StderrLine: {'line': b'/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.h:170:26: error: invalid use of incomplete type \xe2\x80\x98class QWheelEvent\xe2\x80\x99\n'}
+[3.529562] (wallclimbpackage) StderrLine: {'line': b'  170 |         int delta = event->angleDelta().y();\n'}
+[3.529607] (wallclimbpackage) StderrLine: {'line': b'      |                          ^~\n'}
+[3.529650] (wallclimbpackage) StderrLine: {'line': b'In file included from /usr/include/x86_64-linux-gnu/qt5/QtWidgets/qmainwindow.h:44,\n'}
+[3.529689] (wallclimbpackage) StderrLine: {'line': b'                 from /usr/include/x86_64-linux-gnu/qt5/QtWidgets/QMainWindow:1,\n'}
+[3.529727] (wallclimbpackage) StderrLine: {'line': b'                 from /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.h:4,\n'}
+[3.529765] (wallclimbpackage) StderrLine: {'line': b'                 from /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/setArmVoltage.cpp:1:\n'}
+[3.529817] (wallclimbpackage) StderrLine: {'line': b'/usr/include/x86_64-linux-gnu/qt5/QtWidgets/qwidget.h:73:7: note: forward declaration of \xe2\x80\x98class QWheelEvent\xe2\x80\x99\n'}
+[3.529859] (wallclimbpackage) StderrLine: {'line': b'   73 | class QWheelEvent;\n'}
+[3.529898] (wallclimbpackage) StderrLine: {'line': b'      |       ^~~~~~~~~~~\n'}
+[3.609411] (-) TimerEvent: {}
+[3.694629] (wallclimbpackage) StderrLine: {'line': b'gmake[2]: *** [CMakeFiles/wallclimbpackage.dir/build.make:132\xef\xbc\x9aCMakeFiles/wallclimbpackage.dir/src/setWheelVoltage.cpp.o] \xe9\x94\x99\xe8\xaf\xaf 1\n'}
+[3.709484] (-) TimerEvent: {}
+[3.791059] (wallclimbpackage) StderrLine: {'line': b'In file included from /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/main.cpp:1:\n'}
+[3.791196] (wallclimbpackage) StderrLine: {'line': b'/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.h: In member function \xe2\x80\x98virtual void MyArmDial::wheelEvent(QWheelEvent*)\xe2\x80\x99:\n'}
+[3.791250] (wallclimbpackage) StderrLine: {'line': b'/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.h:170:26: error: invalid use of incomplete type \xe2\x80\x98class QWheelEvent\xe2\x80\x99\n'}
+[3.791309] (wallclimbpackage) StderrLine: {'line': b'  170 |         int delta = event->angleDelta().y();\n'}
+[3.791352] (wallclimbpackage) StderrLine: {'line': b'      |                          ^~\n'}
+[3.791412] (wallclimbpackage) StderrLine: {'line': b'In file included from /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage/wallclimbpackage_autogen/UVLADIE3JM/moc_mainwindow.cpp:10,\n'}
+[3.791458] (wallclimbpackage) StderrLine: {'line': b'                 from /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage/wallclimbpackage_autogen/mocs_compilation.cpp:2:\n'}
+[3.791502] (wallclimbpackage) StderrLine: {'line': b'/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage/wallclimbpackage_autogen/UVLADIE3JM/../../../../src/wallclimbpackage/src/mainwindow.h: In member function \xe2\x80\x98virtual void MyArmDial::wheelEvent(QWheelEvent*)\xe2\x80\x99:\n'}
+[3.791544] (wallclimbpackage) StderrLine: {'line': b'/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage/wallclimbpackage_autogen/UVLADIE3JM/../../../../src/wallclimbpackage/src/mainwindow.h:170:26: error: invalid use of incomplete type \xe2\x80\x98class QWheelEvent\xe2\x80\x99\n'}
+[3.791584] (wallclimbpackage) StderrLine: {'line': b'  170 |         int delta = event->angleDelta().y();\n'}
+[3.791624] (wallclimbpackage) StderrLine: {'line': b'      |                          ^~\n'}
+[3.791662] (wallclimbpackage) StderrLine: {'line': b'In file included from /usr/include/x86_64-linux-gnu/qt5/QtWidgets/qmainwindow.h:44,\n'}
+[3.791700] (wallclimbpackage) StderrLine: {'line': b'                 from /usr/include/x86_64-linux-gnu/qt5/QtWidgets/QMainWindow:1,\n'}
+[3.791739] (wallclimbpackage) StderrLine: {'line': b'                 from /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage/wallclimbpackage_autogen/UVLADIE3JM/../../../../src/wallclimbpackage/src/mainwindow.h:4,\n'}
+[3.791777] (wallclimbpackage) StderrLine: {'line': b'                 from /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage/wallclimbpackage_autogen/UVLADIE3JM/moc_mainwindow.cpp:10,\n'}
+[3.791815] (wallclimbpackage) StderrLine: {'line': b'                 from /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage/wallclimbpackage_autogen/mocs_compilation.cpp:2:\n'}
+[3.791852] (wallclimbpackage) StderrLine: {'line': b'/usr/include/x86_64-linux-gnu/qt5/QtWidgets/qwidget.h:73:7: note: forward declaration of \xe2\x80\x98class QWheelEvent\xe2\x80\x99\n'}
+[3.791890] (wallclimbpackage) StderrLine: {'line': b'   73 | class QWheelEvent;\n'}
+[3.791927] (wallclimbpackage) StderrLine: {'line': b'      |       ^~~~~~~~~~~\n'}
+[3.791964] (wallclimbpackage) StderrLine: {'line': b'In file included from /usr/include/x86_64-linux-gnu/qt5/QtWidgets/qmainwindow.h:44,\n'}
+[3.792000] (wallclimbpackage) StderrLine: {'line': b'                 from /usr/include/x86_64-linux-gnu/qt5/QtWidgets/QMainWindow:1,\n'}
+[3.792036] (wallclimbpackage) StderrLine: {'line': b'                 from /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.h:4,\n'}
+[3.792073] (wallclimbpackage) StderrLine: {'line': b'                 from /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/main.cpp:1:\n'}
+[3.792116] (wallclimbpackage) StderrLine: {'line': b'/usr/include/x86_64-linux-gnu/qt5/QtWidgets/qwidget.h:73:7: note: forward declaration of \xe2\x80\x98class QWheelEvent\xe2\x80\x99\n'}
+[3.792152] (wallclimbpackage) StderrLine: {'line': b'   73 | class QWheelEvent;\n'}
+[3.792188] (wallclimbpackage) StderrLine: {'line': b'      |       ^~~~~~~~~~~\n'}
+[3.809568] (-) TimerEvent: {}
+[3.909783] (-) TimerEvent: {}
+[4.010011] (-) TimerEvent: {}
+[4.110241] (-) TimerEvent: {}
+[4.132270] (wallclimbpackage) StderrLine: {'line': b'In file included from /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/setDriverSpeed.cpp:1:\n'}
+[4.132413] (wallclimbpackage) StderrLine: {'line': b'/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.h: In member function \xe2\x80\x98virtual void MyArmDial::wheelEvent(QWheelEvent*)\xe2\x80\x99:\n'}
+[4.132472] (wallclimbpackage) StderrLine: {'line': b'/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.h:170:26: error: invalid use of incomplete type \xe2\x80\x98class QWheelEvent\xe2\x80\x99\n'}
+[4.132518] (wallclimbpackage) StderrLine: {'line': b'  170 |         int delta = event->angleDelta().y();\n'}
+[4.132558] (wallclimbpackage) StderrLine: {'line': b'      |                          ^~\n'}
+[4.132596] (wallclimbpackage) StderrLine: {'line': b'In file included from /usr/include/x86_64-linux-gnu/qt5/QtWidgets/qmainwindow.h:44,\n'}
+[4.132633] (wallclimbpackage) StderrLine: {'line': b'                 from /usr/include/x86_64-linux-gnu/qt5/QtWidgets/QMainWindow:1,\n'}
+[4.132669] (wallclimbpackage) StderrLine: {'line': b'                 from /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.h:4,\n'}
+[4.132706] (wallclimbpackage) StderrLine: {'line': b'                 from /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/setDriverSpeed.cpp:1:\n'}
+[4.132757] (wallclimbpackage) StderrLine: {'line': b'/usr/include/x86_64-linux-gnu/qt5/QtWidgets/qwidget.h:73:7: note: forward declaration of \xe2\x80\x98class QWheelEvent\xe2\x80\x99\n'}
+[4.132797] (wallclimbpackage) StderrLine: {'line': b'   73 | class QWheelEvent;\n'}
+[4.132835] (wallclimbpackage) StderrLine: {'line': b'      |       ^~~~~~~~~~~\n'}
+[4.171652] (wallclimbpackage) StderrLine: {'line': b'gmake[2]: *** [CMakeFiles/wallclimbpackage.dir/build.make:146\xef\xbc\x9aCMakeFiles/wallclimbpackage.dir/src/setArmVoltage.cpp.o] \xe9\x94\x99\xe8\xaf\xaf 1\n'}
+[4.210321] (-) TimerEvent: {}
+[4.310547] (-) TimerEvent: {}
+[4.314604] (wallclimbpackage) StderrLine: {'line': b'gmake[2]: *** [CMakeFiles/wallclimbpackage.dir/build.make:90\xef\xbc\x9aCMakeFiles/wallclimbpackage.dir/src/main.cpp.o] \xe9\x94\x99\xe8\xaf\xaf 1\n'}
+[4.314911] (wallclimbpackage) StderrLine: {'line': b'gmake[2]: *** [CMakeFiles/wallclimbpackage.dir/build.make:76\xef\xbc\x9aCMakeFiles/wallclimbpackage.dir/wallclimbpackage_autogen/mocs_compilation.cpp.o] \xe9\x94\x99\xe8\xaf\xaf 1\n'}
+[4.410631] (-) TimerEvent: {}
+[4.510847] (-) TimerEvent: {}
+[4.611060] (-) TimerEvent: {}
+[4.711278] (-) TimerEvent: {}
+[4.732562] (wallclimbpackage) StderrLine: {'line': b'gmake[2]: *** [CMakeFiles/wallclimbpackage.dir/build.make:118\xef\xbc\x9aCMakeFiles/wallclimbpackage.dir/src/setDriverSpeed.cpp.o] \xe9\x94\x99\xe8\xaf\xaf 1\n'}
+[4.732873] (wallclimbpackage) StderrLine: {'line': b'gmake[1]: *** [CMakeFiles/Makefile2:138\xef\xbc\x9aCMakeFiles/wallclimbpackage.dir/all] \xe9\x94\x99\xe8\xaf\xaf 2\n'}
+[4.733135] (wallclimbpackage) StderrLine: {'line': b'gmake: *** [Makefile:146\xef\xbc\x9aall] \xe9\x94\x99\xe8\xaf\xaf 2\n'}
+[4.734639] (wallclimbpackage) CommandEnded: {'returncode': 2}
+[4.780021] (wallclimbpackage) JobEnded: {'identifier': 'wallclimbpackage', 'rc': 2}
+[4.790273] (-) EventReactorShutdown: {}

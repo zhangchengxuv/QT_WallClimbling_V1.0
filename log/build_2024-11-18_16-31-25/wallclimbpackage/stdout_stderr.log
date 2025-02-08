@@ -1,0 +1,46 @@
+[ 12%] Automatic MOC and UIC for target wallclimbpackage
+[ 12%] Built target wallclimbpackage_autogen
+Consolidate compiler generated dependencies of target wallclimbpackage
+[ 25%] Building CXX object CMakeFiles/wallclimbpackage.dir/src/main.cpp.o
+[ 37%] Building CXX object CMakeFiles/wallclimbpackage.dir/wallclimbpackage_autogen/mocs_compilation.cpp.o
+[ 50%] Building CXX object CMakeFiles/wallclimbpackage.dir/src/mainwindow.cpp.o
+[ 62%] Building CXX object CMakeFiles/wallclimbpackage.dir/src/setWheelVoltage.cpp.o
+[ 75%] Building CXX object CMakeFiles/wallclimbpackage.dir/src/setArmVoltage.cpp.o
+[ 87%] Building CXX object CMakeFiles/wallclimbpackage.dir/src/setDriverSpeed.cpp.o
+/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.cpp: In member function ‘void MainWindow::on_formerButton_clicked()’:
+/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.cpp:132:11: warning: suggest parentheses around assignment used as truth value [-Wparentheses]
+  132 |     if(dr = 0)
+      |        ~~~^~~
+/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.cpp:136:11: warning: suggest parentheses around assignment used as truth value [-Wparentheses]
+  136 |     if(dr = 1)
+      |        ~~~^~~
+/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.cpp:138:16: error: no matching function for call to ‘QDebug::QDebug()’
+  138 |         QDebug()<<"1";
+      |                ^
+In file included from /usr/include/x86_64-linux-gnu/qt5/QtCore/QDebug:1,
+                 from /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.h:6,
+                 from /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.cpp:1:
+/usr/include/x86_64-linux-gnu/qt5/QtCore/qdebug.h:118:5: note: candidate: ‘QDebug::QDebug(QDebug&&)’
+  118 |     QDebug(QDebug &&other) noexcept : stream{qExchange(other.stream, nullptr)} {}
+      |     ^~~~~~
+/usr/include/x86_64-linux-gnu/qt5/QtCore/qdebug.h:118:5: note:   candidate expects 1 argument, 0 provided
+/usr/include/x86_64-linux-gnu/qt5/QtCore/qdebug.h:117:12: note: candidate: ‘QDebug::QDebug(const QDebug&)’
+  117 |     inline QDebug(const QDebug &o):stream(o.stream) { ++stream->ref; }
+      |            ^~~~~~
+/usr/include/x86_64-linux-gnu/qt5/QtCore/qdebug.h:117:12: note:   candidate expects 1 argument, 0 provided
+/usr/include/x86_64-linux-gnu/qt5/QtCore/qdebug.h:116:12: note: candidate: ‘QDebug::QDebug(QtMsgType)’
+  116 |     inline QDebug(QtMsgType t) : stream(new Stream(t)) {}
+      |            ^~~~~~
+/usr/include/x86_64-linux-gnu/qt5/QtCore/qdebug.h:116:12: note:   candidate expects 1 argument, 0 provided
+/usr/include/x86_64-linux-gnu/qt5/QtCore/qdebug.h:115:12: note: candidate: ‘QDebug::QDebug(QString*)’
+  115 |     inline QDebug(QString *string) : stream(new Stream(string)) {}
+      |            ^~~~~~
+/usr/include/x86_64-linux-gnu/qt5/QtCore/qdebug.h:115:12: note:   candidate expects 1 argument, 0 provided
+/usr/include/x86_64-linux-gnu/qt5/QtCore/qdebug.h:114:12: note: candidate: ‘QDebug::QDebug(QIODevice*)’
+  114 |     inline QDebug(QIODevice *device) : stream(new Stream(device)) {}
+      |            ^~~~~~
+/usr/include/x86_64-linux-gnu/qt5/QtCore/qdebug.h:114:12: note:   candidate expects 1 argument, 0 provided
+gmake[2]: *** [CMakeFiles/wallclimbpackage.dir/build.make:104：CMakeFiles/wallclimbpackage.dir/src/mainwindow.cpp.o] 错误 1
+gmake[2]: *** 正在等待未完成的任务....
+gmake[1]: *** [CMakeFiles/Makefile2:138：CMakeFiles/wallclimbpackage.dir/all] 错误 2
+gmake: *** [Makefile:146：all] 错误 2

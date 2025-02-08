@@ -1,0 +1,42 @@
+[0.007s] Invoking command in '/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage -- -j12 -l12
+[0.043s] [ 11%] Automatic MOC and UIC for target wallclimbpackage
+[0.059s] [ 11%] Built target wallclimbpackage_autogen
+[0.081s] Consolidate compiler generated dependencies of target wallclimbpackage
+[0.095s] [ 22%] Building CXX object CMakeFiles/wallclimbpackage.dir/src/setImuData.cpp.o
+[2.537s] /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/setImuData.cpp: In member function ‘void ImuDataThread::imu_data_cb(std_msgs::msg::Float64MultiArray_<std::allocator<void> >::SharedPtr)’:
+[2.537s] /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/setImuData.cpp:19:12: error: no matching function for call to ‘QDebug::QDebug()’
+[2.537s]    19 |     QDebug()<<"roll"<<roll;
+[2.537s]       |            ^
+[2.537s] In file included from /usr/include/x86_64-linux-gnu/qt5/QtCore/QDebug:1,
+[2.537s]                  from /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.h:6,
+[2.537s]                  from /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/setImuData.cpp:1:
+[2.537s] /usr/include/x86_64-linux-gnu/qt5/QtCore/qdebug.h:118:5: note: candidate: ‘QDebug::QDebug(QDebug&&)’
+[2.537s]   118 |     QDebug(QDebug &&other) noexcept : stream{qExchange(other.stream, nullptr)} {}
+[2.537s]       |     ^~~~~~
+[2.537s] /usr/include/x86_64-linux-gnu/qt5/QtCore/qdebug.h:118:5: note:   candidate expects 1 argument, 0 provided
+[2.537s] /usr/include/x86_64-linux-gnu/qt5/QtCore/qdebug.h:117:12: note: candidate: ‘QDebug::QDebug(const QDebug&)’
+[2.537s]   117 |     inline QDebug(const QDebug &o):stream(o.stream) { ++stream->ref; }
+[2.537s]       |            ^~~~~~
+[2.537s] /usr/include/x86_64-linux-gnu/qt5/QtCore/qdebug.h:117:12: note:   candidate expects 1 argument, 0 provided
+[2.537s] /usr/include/x86_64-linux-gnu/qt5/QtCore/qdebug.h:116:12: note: candidate: ‘QDebug::QDebug(QtMsgType)’
+[2.537s]   116 |     inline QDebug(QtMsgType t) : stream(new Stream(t)) {}
+[2.537s]       |            ^~~~~~
+[2.537s] /usr/include/x86_64-linux-gnu/qt5/QtCore/qdebug.h:116:12: note:   candidate expects 1 argument, 0 provided
+[2.537s] /usr/include/x86_64-linux-gnu/qt5/QtCore/qdebug.h:115:12: note: candidate: ‘QDebug::QDebug(QString*)’
+[2.537s]   115 |     inline QDebug(QString *string) : stream(new Stream(string)) {}
+[2.538s]       |            ^~~~~~
+[2.538s] /usr/include/x86_64-linux-gnu/qt5/QtCore/qdebug.h:115:12: note:   candidate expects 1 argument, 0 provided
+[2.538s] /usr/include/x86_64-linux-gnu/qt5/QtCore/qdebug.h:114:12: note: candidate: ‘QDebug::QDebug(QIODevice*)’
+[2.538s]   114 |     inline QDebug(QIODevice *device) : stream(new Stream(device)) {}
+[2.538s]       |            ^~~~~~
+[2.538s] /usr/include/x86_64-linux-gnu/qt5/QtCore/qdebug.h:114:12: note:   candidate expects 1 argument, 0 provided
+[2.538s] /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/setImuData.cpp:16:12: warning: unused variable ‘pitch’ [-Wunused-variable]
+[2.538s]    16 |     double pitch = msg->data[1];
+[2.538s]       |            ^~~~~
+[2.538s] /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/setImuData.cpp:17:12: warning: unused variable ‘yaw’ [-Wunused-variable]
+[2.538s]    17 |     double yaw = msg->data[2];
+[2.538s]       |            ^~~
+[4.311s] gmake[2]: *** [CMakeFiles/wallclimbpackage.dir/build.make:160：CMakeFiles/wallclimbpackage.dir/src/setImuData.cpp.o] 错误 1
+[4.311s] gmake[1]: *** [CMakeFiles/Makefile2:138：CMakeFiles/wallclimbpackage.dir/all] 错误 2
+[4.312s] gmake: *** [Makefile:146：all] 错误 2
+[4.313s] Invoked command in '/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage -- -j12 -l12

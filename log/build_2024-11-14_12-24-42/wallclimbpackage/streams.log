@@ -1,0 +1,15 @@
+[0.007s] Invoking command in '/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage -- -j12 -l12
+[0.042s] [ 16%] Automatic MOC and UIC for target wallclimbpackage
+[0.057s] [ 16%] Built target wallclimbpackage_autogen
+[0.073s] Consolidate compiler generated dependencies of target wallclimbpackage
+[0.085s] [ 50%] Building CXX object CMakeFiles/wallclimbpackage.dir/src/setDriverSpeed.cpp.o
+[0.085s] [ 50%] Building CXX object CMakeFiles/wallclimbpackage.dir/src/mainwindow.cpp.o
+[2.516s] /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.cpp: In member function ‘void MainWindow::on_speedSlider_valueChanged(int)’:
+[2.516s] /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.cpp:29:5: error: ‘speed_talker_node_cpp’ was not declared in this scope
+[2.517s]    29 |     speed_talker_node_cpp = rclcpp::Node::make_shared("speed_talker");
+[2.517s]       |     ^~~~~~~~~~~~~~~~~~~~~
+[2.899s] gmake[2]: *** [CMakeFiles/wallclimbpackage.dir/build.make:104：CMakeFiles/wallclimbpackage.dir/src/mainwindow.cpp.o] 错误 1
+[2.899s] gmake[2]: *** 正在等待未完成的任务....
+[4.025s] gmake[1]: *** [CMakeFiles/Makefile2:138：CMakeFiles/wallclimbpackage.dir/all] 错误 2
+[4.025s] gmake: *** [Makefile:146：all] 错误 2
+[4.027s] Invoked command in '/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage -- -j12 -l12

@@ -1,0 +1,14 @@
+/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.cpp: In member function ‘void MainWindow::on_pushButton_clicked()’:
+/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.cpp:91:63: error: cannot convert ‘QString’ to ‘float’
+   91 |     voltageWheelThread->setVoltageValue(ui->setpushvalue->text());
+      |                                         ~~~~~~~~~~~~~~~~~~~~~~^~
+      |                                                               |
+      |                                                               QString
+In file included from /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.cpp:1:
+/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.h:148:32: note:   initializing argument 1 of ‘void VoltageWheelThread::setVoltageValue(float)’
+  148 |     void setVoltageValue(float value)
+      |                          ~~~~~~^~~~~
+gmake[2]: *** [CMakeFiles/wallclimbpackage.dir/build.make:104：CMakeFiles/wallclimbpackage.dir/src/mainwindow.cpp.o] 错误 1
+gmake[2]: *** 正在等待未完成的任务....
+gmake[1]: *** [CMakeFiles/Makefile2:138：CMakeFiles/wallclimbpackage.dir/all] 错误 2
+gmake: *** [Makefile:146：all] 错误 2

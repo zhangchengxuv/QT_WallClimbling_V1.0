@@ -1,0 +1,94 @@
+[0.007s] Invoking command in '/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage -- -j12 -l12
+[0.044s] [ 12%] Automatic MOC and UIC for target wallclimbpackage
+[0.250s] [ 12%] Built target wallclimbpackage_autogen
+[0.270s] Consolidate compiler generated dependencies of target wallclimbpackage
+[0.286s] [ 37%] Building CXX object CMakeFiles/wallclimbpackage.dir/src/mainwindow.cpp.o
+[0.286s] [ 37%] Building CXX object CMakeFiles/wallclimbpackage.dir/src/main.cpp.o
+[0.286s] [ 50%] Building CXX object CMakeFiles/wallclimbpackage.dir/wallclimbpackage_autogen/mocs_compilation.cpp.o
+[0.286s] [ 62%] Building CXX object CMakeFiles/wallclimbpackage.dir/src/setDriverSpeed.cpp.o
+[0.287s] [ 75%] Building CXX object CMakeFiles/wallclimbpackage.dir/src/setArmVoltage.cpp.o
+[0.287s] [ 87%] Building CXX object CMakeFiles/wallclimbpackage.dir/src/setWheelVoltage.cpp.o
+[2.792s] /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/setWheelVoltage.cpp:3:1: error: expected class-name before ‘void’
+[2.792s]     3 | void VoltageWheelThread::run()
+[2.792s]       | ^~~~
+[2.792s] /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/setWheelVoltage.cpp:3:1: error: expected ‘{’ before ‘void’
+[2.792s] In file included from /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/setWheelVoltage.cpp:1:
+[2.792s] /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.h:154:1: error: new types may not be defined in a return type
+[2.792s]   154 | class MyArmDial : public arm
+[2.792s]       | ^~~~~
+[2.792s] /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.h:154:1: note: (perhaps a semicolon is missing after the definition of ‘<type error>’)
+[2.792s] /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.h:154:1: error: two or more data types in declaration of ‘run’
+[2.805s] In file included from /usr/include/x86_64-linux-gnu/qt5/QtCore/qglobal.h:105,
+[2.805s]                  from /usr/include/x86_64-linux-gnu/qt5/QtGui/qtguiglobal.h:43,
+[2.806s]                  from /usr/include/x86_64-linux-gnu/qt5/QtWidgets/qtwidgetsglobal.h:43,
+[2.806s]                  from /usr/include/x86_64-linux-gnu/qt5/QtWidgets/qmainwindow.h:43,
+[2.806s]                  from /usr/include/x86_64-linux-gnu/qt5/QtWidgets/QMainWindow:1,
+[2.806s]                  from /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage/wallclimbpackage_autogen/UVLADIE3JM/../../../../src/wallclimbpackage/src/mainwindow.h:4,
+[2.806s]                  from /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage/wallclimbpackage_autogen/UVLADIE3JM/moc_mainwindow.cpp:10,
+[2.806s]                  from /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage/wallclimbpackage_autogen/mocs_compilation.cpp:2:
+[2.806s] /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage/wallclimbpackage_autogen/UVLADIE3JM/moc_mainwindow.cpp:22:1: error: ‘#pragma’ is not allowed here
+[2.806s]    22 | QT_WARNING_PUSH
+[2.806s]       | ^~~~~~~~~~~~~~~
+[2.806s] /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage/wallclimbpackage_autogen/UVLADIE3JM/moc_mainwindow.cpp:23:1: error: ‘#pragma’ is not allowed here
+[2.806s]    23 | QT_WARNING_DISABLE_DEPRECATED
+[2.806s]       | ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[2.806s] In file included from /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage/wallclimbpackage_autogen/UVLADIE3JM/moc_mainwindow.cpp:10,
+[2.806s]                  from /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage/wallclimbpackage_autogen/mocs_compilation.cpp:2:
+[2.806s] /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage/wallclimbpackage_autogen/UVLADIE3JM/../../../../src/wallclimbpackage/src/mainwindow.h:154:1: error: multiple types in one declaration
+[2.807s]   154 | class MyArmDial : public arm
+[2.807s]       | ^~~~~
+[2.840s] In file included from /usr/include/x86_64-linux-gnu/qt5/QtCore/qcoreapplication.h:47,
+[2.840s]                  from /usr/include/x86_64-linux-gnu/qt5/QtWidgets/qapplication.h:44,
+[2.840s]                  from /usr/include/x86_64-linux-gnu/qt5/QtWidgets/QApplication:1,
+[2.840s]                  from /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage/wallclimbpackage_autogen/include/ui_mainwindow.h:13,
+[2.840s]                  from /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.cpp:2:
+[2.840s] /usr/include/x86_64-linux-gnu/qt5/QtCore/qcoreevent.h:50:1: error: expected class-name before ‘class’
+[2.840s]    50 | class QEventPrivate;
+[2.840s]       | ^~~~~
+[2.840s] /usr/include/x86_64-linux-gnu/qt5/QtCore/qcoreevent.h:50:1: error: expected ‘{’ before ‘class’
+[2.840s] In file included from /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.cpp:1:
+[2.840s] /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.h:154:1: error: multiple types in one declaration
+[2.840s]   154 | class MyArmDial : public arm
+[2.840s]       | ^~~~~
+[3.185s] gmake[2]: *** [CMakeFiles/wallclimbpackage.dir/build.make:132：CMakeFiles/wallclimbpackage.dir/src/setWheelVoltage.cpp.o] 错误 1
+[3.185s] gmake[2]: *** 正在等待未完成的任务....
+[3.207s] gmake[2]: *** [CMakeFiles/wallclimbpackage.dir/build.make:76：CMakeFiles/wallclimbpackage.dir/wallclimbpackage_autogen/mocs_compilation.cpp.o] 错误 1
+[3.306s] gmake[2]: *** [CMakeFiles/wallclimbpackage.dir/build.make:104：CMakeFiles/wallclimbpackage.dir/src/mainwindow.cpp.o] 错误 1
+[3.371s] /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/setArmVoltage.cpp:4:1: error: expected class-name before ‘void’
+[3.371s]     4 | void VoltageArmThread::run()
+[3.371s]       | ^~~~
+[3.371s] /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/setArmVoltage.cpp:4:1: error: expected ‘{’ before ‘void’
+[3.371s] In file included from /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/setArmVoltage.cpp:1:
+[3.371s] /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.h:154:1: error: new types may not be defined in a return type
+[3.371s]   154 | class MyArmDial : public arm
+[3.371s]       | ^~~~~
+[3.371s] /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.h:154:1: note: (perhaps a semicolon is missing after the definition of ‘<type error>’)
+[3.371s] /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.h:154:1: error: two or more data types in declaration of ‘run’
+[3.478s] In file included from /usr/include/x86_64-linux-gnu/qt5/QtCore/qcoreapplication.h:47,
+[3.478s]                  from /usr/include/x86_64-linux-gnu/qt5/QtWidgets/qapplication.h:44,
+[3.478s]                  from /usr/include/x86_64-linux-gnu/qt5/QtWidgets/QApplication:1,
+[3.478s]                  from /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/main.cpp:2:
+[3.478s] /usr/include/x86_64-linux-gnu/qt5/QtCore/qcoreevent.h:50:1: error: expected class-name before ‘class’
+[3.478s]    50 | class QEventPrivate;
+[3.478s]       | ^~~~~
+[3.478s] /usr/include/x86_64-linux-gnu/qt5/QtCore/qcoreevent.h:50:1: error: expected ‘{’ before ‘class’
+[3.478s] In file included from /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/main.cpp:1:
+[3.478s] /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.h:154:1: error: multiple types in one declaration
+[3.478s]   154 | class MyArmDial : public arm
+[3.478s]       | ^~~~~
+[3.486s] /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/setDriverSpeed.cpp:4:1: error: expected class-name before ‘void’
+[3.486s]     4 | void DriverThread::run()
+[3.486s]       | ^~~~
+[3.486s] /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/setDriverSpeed.cpp:4:1: error: expected ‘{’ before ‘void’
+[3.487s] In file included from /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/setDriverSpeed.cpp:1:
+[3.487s] /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.h:154:1: error: new types may not be defined in a return type
+[3.487s]   154 | class MyArmDial : public arm
+[3.487s]       | ^~~~~
+[3.487s] /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.h:154:1: note: (perhaps a semicolon is missing after the definition of ‘<type error>’)
+[3.487s] /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.h:154:1: error: two or more data types in declaration of ‘run’
+[3.727s] gmake[2]: *** [CMakeFiles/wallclimbpackage.dir/build.make:146：CMakeFiles/wallclimbpackage.dir/src/setArmVoltage.cpp.o] 错误 1
+[3.843s] gmake[2]: *** [CMakeFiles/wallclimbpackage.dir/build.make:90：CMakeFiles/wallclimbpackage.dir/src/main.cpp.o] 错误 1
+[3.846s] gmake[2]: *** [CMakeFiles/wallclimbpackage.dir/build.make:118：CMakeFiles/wallclimbpackage.dir/src/setDriverSpeed.cpp.o] 错误 1
+[3.846s] gmake[1]: *** [CMakeFiles/Makefile2:138：CMakeFiles/wallclimbpackage.dir/all] 错误 2
+[3.846s] gmake: *** [Makefile:146：all] 错误 2
+[3.848s] Invoked command in '/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage -- -j12 -l12

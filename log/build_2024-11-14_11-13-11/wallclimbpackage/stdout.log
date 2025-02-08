@@ -1,0 +1,6 @@
+[ 20%] Automatic MOC and UIC for target wallclimbpackage
+[ 20%] Built target wallclimbpackage_autogen
+[ 40%] Building CXX object CMakeFiles/wallclimbpackage.dir/wallclimbpackage_autogen/mocs_compilation.cpp.o
+[ 80%] Building CXX object CMakeFiles/wallclimbpackage.dir/src/mainwindow.cpp.o
+[ 80%] Building CXX object CMakeFiles/wallclimbpackage.dir/src/main.cpp.o
+[100%] Linking CXX executable wallclimbpackage

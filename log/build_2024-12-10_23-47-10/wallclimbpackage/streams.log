@@ -1,0 +1,22 @@
+[0.025s] Invoking command in '/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage -- -j16 -l16
+[0.138s] [  7%] Automatic MOC and UIC for target wallclimbpackage
+[0.774s] 
+[0.774s] AutoMoc subprocess error
+[0.774s] ------------------------
+[0.774s] The moc process failed to compile
+[0.774s]   "SRC:/src/mainwindow.h"
+[0.774s] into
+[0.774s]   "BIN:/wallclimbpackage_autogen/UVLADIE3JM/moc_mainwindow.cpp"
+[0.774s] 
+[0.774s] Command
+[0.774s] -------
+[0.774s] /usr/lib/qt5/bin/moc -DDEFAULT_RMW_IMPLEMENTATION=rmw_fastrtps_cpp -DQT_CORE_LIB -DQT_GUI_LIB -DQT_WIDGETS_LIB -DRCUTILS_ENABLE_FAULT_INJECTION -I/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage -I/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage -I/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/include -I/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src -I/opt/ros/humble/include/rclcpp -I/opt/ros/humble/include/std_msgs -I/opt/ros/humble/include/sensor_msgs -I/opt/ros/humble/include/cv_bridge -I/opt/ros/humble/include/image_transport -I/usr/include/opencv4 -I/opt/ros/humble/include/ament_index_cpp -I/opt/ros/humble/include/libstatistics_collector -I/opt/ros/humble/include/builtin_interfaces -I/opt/ros/humble/include/rosidl_runtime_c -I/opt/ros/humble/include/rcutils -I/opt/ros/humble/include/rosidl_typesupport_interface -I/opt/ros/humble/include/fastcdr -I/opt/ros/humble/include/rosidl_runtime_cpp -I/opt/ros/humble/include/rosidl_typesupport_fastrtps_cpp -I/opt/ros/humble/include/rmw -I/opt/ros/humble/include/rosidl_typesupport_fastrtps_c -I/opt/ros/humble/include/rosidl_typesupport_introspection_c -I/opt/ros/humble/include/rosidl_typesupport_introspection_cpp -I/opt/ros/humble/include/rcl -I/opt/ros/humble/include/rcl_interfaces -I/opt/ros/humble/include/rcl_logging_interface -I/opt/ros/humble/include/rcl_yaml_param_parser -I/opt/ros/humble/include/libyaml_vendor -I/opt/ros/humble/include/tracetools -I/opt/ros/humble/include/rcpputils -I/opt/ros/humble/include/statistics_msgs -I/opt/ros/humble/include/rosgraph_msgs -I/opt/ros/humble/include/rosidl_typesupport_cpp -I/opt/ros/humble/include/rosidl_typesupport_c -I/opt/ros/humble/include/geometry_msgs -I/opt/ros/humble/include/message_filters -I/usr/include/x86_64-linux-gnu/qt5 -I/usr/include/x86_64-linux-gnu/qt5/QtWidgets -I/usr/include/x86_64-linux-gnu/qt5/QtGui -I/usr/include/x86_64-linux-gnu/qt5/QtCore -I/usr/lib/x86_64-linux-gnu/qt5/mkspecs/linux-g++ -I/usr/include/c++/11 -I/usr/include/x86_64-linux-gnu/c++/11 -I/usr/include/c++/11/backward -I/usr/lib/gcc/x86_64-linux-gnu/11/include -I/usr/local/include -I/usr/include/x86_64-linux-gnu -I/usr/include --include /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage/wallclimbpackage_autogen/moc_predefs.h --output-dep-file -o /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage/wallclimbpackage_autogen/UVLADIE3JM/moc_mainwindow.cpp /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.h
+[0.774s] 
+[0.775s] Output
+[0.775s] ------
+[0.775s] /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/src/wallclimbpackage/src/mainwindow.h:82: Parse error at ")；"
+[0.775s] 
+[0.776s] gmake[2]: *** [CMakeFiles/wallclimbpackage_autogen.dir/build.make:71：CMakeFiles/wallclimbpackage_autogen] 错误 1
+[0.777s] gmake[1]: *** [CMakeFiles/Makefile2:164：CMakeFiles/wallclimbpackage_autogen.dir/all] 错误 2
+[0.777s] gmake: *** [Makefile:146：all] 错误 2
+[0.781s] Invoked command in '/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage -- -j16 -l16

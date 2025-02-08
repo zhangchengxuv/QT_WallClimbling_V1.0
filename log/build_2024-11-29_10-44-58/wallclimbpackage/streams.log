@@ -1,0 +1,13 @@
+[0.007s] Invoking command in '/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage -- -j12 -l12
+[0.042s] [  9%] Automatic MOC and UIC for target wallclimbpackage
+[0.056s] [  9%] Built target wallclimbpackage_autogen
+[0.082s] Consolidate compiler generated dependencies of target wallclimbpackage
+[0.095s] [ 18%] Linking CXX executable wallclimbpackage
+[1.190s] /usr/bin/ld: CMakeFiles/wallclimbpackage.dir/wallclimbpackage_autogen/mocs_compilation.cpp.o: in function `MainWindow::qt_static_metacall(QObject*, QMetaObject::Call, int, void**)':
+[1.190s] /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage/wallclimbpackage_autogen/UVLADIE3JM/moc_mainwindow.cpp:149: undefined reference to `MainWindow::on_driverButton_clicked()'
+[1.190s] /usr/bin/ld: /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage/wallclimbpackage_autogen/UVLADIE3JM/moc_mainwindow.cpp:158: undefined reference to `MainWindow::on_wheelPushButton_clicked()'
+[1.394s] collect2: error: ld returned 1 exit status
+[1.395s] gmake[2]: *** [CMakeFiles/wallclimbpackage.dir/build.make:363：wallclimbpackage] 错误 1
+[1.396s] gmake[1]: *** [CMakeFiles/Makefile2:138：CMakeFiles/wallclimbpackage.dir/all] 错误 2
+[1.396s] gmake: *** [Makefile:146：all] 错误 2
+[1.398s] Invoked command in '/home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/zhangchenxu/Documents/Wall-climbing/QT_WallClimbling/build/wallclimbpackage -- -j12 -l12
